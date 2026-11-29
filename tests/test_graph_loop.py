@@ -53,6 +53,38 @@ class GraphLoopTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 verify_graph(p)
 
+
+    def test_malformed_graph_rows_return_controlled_cli_error(self):
+        from contextlib import redirect_stderr, redirect_stdout
+        from io import StringIO
+        from life_science_ecosystem_lab.cli import main
+
+        cases = (
+            ("entities.jsonl", {}, "invalid graph entity ID"),
+            ("entities.jsonl", {"id": []}, "invalid graph entity ID"),
+            ("relations.jsonl", {}, "invalid graph relation fields"),
+            ("relations.jsonl", {"id": "x"}, "invalid graph relation fields"),
+            ("relations.jsonl", {"id": []}, "invalid graph relation fields"),
+            ("graph-manifest.json", [], "invalid graph manifest"),
+        )
+        for filename, row, message in cases:
+            with self.subTest(filename=filename, row=row), tempfile.TemporaryDirectory() as td:
+                p = Path(td)
+                k = self.knowledge()
+                write_graph(k, p)
+                target = p / filename
+                if filename.endswith(".jsonl"):
+                    target.write_text(target.read_text(encoding="utf-8") + json.dumps(row) + "\n",
+                                      encoding="utf-8")
+                else:
+                    target.write_text(json.dumps(row), encoding="utf-8")
+                stderr = StringIO()
+                with redirect_stderr(stderr), redirect_stdout(StringIO()):
+                    self.assertEqual(main(["graph", "verify", "--dir", str(p)]), 2)
+                self.assertIn(message, stderr.getvalue())
+                self.assertNotIn("Traceback", stderr.getvalue())
+
+
 class EventLedgerTests(unittest.TestCase):
     def test_event_chain(self):
         from life_science_ecosystem_lab.graph import append_graph_event, verify_graph_events
