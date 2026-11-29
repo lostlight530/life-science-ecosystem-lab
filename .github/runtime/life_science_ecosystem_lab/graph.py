@@ -111,6 +111,14 @@ def verify_graph(directory: Path, knowledge: Mapping[str, Any] | None = None) ->
     entities = _read_jsonl(directory / "entities.jsonl")
     relations = _read_jsonl(directory / "relations.jsonl")
     manifest = json.loads((directory / "graph-manifest.json").read_text(encoding="utf-8"))
+    if any(not isinstance(x.get("id"), str) or not x["id"] for x in entities):
+        raise ValueError("invalid graph entity ID")
+    relation_fields = ("id", "subject", "object", "predicate", "status", "evidence_sha256")
+    if any(not isinstance(r.get(field), str) or not r[field]
+           for r in relations for field in relation_fields):
+        raise ValueError("invalid graph relation fields")
+    if not isinstance(manifest, dict):
+        raise ValueError("invalid graph manifest")
     ids = [x["id"] for x in entities]
     if ids != sorted(set(ids)):
         raise ValueError("noncanonical or duplicate entity IDs")
