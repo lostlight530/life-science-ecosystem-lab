@@ -263,3 +263,8 @@ All 849 previously visible Run IDs remained among 868; there are 19 additional s
 
 
 - [2026-11-29 bounded graph diagnostic causal replay](2026-11-29-graph-diagnostic-causal-replay.json) — independent artifact-byte checks, current-source recovery, source-relative quality audit and a controlled malformed-graph counterexample; no production change or scientific claim promotion.
+
+
+## November 2026 · month-to-cutoff native quality and retained evidence
+
+[Monthly machine evidence](2026-11-monthly-native-quality-observation.json) — pinned at `dc55d115b9d0746203e866a4c90a097ec041986c`; 419 visible November Runs, including 66 scheduled Runs with 103 successful Jobs and 78 visible Artifact metadata records. All 66 scheduled latest-attempt Jobs/first-page Artifact lists were re-read; 64 overlap the Nov 28 frozen schedule census. Continuity Run 43711715966 changes from one previously visible artifact to zero; its original upload log identifies Artifact 14160518822 and SHA-256 and its historical workflow declares 14-day retention. Expiry is consistent with the observation, not proven as the exact mechanism. The 10 cancelled November Runs include one failed Job; all retained. Seven accepted events and 15 current pinned upstream documents were independently joined and checked, portable three-asset CLI replay reproduces six outputs and rejects six malformed graph controls. No production write or new scientific claim. Nov 30 was not yet due for its scheduled work at the initial morning cutoff; this is not the final full calendar month. No historical frozen evidence is overwritten.
