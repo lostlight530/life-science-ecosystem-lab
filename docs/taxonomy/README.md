@@ -119,3 +119,96 @@ At source-pinned main `363d977fa17fe368fe9db1fd28c46aba7285cd84`, the complete e
 [Complete human-readable source classification](FULL_HISTORY_CLASSIFICATION_2026-11-15.md) · [Machine register: 299 Commits, 76 PRs, 331 current files, 53 retired path witnesses, 868 Runs](full-history-classification-2026-11-15.json) · [Research failure atlas](../lessons/2026-11-15-generalizable-research-software-failure-catalog.md) · [Offline full-history test](../../tests/test_full_history_classification_2026_11_15.py)
 
 This is a new source-scoped overlay on top of the immutable 2026-11-03, 2026-11-05 and 2026-11-07 registers. The additional six historical-only mainline path identities were witnessed in post-Nov7 Git Trees; they are **not** reintroduced to the live tree. Canonical names and categories are reviewer metadata, never destructive renames of historical Git, PR, Run or institution-owned objects.
+
+## 2026-12-01 · Root-to-current classification and safe cleanup
+
+**DEFINE / PIN / QUALIFY:** Source-pinned follow-through from the [November 15 frozen classifier](full-history-classification-2026-11-15.json) at `f2eeec69a1fe3295bf40aff06f0279a2f69c5ae5` to [main `1e8dffd03d43e035fc6c30add7c8016fda49eb52`](https://github.com/lostlight530/life-science-ecosystem-lab/commit/1e8dffd03d43e035fc6c30add7c8016fda49eb52). This is a dated path-role overlay, not a rewrite of any frozen register or a claim of individual semantic review of every file. The publishing PR and its CI are outside the denominator.
+
+**EXECUTE / EVALUATE:** 355 main-reachable Commits, all 299 frozen Commit IDs retained, 56 additional, one root `00009a38bc136a7c245270770b005e4e102a870d` (2026-10-16T10:35:56Z), no missing parent SHA; 323 distinct Tree identities, 49 post-baseline distinct Tree requests including the corrected full SHA of the Nov 30 census tree. No additional interim-only path beyond the current paths and 53 previously witnessed historical-only paths was found. Current tree: 388 tracked Blobs, all 331 frozen paths still present, 57 additions, 44 changed older Blob identities, 287 unchanged; 53 retired paths remain absent. 100 PRs: 96 merged, four closed-unmerged #29/#32/#67/#78, zero open; three GitHub Releases. Nine workflow definitions, four scheduled families. Exact [Git comparison](https://github.com/lostlight530/life-science-ecosystem-lab/compare/f2eeec69a1fe3295bf40aff06f0279a2f69c5ae5...1e8dffd03d43e035fc6c30add7c8016fda49eb52) preserves old names and source identities.
+
+| Added-path category | Count |
+| --- | ---: |
+| ACCEPTED_PRODUCTION_STATE | 6 |
+| PUBLIC_RESEARCH_LESSONS | 5 |
+| HISTORICAL_PROVENANCE | 24 |
+| EXPERIMENTAL_FRAMEWORK | 6 |
+| VALIDATION_AND_REGRESSION | 16 |
+| Total | 57 |
+
+The exact added path identities follow. New data paths belong to prior guarded native acceptances, not the external maintenance author. The Framework's six additions remain separately governed; dated observations and lessons are retained even when they describe failure or unavailable evidence.
+
+### ACCEPTED_PRODUCTION_STATE · 6 added paths
+
+- `data/inputs/archive/2026/11/588b1b2d36741901-787471b78dfe37c2-fc1393b47f1d.json`
+- `data/inputs/archive/2026/11/f2c5bba131d905bd-787471b78dfe37c2-a6d8a83fe15e.json`
+- `data/inputs/archive/2026/11/f6941a1f87c175b3-787471b78dfe37c2-e7850785586c.json`
+- `data/receipts/gh-43859884737-1.json`
+- `data/receipts/gh-45181050512-1.json`
+- `data/receipts/gh-46433633485-1.json`
+
+### PUBLIC_RESEARCH_LESSONS · 5 added paths
+
+- `docs/lessons/2026-11-15-generalizable-research-software-failure-catalog.md`
+- `docs/lessons/2026-11-17-frozen-history-vs-live-accepted-state.md`
+- `docs/lessons/2026-11-20-run-retention-and-denominator-drift.md`
+- `docs/lessons/2026-11-23-schedule-time-observability.md`
+- `docs/lessons/2026-11-24-acceptance-is-not-discovery.md`
+
+### HISTORICAL_PROVENANCE · 24 added paths
+
+- `docs/provenance/2026-11-27-independent-artifact-byte-replay.json`
+- `docs/provenance/2026-11-28-independent-artifact-byte-replay.json`
+- `docs/provenance/2026-11-28-portable-independent-recovery.json`
+- `docs/provenance/2026-11-29-graph-diagnostic-causal-replay.json`
+- `docs/provenance/2026-11-monthly-native-quality-observation.json`
+- `docs/provenance/POST_849_TO_868_RECONCILIATION_2026-11-15.md`
+- `docs/provenance/POST_868_TO_889_RECONCILIATION_2026-11-17.md`
+- `docs/provenance/POST_889_TO_915_RECONCILIATION_2026-11-20.md`
+- `docs/provenance/POST_915_TO_932_RECONCILIATION_2026-11-22.md`
+- `docs/provenance/POST_932_TO_939_SCHEDULE_QUALITY_2026-11-23.md`
+- `docs/provenance/POST_939_TO_949_NATIVE_QUALITY_2026-11-24.md`
+- `docs/provenance/post-849-to-868-observation-2026-11-15.json`
+- `docs/provenance/post-868-to-889-observation-2026-11-17.json`
+- `docs/provenance/post-889-to-915-observation-2026-11-20.json`
+- `docs/provenance/post-915-to-932-observation-2026-11-22.json`
+- `docs/provenance/post-932-to-939-schedule-quality-2026-11-23.json`
+- `docs/provenance/post-939-to-949-observation-2026-11-24.json`
+- `docs/provenance/post-949-to-960-observation-2026-11-24.json`
+- `docs/provenance/post-960-to-968-observation-2026-11-25.json`
+- `docs/provenance/post-968-to-987-observation-2026-11-26.json`
+- `docs/provenance/post-987-to-998-observation-2026-11-27.json`
+- `docs/provenance/post-998-to-1015-observation-2026-11-28.json`
+- `docs/taxonomy/FULL_HISTORY_CLASSIFICATION_2026-11-15.md`
+- `docs/taxonomy/full-history-classification-2026-11-15.json`
+
+### EXPERIMENTAL_FRAMEWORK · 6 added paths
+
+- `framework/fixtures/external-transfer/nf-core-LICENSE.txt`
+- `framework/fixtures/external-transfer/openfold-LICENSE.txt`
+- `framework/fixtures/external-transfer/openfold-inference.txt`
+- `framework/fixtures/external-transfer/rnaseq-samplesheet.csv`
+- `framework/fixtures/external-transfer/sources.json`
+- `framework/tests/test_external_transfer.py`
+
+### VALIDATION_AND_REGRESSION · 16 added paths
+
+- `tests/reviewed_framework_paths.py`
+- `tests/test_full_history_classification_2026_11_15.py`
+- `tests/test_nov28_artifact_byte_replay.py`
+- `tests/test_nov28_portable_recovery.py`
+- `tests/test_post_868_run_delta.py`
+- `tests/test_post_889_run_delta.py`
+- `tests/test_post_915_run_delta.py`
+- `tests/test_post_932_schedule_quality.py`
+- `tests/test_post_939_run_delta.py`
+- `tests/test_post_949_run_delta.py`
+- `tests/test_post_960_run_delta.py`
+- `tests/test_post_968_run_delta.py`
+- `tests/test_post_987_run_delta.py`
+- `tests/test_post_998_artifact_replay.py`
+- `tests/test_post_998_run_delta.py`
+- `tests/test_source_bound_quality.py`
+
+**AUDIT / REVIEW / REPLAY:** The 101 current Markdown paths exactly equal the 101 registered documentation paths. No tracked cache, temporary, backup, log or case-collision candidate matched the bounded filename scan. The six structural data placeholders are intentional, not results. The 44 changed prior paths include versioned living documentation, code/tests and native production updates; earlier frozen provenance JSON, dated historical reports and original taxonomy registers are not rewritten by this review. Do not infer deletion of private scratch or GitHub caches. The [current provenance and Artifact visibility correction](../provenance/README.md#december-1--origin-to-current-governance-artifact-visibility-correction-and-independent-replay) and [open-claim follow-through](../CLAIM_VERIFICATION_GAPS.md) retain evidence gaps. No deletion, rename, new Release, DOI, scientific conclusion, institutional change or external production write is authorized by this overlay.
+
+**Disposition:** `CURRENT_PATH_OVERLAY_RECONCILED / NO_CHANGE_REQUIRED_FOR_DELETION / HISTORICAL_EXECUTION_REPLAY_PARTIAL`.
