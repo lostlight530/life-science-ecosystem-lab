@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ls-research-workflows"
+version = "0.1.0"
+description = "Independent, offline life-science computational research workflows"
+readme = "README.rst"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+dependencies = []
+
+[project.scripts]
+ls-research-workflow = "ls_research_workflows.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
