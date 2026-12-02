@@ -13,6 +13,7 @@ import unittest
 
 from life_science_ecosystem_lab.lifecycle.state import StateRoots, verify_state
 from reviewed_framework_paths import REVIEWED_FRAMEWORK_PATHS
+from reviewed_workflow_paths import REVIEWED_WORKFLOW_PATHS
 from accepted_production_history import authorized_native_append_paths
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -91,6 +92,8 @@ class CompleteHistoryClassificationTests(unittest.TestCase):
                        if path.startswith(prefix)]
             if path in REVIEWED_FRAMEWORK_PATHS:
                 matches.append("EXPERIMENTAL_FRAMEWORK")
+            if path in REVIEWED_WORKFLOW_PATHS:
+                matches.append("INDEPENDENT_RESEARCH_WORKFLOW")
             if path in accepted_append and path.startswith("data/"):
                 matches.append("ACCEPTED_PRODUCTION_STATE")
             self.assertEqual(len(matches), 1, f"UNCLASSIFIED_NEW_PATH: {path}")
