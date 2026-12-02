@@ -1,6 +1,6 @@
 # Getting started
 
-This guide is for someone who just cloned the public repository. It gives **separate starting points** for three established peer software assets and the experimental independent Framework. No model API key, Skills package, persistent database server or remote execution service is required.
+This guide is for someone who just cloned the public repository. It gives **separate starting points** for three established peer software assets and the two experimental components, Framework and Research Workflows. No model API key, Skills package, persistent database server or remote execution service is required.
 
 ## Prerequisites
 
@@ -13,7 +13,7 @@ ls-knowledge --help
 ls-bio --help
 ```
 
-One root Python distribution intentionally supplies **three independent commands**; they are not three separately published PyPI packages. The optional experimental Framework has its own separate Python distribution and install command in Path E.
+One root Python distribution intentionally supplies **three independent commands**; they are not three separately published PyPI packages. The experimental Framework and Research Workflows each have a separate Python distribution and install command in Paths E and F.
 
 ## Path A — Evidence Tool only (offline)
 
@@ -113,6 +113,7 @@ Before treating a run as successful durable knowledge, inspect its actual run ev
 | Symptom | What to check |
 | --- | --- |
 | `ls-knowledge`, `ls-evidence` or `ls-bio` not found | Run `python -m pip install -e .` in your active Python environment |
+| `ls-framework` or `ls-research-workflow` not found | Install the corresponding separate distribution in the active environment; see Paths E and F |
 | `cwltool` not found | Install the optional `cwltool` reference runner |
 | GitHub collect fails | Network, source registry, source ref/path and API rate limit |
 | `projection_eligible=false` | Inspect source diagnostics; do not treat missing documents as verified deletions |

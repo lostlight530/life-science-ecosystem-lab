@@ -22,7 +22,7 @@
 **四资产分界 / Four-asset boundary:** 原生 Knowledge Workflow 是唯一受门禁约束的 `data/` 接受路径，Evidence CLI、Bio CLI 和独立 Framework 不会因为组合调用而继承写入授权 / Only the guarded native lifecycle owns accepted knowledge writes, no peer asset or Agent proposal inherits that authority
 
 
-This project's independent Workflow, two Tools and separate experimental Framework produce **bounded engineering evidence**, not clinical/biological correctness or external platform certification. Determine *exactly which artifact, version, command and check* supports a statement.
+This project's established Workflow and two Tools, experimental Framework and experimental Research Workflows produce **bounded engineering evidence**, not clinical/biological correctness or external platform certification. Determine *exactly which artifact, version, command and check* supports a statement.
 
 For an end-to-end **read-only replay with negative controls and claim-level review fields**, see [Cross-asset evidence replay](EVIDENCE_REPLAY_PROTOCOL.md). For cross-service identity, version and standards compatibility, see [Interoperability review](INTEROPERABILITY_REVIEW.md). These guides add no new executable guarantee.
 
@@ -37,6 +37,8 @@ For an end-to-end **read-only replay with negative controls and claim-level revi
 | Independent Framework assessment | Exact local-byte check, method-domain declarations, typed lineage findings and synthetic adversarial cases | That method execution actually occurred, a biological sample was identified, or a scientific claim was accepted |
 | GitHub native durable lifecycle | Completed scheduled/authorized job **plus** accepted `data/` commit and state verification | That third-party registries accepted or independently reproduced the software |
 
+The independent research workflow adds a separate evidence surface: fixed-input, fixed-reference protein quality computation plus report digest and declared-lineage assessment. `COMPLETED` and software-contract `PASS` do not override input warnings or establish scientific validity. `NOT_REVIEWED`, `NOT_ASSESSED` and `NONE` preserve review, scientific and production authority boundaries. See [its component guide](../workflows/README.rst).
+
 ## Required pull-request verdict
 
 The required validation workflow starts four independent domains on every pull request and `main` push: `Repository contracts`, `Knowledge Workflow`, `Evidence Tool` and `Portable package`. Their diagnostic artifacts use failure-safe upload steps, but the checks themselves are not allowed to continue on error. The aggregate `validate` check preserves the existing required-check name and succeeds only when all four domain results are `success`
@@ -44,6 +46,8 @@ The required validation workflow starts four independent domains on every pull r
 A failed domain does not cancel or skip the other domains, so one run can expose multiple independent defects. A canceled workflow is not converted into a passing verdict. No contributor identity, GitHub App or Bot account receives a bypass. External service reachability and registry acceptance remain outside this required local verdict
 
 Framework changes additionally run the independent `standalone-framework` Linux check and `windows-cross-platform` check. The Windows check is evidence that repository line-ending policy preserves exact fixture bytes and deterministic output; it does not expand the required aggregate verdict or claim scientific portability
+
+The separate research-workflow CI installs the experimental distribution and runs its own tests on Linux/Python 3.11 and Windows/Python 3.12. It is not part of the original aggregate `validate` verdict. Neither a successful aggregate nor independent CI alone proves server-enforced merge protection.
 
 ## Framework evidence levels and strict abstention
 

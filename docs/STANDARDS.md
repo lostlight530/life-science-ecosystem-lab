@@ -29,7 +29,7 @@ This document lists supported *software-interface mappings*, not certifications.
 | CWL 1.2 | `.github/knowledge/main.cwl` | Offline, reference-runner-tested computational sub-workflow |
 | Bioschemas | `metadata/bioschemas-*.jsonld` | Separately named workflow and tool identities; self-description is not third-party certification |
 | Citation File Format 1.2.0 | `CITATION.cff` | Frozen v0.4.0 three-asset software citation and Zenodo DOI |
-| CodeMeta 3.0 | `codemeta.json` | Current repository component inventory, including the later experimental Framework boundary |
+| CodeMeta 3.0 | `codemeta.json` | Current repository source inventory, including both experimental components; root software version remains 0.4.0 |
 | W3C PROV-O / SKOS | Source and relationship export vocabulary guidance | Internal JSONL is not claimed to be RDF or PROV-O/SHACL conformant |
 | FAIR4RS | External research software principles for identity, interoperable interfaces and reuse | Framework's project-defined contract is not independently audited for FAIR4RS conformance |
 | ISA investigation/study/assay | External multi-omics research metadata model | Framework does not parse or validate full ISA investigations or scientific study designs |
@@ -55,7 +55,7 @@ The [Workflow Run RO-Crate changelog](https://www.researchobject.org/workflow-ru
 
 Any future migration must first pin the target generic context and specific profile together, inspect expanded term mappings, build and validate a versioned candidate on frozen inputs, check WorkflowHub/LifeMonitor consumer behavior as an **external** acceptance question, and obtain normal review before changing released descriptors. Existing accepted `data/`, registered archives and DOIs remain historical objects; a local preflight or green CI cannot rewrite their past versions.
 
-The [RDA FAIR4RS Recommendation](https://doi.org/10.15497/RDA00068) and [FORCE11 software citation checklist](https://github.com/force11/force11-sciwg/blob/master/guidance/software_citation_checklist_for_developers.md) distinguish component-specific and version-specific software identities. The earlier `v0.4.0` Zenodo DOI does not encompass or certify the later experimental Framework 0.1.0. [W3C PROV-O](https://www.w3.org/TR/prov-o/) models provenance with entities, activities and agents; similarly named local JSON fields are **not** proof of interoperable PROV-O RDF or independently attested method execution.
+The [RDA FAIR4RS Recommendation](https://doi.org/10.15497/RDA00068) and [FORCE11 software citation checklist](https://github.com/force11/force11-sciwg/blob/master/guidance/software_citation_checklist_for_developers.md) distinguish component-specific and version-specific software identities. The earlier `v0.4.0` Zenodo DOI does not encompass or certify the later experimental Framework 0.1.0 or Research Workflows 0.1.0. The independent Workflows collection is not WorkflowHub 2347 and has no registered version in this repository's evidence. [W3C PROV-O](https://www.w3.org/TR/prov-o/) models provenance with entities, activities and agents; similarly named local JSON fields are **not** proof of interoperable PROV-O RDF or independently attested method execution.
 
 Reference documents:
 
