@@ -46,7 +46,15 @@ def verify() -> None:
     assert codemeta.get('@type')=='SoftwareSourceCode', 'CodeMeta type mismatch'
     assert codemeta.get('softwareVersion')==version, 'CodeMeta version mismatch'
     parts=codemeta.get('hasPart', [])
-    assert len(parts)==4, 'CodeMeta repository component inventory mismatch'
+    expected_parts = {'.github', 'evidence', 'bio_tool', 'framework', 'workflows'}
+    assert len(parts)==len(expected_parts) and {str(part.get('@id', '')).rsplit('/', 1)[-1] for part in parts}==expected_parts, 'CodeMeta current source component inventory mismatch'
+    assert all(str(part.get('@id', '')).startswith('https://github.com/lostlight530/life-science-ecosystem-lab/tree/main/') for part in parts), 'CodeMeta component repository mismatch'
+    workflow=[part for part in parts if str(part.get('@id', '')).endswith('/workflows')]
+    import tomllib
+    workflow_project=tomllib.loads((ROOT/'workflows/pyproject.toml').read_text(encoding='utf-8'))['project']
+    assert workflow[0].get('name')=='LS Research Workflows' and workflow[0].get('version')==workflow_project['version']=='0.1.0', 'Research Workflows package identity mismatch'
+    assert workflow[0].get('developmentStatus')=='experimental', 'Research Workflows maturity mismatch'
+    assert workflow_project['name']=='ls-research-workflows' and workflow_project['scripts']=={'ls-research-workflow': 'ls_research_workflows.cli:main'}, 'Research Workflows CLI identity mismatch'
     framework=[part for part in parts if str(part.get('@id', '')).endswith('/framework')]
     assert framework and framework[0].get('version')=='0.1.0', 'Framework CodeMeta identity mismatch'
     assert framework[0].get('developmentStatus')=='experimental', 'Framework maturity boundary mismatch'

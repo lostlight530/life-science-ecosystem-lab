@@ -1,15 +1,15 @@
 # Life Science Lab · Canonical Architecture
 
-## Three established peer assets plus an experimental independent Framework
+## Three established peer assets and two experimental components
 
 1. **Knowledge Workflow** — `.github/` is the canonical lifecycle and knowledge runtime. The GitHub Actions workflow controls scheduling, source ingestion, knowledge transformation, state recovery, conditional persistence and receipts; a CWL computational sub-workflow offers portable replay
 2. **Evidence Tool** — `evidence/` is an independent Python package and CLI for source identification, immutable provenance, diff/replay, scientific-software documentation checks and independent verdicts
 3. **Bio Tool** — `bio_tool/` is an independent Python package and CLI for bounded protein FASTA/PDB quality analysis, with portable CWL command wrappers
 4. **Framework (experimental)** — `framework/` is an independent Python distribution for *life-sciences cross-domain software engineering contracts*. It is not a Tool, a biological interpretation engine or part of the other three assets. See [ADR](ADR-INDEPENDENT-LS-FRAMEWORK.md)
 
-Each established asset and the experimental Framework can operate independently and interoperate through explicit file/CLI interfaces. **No software entity's identity is defined by that call graph**. The root distribution still packages the three established assets; the Framework is installed separately
+Each established asset has an independently callable entry point. **No software entity's identity is defined by that call graph**. The root distribution packages the three established assets; native Knowledge imports shared Evidence helpers. Framework and Research Workflows install separately; the latter uses pinned reference copies, not live legacy imports.
 
-The frozen `v0.4.0` repository release and its Zenodo DOI cover the three established assets. The Framework was added later as an unreleased experimental component with its own `0.1.0` package identity. Current source metadata lists all four repository components without rewriting the historical release boundary
+The frozen `v0.4.0` release and Zenodo DOI cover the three established assets. Framework 0.1.0 appears in later repository archives, but is not a separately registered release. Research Workflows 0.1.0 entered main on 2026-12-02 after v0.5.1. CodeMeta inventories five current source components without expanding earlier DOI or registry scopes.
 
 ## 中文架构身份与责任分界 / Bilingual architecture and responsibility boundary
 
@@ -23,7 +23,7 @@ The frozen `v0.4.0` repository release and its Zenodo DOI cover the three establ
 
 The experimental [research workflow collection](../workflows/README.rst) is a separate distribution, `ls-research-workflows`, with CLI `ls-research-workflow`. It is not a replacement for the native Knowledge Workflow or a new established asset. Its original four copied modules are commit- and blob-pinned reference implementations; only the new collection owns their update policy. No old package import, native acceptance or external registration is required. The original three-asset and Framework packaging and publication clocks remain distinct.
 
-The existing nine Actions definitions remain unchanged. The [new read-only verification definition](../.github/workflows/life-science-research-workflows.yml) owns only the experimental package installation and tests. It does not join the original four-domain aggregate verdict, schedule a production task or inherit production permissions. Historical registers retain their nine-definition cutoffs; current governance separately classifies the added automation definition and the narrowly scoped research-workflow source, tests, documentation and schema paths. Path classification is not code approval or scientific acceptance.
+The original nine Actions definitions remain unchanged by #104; the repository now contains ten. The [new read-only verification definition](../.github/workflows/life-science-research-workflows.yml) owns only the experimental package installation and tests. It does not join the original four-domain aggregate verdict, schedule a production task or inherit production permissions. Historical registers retain their nine-definition cutoffs; current governance separately classifies the added automation definition and the narrowly scoped research-workflow source, tests, documentation and schema paths. Path classification is not code approval or scientific acceptance.
 
 ## Native lifecycle
 

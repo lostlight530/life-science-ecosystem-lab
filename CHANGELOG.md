@@ -2,6 +2,10 @@
 
 ## Unreleased source changes · root package metadata 0.4.0 (independent GitHub Release clocks)
 
+- 2026-12-02 (#103): add independent experimental `ls-research-workflows` 0.1.0 and its first bounded protein file-quality workflow using four byte-pinned reference implementations; no native write or external registration authority.
+- 2026-12-02 (#104): introduce typed namespace and independent Linux/Windows CI; retain all nine original definitions, aggregate verdict, accepted state and source.
+- Consolidate current documentation navigation and source metadata through Dec 2 without rewriting archived releases, accepted evidence or historical observations.
+
 - Reconstruct and classify the complete public LS Git history from its October 16 root through 250 main-reachable commits, 57 PR objects and 274 tracked blobs at a fixed source SHA; normalize nine Action roles and the additive 684-Run cutoff while preserving original immutable names and source denominators. Correct misleading living document titles and navigation without editing native assets, Framework, formal data/, schedules, old evidence or external metadata. This is documentation/verification classification, not a new scientific result or release. Existing GitHub v0.5.0 tag and v0.4.0 package metadata are distinct versioned objects.
 
 - Strengthen the invariant eight-stage methodology with failure-to-cause replay, independent historical Git tree/manifest counterexamples, unchanged-or-versioned contract oracles and explicit confidence bounds; correct predecessor engineering attribution with privacy-minimized cross-repository Git/Actions sources, distinguish two identically themed but separate February Workflows, and add offline negative/positive-case regression. No production `data/`, instrumented Tool, Framework, Action schedule, institutional record or historical frozen archive is modified
@@ -53,12 +57,9 @@
 - Refresh source metadata from software version 0.3.0 to 0.4.0 for the three independently callable assets; no hosted package release or third-party registry accession asserted
 - Integrate the LifeMonitor GitHub App's verified repository check with a minimal issue-check configuration inheriting global branch/tag tracking
 
-
 - Archive independently checked real protein Agent/Tool/Workflow field-run metrics, artifact checksum, provenance identities and bounded non-claims under evidence/field-tests
 
-
 - Real external-Agent protein-structure prediction field case: six pinned GitHub sources, four native topics, seven SHA-verified FASTA/PDB/JSON examples, independent Evidence Tool inspection, CWL replay, FTS5 search and isolated acceptance/no-change lifecycle
-
 
 - Introduce optional proposal-only external Agent research handoff (AGENTS.md, Jules/GPT-style SOP and task template, JSON example and CLI validator), without a new Agent service or write permission
 - Verify tracked repository cleanliness and ignore more developer-only caches/scratch paths while preserving accepted source history, production data, field evidence and receipts

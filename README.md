@@ -1,167 +1,87 @@
 # Life Science Ecosystem Lab
 
-**Three established independent research-software assets plus one experimental independent cross-domain software engineering Framework**
+**Research software engineering for life sciences — three established assets and two independent experimental components**
 
-This open-source repository contains **three established independently callable research-software assets**, plus a separately packaged, experimental **Life Sciences Cross-Domain Software Engineering Framework**. Each can be tested independently and combined through explicit public file/CLI contracts. GitHub Actions operates the Knowledge Workflow; it is the native execution environment for that asset, not a fourth asset. External Agents and human research are independent collaborators, **not runtime requirements**.
+生命科学与开放科研软件工程实验室：科研方法固定，研究问题、领域算法及执行者可替换；以实际运行、来源、独立验证和人类审核为证据，不以绿色 CI 代替科学结论。
 
-| Asset | Execution | Primary output |
+LS is open-source research software, not an Agent runtime, biological inference service or clinical system. GitHub Actions is execution infrastructure; human and heterogeneous Agent collaborators are optional.
+
+## Software and ownership
+
+| Component | Entry point | Owned behavior |
 | --- | --- | --- |
-| [Knowledge Workflow](.github/README.md) | `ls-knowledge` / native GitHub Actions / CWL | Accepted source-linked knowledge, graph and receipts |
-| [Evidence Tool](evidence/README.md) | `ls-evidence` independently | Software and evidence checks, JSON/Markdown/SARIF |
-| [Bio Tool](bio_tool/README.md) | `ls-bio` independently / CWL wrappers | Real protein FASTA/PDB file analysis and bounded JSON results |
-| [Framework — experimental](framework/README.md) | Separate `pip install -e ./framework` / `ls-framework` | Life-science cross-domain software-contract and lineage assessment, not biological interpretation |
+| [Knowledge Workflow](.github/README.md) | `ls-knowledge`, native lifecycle and portable CWL | Source-cited knowledge, graph, memory and guarded accepted-state receipts |
+| [Evidence Tool](evidence/README.md) | `ls-evidence` | Evidence collection, validation, static inspection and reports |
+| [Bio Tool](bio_tool/README.md) | `ls-bio`, CWL adapters | Bounded protein FASTA/PDB quality calculations |
+| [Experimental RSE Framework](framework/README.md) | `ls-framework` | Local byte identity, declared method and lineage contracts |
+| [Experimental Research Workflows](workflows/README.rst) | `ls-research-workflow` | First independent protein file-quality pipeline using fixed reference code |
 
-## Independent research development
+The first three assets belong to the frozen v0.4.0 baseline. The two experimental components are not additional established assets. Only guarded native Knowledge acceptance can persist `data/`. The root distribution packages the three established commands; native Knowledge imports shared Evidence helpers. Independently callable does not mean fully decoupled.
 
-The separately packaged [LS Research Workflows](workflows/README.rst) is an experimental, repository-local workflow collection introduced after the established three assets and Framework. Install it independently with `python -m pip install --no-deps ./workflows`; use `ls-research-workflow --help`. Its first protein file-quality pipeline composes fixed reference implementations without importing the installed established packages or writing native `data/`. The [separate verification workflow](.github/workflows/life-science-research-workflows.yml) tests this package without changing the original nine Actions definitions or their aggregate validation verdict.
+Three Python distributions (Python 3.11+, no declared third-party runtime dependencies): `life-science-ecosystem-lab` 0.4.0, `life-sciences-rse-framework` 0.1.0 and `ls-research-workflows` 0.1.0. See [Architecture](docs/ARCHITECTURE.md) and [Public Interfaces](docs/PUBLIC_INTERFACES.md).
 
-This is a new development identity, not another established asset, a migration of Knowledge, an external WorkflowHub registration or a retroactive addition to any archived release. WorkflowHub 2347 remains the portable Knowledge Workflow publication. Historical counts and evidence below remain date-scoped.
+## First use
 
-## From original pilot to independently audited research software
-
-The [initial October 30 root-to-cutoff reconstruction](docs/REPOSITORY_HISTORY_AND_PROVENANCE.md) correctly records **234 commits / 42 PR objects / 531 visible Runs at its historical cutoff**; it is not a permanently live total. The [full first-day-to-November-3 classification](docs/taxonomy/README.md) pins a later **250 main-reachable Commit / 57 PR / 274 tracked-blob** census at source main [94f5f087](https://github.com/lostlight530/life-science-ecosystem-lab/commit/94f5f0875e7f590846781e5557912730bc482221), while the [additive provenance registry](docs/provenance/README.md) reaches a separate **684-visible-Run** cutoff. The LS Git root is October 16, 2026; the February 15–17 engineering antecedent belongs to an independent predecessor repository. The accepted Knowledge state had four Receipts and four chained events at this source cutoff. These separate versioned evidence surfaces do not constitute independent scientific verification or current third-party certification.
-
-## Heterogeneous Agent cohort research
-
-[**谁说 Agent 集群不可以科研？ — An auditable multi-Agent research case**](docs/AGENT_CLUSTER_RESEARCH_CASE.md) documents three externally submitted contributions (local IDE, cloud observer, desktop Codex), their GitHub reviews, accepted corrections and evidentiary limits. [Decision ledger](docs/AGENT_REVIEW_DECISIONS.md) preserves the difference between a claim, its correction, code acceptance and independent scientific proof. Multiple Agent contributions are inspectable, but Agent runtime identity and independent scientific reproduction are not inferred from a shared Git account.
-
-## Daily institutional and project self-checks
-
-[**Daily fixed self-check SOP**](docs/DAILY_SELF_CHECK.md) runs two fully isolated, read-only checks: [institutional official public references](checks/institutional/README.md) and [our custom repository contracts](checks/project/README.md). Their JSON reports, document inventories and 30-day GitHub Artifacts are separate. External endpoint HTTP observations are not official uptime verification, external registry accession or LS Login authorization.
-
-Research scope selection belongs to the separate Knowledge Workflow. Its closed profile registry currently offers production `native` and read-only `protein_structure` executions. The protein field workflow is a dedicated rendering of that isolated profile; the daily self-check does not select research subjects or approve evidence sources.
-
-## First use: four independent paths
-
-**1. Try the Tool without network access or executing research code**
+Run from the repository root in a clean Python environment. CWL replay additionally requires cwltool; online collection requires approved sources and network access.
 
 ```sh
-python -m pip install -e .
-ls-evidence inspect --root . --output build/inspection.json --markdown build/inspection.md --sarif build/inspection.sarif
-```
-
-**2. Reproduce the computational knowledge sub-workflow using synthetic fixtures**
-
-```sh
-python -m pip install cwltool
-mkdir -p build/replay
-cwltool --no-container --outdir build/replay .github/knowledge/main.cwl .github/knowledge/test/workflow-job.yml
-ls-knowledge graph project --knowledge build/replay/knowledge.json --output-dir build/graph
-ls-knowledge graph verify --dir build/graph --knowledge build/replay/knowledge.json
-ls-knowledge graph search --dir build/graph --query workflow --limit 5 --hops 1
-```
-
-**3. Analyze real protein FASTA/PDB files independently**
-```sh
-ls-bio protein-fasta --input .github/bio/test/example.fasta --output build/fasta-quality.json
-ls-bio protein-pdb --input .github/bio/test/example.pdb --output build/pdb-quality.json
-```
-`ls-bio` parses biological files; it does not claim protein structure prediction or clinical utility. See [Bio Tool](bio_tool/README.md).
-
-**4. Assess an experimental cross-domain software bundle independently**
-
-```sh
+python -m pip install --no-deps -e .
+ls-evidence --help
+ls-knowledge --help
+ls-bio --help
 python -m pip install --no-deps -e ./framework
-ls-framework assess --bundle framework/fixtures/software-cross-domain.json --root framework/fixtures --output build/framework/assessment.json
+ls-framework --help
+python -m pip install --no-deps -e ./workflows
+ls-research-workflow --help
 ```
 
-`ls-framework` validates bounded software contracts, local byte identity and declared lineage. It does not execute scientific methods or establish biological truth. See [Framework](framework/README.md).
-
-Run from the cloned **repository root** with Python 3.11+. The CWL replay is offline *after installing the required packages* and uses **synthetic**, not live, GitHub observations. For detailed instructions, networked collection, exit statuses and troubleshooting, see [Getting Started](docs/GETTING_STARTED.md).
-
-## Release and citation identity
-
-| Object | Identifier | What it identifies |
-| --- | --- | --- |
-| Three established assets, citation baseline `0.4.0` | [Version DOI 10.5281/zenodo.23447089](https://doi.org/10.5281/zenodo.23447089) | The Knowledge Workflow, Evidence Tool and Protein File Audit baseline |
-| Repository archive `v0.5.0` | [Version DOI 10.5281/zenodo.23839899](https://doi.org/10.5281/zenodo.23839899) | The three established assets plus the separately packaged experimental Framework `0.1.0` |
-| Repository archive [`v0.5.1`](https://github.com/lostlight530/life-science-ecosystem-lab/tree/v0.5.1) | [Version DOI 10.5281/zenodo.24249719](https://doi.org/10.5281/zenodo.24249719) | November 15 full-history provenance and research failure atlas checkpoint |
-| Repository software family | [Concept DOI 10.5281/zenodo.23447088](https://doi.org/10.5281/zenodo.23447088) | All repository versions |
-
-`CITATION.cff` remains on the v0.4.0 three-asset citation target; it is not silently rewritten to the broader v0.5.0 repository archive. These version DOIs identify different immutable scopes, while the current `main` branch remains an evolving repository state.
-
-### 软件版本与长期数据 / Software citation and longitudinal provenance
-
-**中文**：本仓的 Knowledge Workflow、Evidence Tool、Bio Tool 三项独立资产与实验性 Framework 不应混为一个能力对象；`CITATION.cff` 的 0.4.0 与 version DOI `10.5281/zenodo.23447089` 是三资产基线；GitHub `v0.5.0` 与 version DOI `10.5281/zenodo.23839899` 包含后续实验性 Framework；concept DOI `10.5281/zenodo.23447088` 是软件家族；包版本、Framework 版本和 Release 版本有独立生命周期，不能为统一展示而擅自修改
-
-**English**: The three established assets and experimental Framework have separate scopes. CFF 0.4.0 and version DOI `10.5281/zenodo.23447089` name the three-asset baseline; GitHub v0.5.0 and version DOI `10.5281/zenodo.23839899` identify the later repository archive containing the Framework; concept DOI `10.5281/zenodo.23447088` names the software family. Package, Framework and release versions have independent clocks
-
-**中文数据边界**：阶段展示必须区分冻结 Git 快照、main 当前提交、Actions 可见运行数、聚合 observation 和 `data/` 已接受状态；保留各自的时间截止点和原始分母，不把历史统计写成当前实时值
-
-**English data boundary**: Stage displays keep frozen Git snapshots, current main, Actions-visible run counts, aggregated observations and accepted `data/` states separate, each with its own cutoff and denominator; historical counts are not live figures
-
-## How the repository is organized
-
-```text
-.github/                  Native knowledge lifecycle (Actions, CWL, runtime, guards)
-evidence/                 Independent installed Evidence Tool, profiles and schemas
-bio_tool/                 Independent protein FASTA/PDB analysis package
-framework/                Independent experimental cross-domain software engineering package
-workflows/                Independent experimental scientific workflow collection (fixed reference code)
-data/                     Git-tracked accepted inputs, graph, memory and receipts
-metadata/                 Public Bioschemas descriptors and standards-status data
-docs/                     Current methods, scope, interfaces and governance
-  taxonomy/               Canonical classifications, full original-ID registers and corrections
-  provenance/             Dated Git/PR/Actions frozen observations, corrections and indices
-  lessons/                Public failure modes and reproducible engineering experience
-tests/                    Executable regression and integration contracts
-ro-crate-metadata.json    Workflow and testing research-object metadata
-codemeta.json             Current repository component inventory, including the experimental Framework boundary
-CITATION.cff              Citation and version DOI for the released v0.4.0 three-asset baseline
-.gitattributes            Cross-platform LF and binary rules for reproducible byte verification
-```
-
-[Canonical history naming / classification](docs/taxonomy/README.md) · [Optional external Agent handoff](docs/AGENT_COLLABORATION.md) · [Documentation index](docs/README.md) · [Public interfaces](docs/PUBLIC_INTERFACES.md) · [Understanding verification](docs/VERIFYING_RESULTS.md) · [Architecture](docs/ARCHITECTURE.md) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md)
-
-## Independent Framework pilot
-
-For evidence-safe CLI output paths, strict `INDETERMINATE` handling and limits of software-versus-science assurance, consult the [independent Framework assurance matrix](framework/docs/ASSURANCE.md).
-
-The experimental [Framework](framework/README.md) is a **software-engineering** peer focused on versioned, bounded contracts across different life-science data systems. The frozen genomics/microscopy example uses synthetic JSON fixtures and tests local byte identity, declared method applicability, lineage and failure boundaries — **it performs no omics integration or scientific inference**. See [independent architecture decision](docs/ADR-INDEPENDENT-LS-FRAMEWORK.md)
-
-It also provides an [independent synthetic contract challenge](framework/docs/CONTRACT_CHALLENGE.md), which exercises invalid inputs and correct abstention without introducing a scientific inference engine or modifying existing Workflow/Tool contracts
-
-Its package version is `0.1.0` and it remains unreleased and unregistered as a separate external asset. The repository's `v0.4.0` Zenodo software DOI and WorkflowHub record describe the earlier released three-asset baseline and portable Knowledge Workflow, not this experimental Framework.
-
-## Current capabilities and limits
-
-- The Knowledge Workflow collects only **approved public GitHub sources**, verifies Git object/content identity, constructs a source-cited knowledge map and rebuildable JSONL graph, and supports bounded SQLite FTS5/BM25 search. Manual runs select only reviewed profiles from `evidence/profiles/workflow-profiles.json`; scheduled production always selects `native`. Persistence is gated by native authority, evidence completeness, state checks, `main` world-line, and a `data/`-only write boundary.
-- The Evidence Tool provides source collection, aggregation, validation, advisory discovery, local Markdown-link auditing, and a standalone **nonexecuting** external-repository inspection function. Its reports distinguish findings from unknown or unverified outcomes.
-- The third Bio Tool performs actual protein FASTA/PDB processing with bounded input sizes, deterministic composition/residue summaries and no model inference.
-- The experimental Framework verifies bounded cross-domain software bundles, rejects missing multi-asset lineage, and runs on Linux and Windows. Its verdict is an engineering-contract result only.
-- Graph `SOURCE_MATCH` edges are **document-topic matches**, not proven scientific, biological or causal relations. Metadata validation is not scientific validity or external certification.
-- Accepted receipts distinguish `snapshot_id` from `execution_id` and classify selected document-content changes separately from provenance-only changes. Final production validation rejects a placeholder-only `data/` tree.
-- The first verified live production snapshot was accepted on 2026-10-17 in [Run 38995485443](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/38995485443) and [Commit b2d1d31](https://github.com/lostlight530/life-science-ecosystem-lab/commit/b2d1d31f715275823f7ea0440d0a14a552f35e2a). This historic acceptance does **not** establish recurring schedule success or any external scientific certification.
-
-Standards-facing descriptors exist for CWL, RO-Crate, Bioschemas, CFF and CodeMeta. The released baseline has a [Zenodo software DOI](https://doi.org/10.5281/zenodo.23447089), while the portable workflow has an independent [WorkflowHub version DOI](https://doi.org/10.48546/workflowhub.workflow.2347.2). Current external records and their evidence boundaries are maintained only in [standards status](docs/STANDARDS.md); local metadata alone is not proof of registration or scientific validity.
+Use [Getting Started](docs/GETTING_STARTED.md) for complete runnable examples and [component guides](docs/README.md) for input/output contracts. The new workflow takes an independently pinned input SHA-256 and outputs JSON to stdout. Keep transient reports under ignored `build/` or outside the checkout.
 
 ## Reusable research methodology
 
-The stable research lifecycle—define, pin, qualify, execute, evaluate, audit, review and replay—applies across replaceable scientific examples, not just the existing protein-data demonstration. See [Research Methodology](docs/RESEARCH_METHODOLOGY.md) and `ls-evidence validate-research-case` for a domain-neutral, proposal-only evidence envelope. File-format parsers and individual scientific algorithms are examples of the method, not its scientific or ecosystem limits.
+**DEFINE → PIN → QUALIFY → EXECUTE → EVALUATE → AUDIT → REVIEW → REPLAY**
 
-## Independent replay and external evidence review
+[Research Methodology](docs/RESEARCH_METHODOLOGY.md) fixes evidence stages, not the research domain. Distinguish software correctness, evidence validity, method suitability and scientific validity. `SOURCE_MATCH` means document-topic matching, not biological or causal inference. Preserve failure, abstention and unknowns.
 
-The [cross-asset evidence replay protocol](docs/EVIDENCE_REPLAY_PROTOCOL.md) supplies runnable read-only examples, negative and unavailable controls, a falsifiable transferability study design, and an explicit claim-review worksheet without changing any existing runtime. The [external interoperability review](docs/INTEROPERABILITY_REVIEW.md) separates current upstream RO-Crate profile versions, frozen repository/registry records, service permissions and independently observed metadata changes. These are research review guides, not new CI gates, software releases or external certifications.
+[Scope](docs/SCOPE.md) · [Verification](docs/VERIFYING_RESULTS.md) · [Evidence replay](docs/EVIDENCE_REPLAY_PROTOCOL.md) · [Agent collaboration](docs/AGENT_COLLABORATION.md) · [Agent research case](docs/AGENT_CLUSTER_RESEARCH_CASE.md) · [Review decisions](docs/AGENT_REVIEW_DECISIONS.md)
 
-## Ongoing verification
+## How the repository is organized
 
-The read-only [continuity check](.github/workflows/life-science-continuity.yml) validates the accepted Git-backed state independently of the production scheduler. The Evidence Tool also offers bounded offline `audit-knowledge` for reproducibility and cross-version selection changes and `audit-ecosystem` for local standards readiness. A reproducible CWL-main archive including all three source assets can be created using `.github/scripts/build_portable_workflow_crate.py`. None of these actions implies external platform registration or scientific verification.
+| Path | Responsibility |
+| --- | --- |
+| `.github/` | Established Knowledge runtime, native lifecycle, portable CWL/adapters and Actions |
+| `evidence/` | Evidence algorithms, reviewed profiles, schemas and field evidence |
+| `bio_tool/` | Protein-file computation |
+| `framework/` | Independent experimental RSE package, tests and fixtures |
+| `workflows/` | Independent experimental computational workflow package and tests |
+| `data/` | Accepted inputs, graph, memory and receipts |
+| `checks/` | Institutional reference and project-owned checks |
+| `docs/` | Professional guides, taxonomy, provenance and lessons |
+| `tests/` | Established regression and live governance |
+| `metadata/` | Reviewed standards and external-record metadata |
 
-## Development, identity and responsible use
+## Execution and current evidence
 
-```sh
-python -m unittest discover -s tests -v
-ls-evidence audit-docs --root . --files evidence/profiles/docs.json --output build/docs-audit.json
-python .github/scripts/check_metadata.py
-python .github/scripts/check_publication_boundary.py
-```
+Ten Actions definitions: the original nine and [independent Research Workflows CI](.github/workflows/life-science-research-workflows.yml). The original four-domain aggregate `validate` verdict is unchanged. The new CI installs and tests its own package on Linux and Windows. [Daily self-check](docs/DAILY_SELF_CHECK.md) separates institutional references from project contracts; [continuity](.github/workflows/life-science-continuity.yml) checks accepted state. Only authorized native acceptance can persist governed data.
 
-The software is MIT licensed. Cite the released baseline recorded in [CITATION.cff](CITATION.cff). The experimental Framework is not part of that frozen `v0.4.0` release. Never submit credentials, private research material or health/person-level data to public issues, Actions artifacts or PRs. The [public maintenance policy](docs/MAINTENANCE.md) explains the security and publication boundary.
+**Dated source observation — 2026-12-02, [65d78185](https://github.com/lostlight530/life-science-ecosystem-lab/commit/65d78185d96eab321694bb935ad40761a6960c55), after [#103](https://github.com/lostlight530/life-science-ecosystem-lab/pull/103) and [#104](https://github.com/lostlight530/life-science-ecosystem-lab/pull/104):** 402 tracked blobs, ten Actions definitions, eight accepted events/receipts through Nov 30, seven archived candidates, four sources, fifteen records, three topics, seventeen entities and twenty-six relations. Four main-push checks succeeded; the conditional Bio pinned-field Job skipped on push after passing on the PR. These are version-bound observations, not live totals or new scientific findings. See [current and historical evidence](docs/README.md) and [open claims](docs/CLAIM_VERIFICATION_GAPS.md).
 
-**Latest source-pinned file governance (2026-11-07):** [complete 309-current/47-historical-only classification, naming and safe-deletion review](docs/taxonomy/COMPLETE_FILE_GOVERNANCE_2026-11-07.md). Historical snapshots above remain correct at their own cutoffs; the latest file audit finds no source-backed tracked garbage to delete and does not change accepted research data or external registration status
+## Release and citation identity
 
-## 2026-11-15 · Verified first-day-to-current source classification and reusable failure lessons
+| Object | DOI | Scope |
+| --- | --- | --- |
+| [v0.4.0](https://github.com/lostlight530/life-science-ecosystem-lab/releases/tag/v0.4.0) | [10.5281/zenodo.23447089](https://doi.org/10.5281/zenodo.23447089) | Frozen three-asset baseline |
+| [v0.5.0](https://github.com/lostlight530/life-science-ecosystem-lab/releases/tag/v0.5.0) | [10.5281/zenodo.23839899](https://doi.org/10.5281/zenodo.23839899) | Repository archive containing the experimental Framework |
+| [v0.5.1](https://github.com/lostlight530/life-science-ecosystem-lab/releases/tag/v0.5.1) | [10.5281/zenodo.24249719](https://doi.org/10.5281/zenodo.24249719) | Nov 15 provenance and failure atlas |
+| Software family | [10.5281/zenodo.23447088](https://doi.org/10.5281/zenodo.23447088) | Concept DOI |
+| [WorkflowHub 2347 version 2](https://workflowhub.eu/workflows/2347) | [10.48546/workflowhub.workflow.2347.2](https://doi.org/10.48546/workflowhub.workflow.2347.2) | Frozen portable Knowledge CWL, not the whole repository or new Workflows |
 
-[Complete root-to-November-15 Git/PR/File/Actions classification](docs/taxonomy/FULL_HISTORY_CLASSIFICATION_2026-11-15.md) · [299-Commit / 76-PR / 331-current + 53 historical-only path / 868-Run evidence ledger](docs/taxonomy/full-history-classification-2026-11-15.json) · [849→868 native quality and Job evidence](docs/provenance/POST_849_TO_868_RECONCILIATION_2026-11-15.md) · [Evidence-backed research software failure atlas](docs/lessons/2026-11-15-generalizable-research-software-failure-catalog.md)
+These DOI associations are repository records, not newly verified external responses. [CITATION.cff](CITATION.cff) retains the v0.4.0 citation target. CodeMeta inventories current source components with the root package version and separate experimental versions. New Workflows are not part of previous releases or registrations. See [Standards](docs/STANDARDS.md) and [Interoperability Review](docs/INTEROPERABILITY_REVIEW.md). Registry presence, monitoring and local metadata do not confer scientific certification.
 
-These are **date-scoped, additive GitHub source observations**, not a replacement for frozen v0.4.0/v0.5.0 publication, the three independent assets, experimental Framework, accepted native data, external provider identity or biological truth. Previous errors, correction history and historical names remain inspectable.
+## History, development and responsible use
+
+The LS Git root is 2026-10-16; the February engineering antecedent belongs to a distinct predecessor. Preserve earlier censuses, Agent submissions, failures, corrections and dates in the [taxonomy](docs/taxonomy/README.md), [provenance registry](docs/provenance/README.md), [origin reconstruction](docs/REPOSITORY_HISTORY_AND_PROVENANCE.md) and [failure atlas](docs/lessons/2026-11-15-generalizable-research-software-failure-catalog.md). Their numbers are historical, not live. The first accepted snapshot is anchored by [Run 38995485443](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/38995485443).
+
+[Documentation index](docs/README.md) · [Maintenance](docs/MAINTENANCE.md) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md) · [AGENTS](AGENTS.md) · [Changelog](CHANGELOG.md)
+
+MIT licensed. Keep credentials, private material and controlled or personal health data out of public Git and Artifacts. Review exact-head applicable CI before merging; passing checks are not server-enforced protection, registry acceptance or scientific validity.
