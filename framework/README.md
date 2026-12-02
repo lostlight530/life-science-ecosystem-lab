@@ -65,7 +65,7 @@ The report preserves canonical input digest, typed findings, bounded metrics and
 
 ## Governance
 
-This proposed fourth independent *framework* entity is additive to the existing three assets and does not create a fourth Tool
+This separately packaged experimental *framework* is additive to the established three assets and is not a fourth Tool. It appears in the v0.5.0 repository archive, but is not separately registered. The later independent Research Workflows collection is a different development object; it reuses a pinned reference copy of the contract engine rather than changing this live interface.
 Framework contracts can be consumed by other software, but it cannot promote a proposal to approved sources, production data, third-party registration or scientific fact
 
 The Framework is not included in the repository's frozen `v0.4.0` Zenodo release or WorkflowHub Knowledge Workflow record. A future Framework release or registration would require a separate reviewed version and evidence record

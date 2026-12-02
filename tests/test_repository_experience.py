@@ -45,13 +45,14 @@ class RepositoryExperienceTests(unittest.TestCase):
 
     def test_public_evidence_guide_keeps_peer_proofs_and_refusal_guard_distinct(self):
         guide = (ROOT / "docs/VERIFYING_RESULTS.md").read_text(encoding="utf-8")
-        self.assertIn("## Six independent evidence surfaces", guide)
+        self.assertIn("## Seven independent evidence surfaces", guide)
         for expected in (
             "| Local Tool inspection |",
             "| Evidence collection/aggregation |",
             "| Computational knowledge replay |",
             "| Bio Tool data audit |",
             "| Independent Framework assessment |",
+            "| Independent research workflow report |",
             "| GitHub native durable lifecycle |",
         ):
             with self.subTest(surface=expected):
@@ -103,6 +104,9 @@ class RepositoryExperienceTests(unittest.TestCase):
         self.assertIn("ls-evidence", readme)
         self.assertIn("ls-bio", readme)
         self.assertIn("ls-framework", readme)
+        self.assertIn("ls-research-workflow", readme)
+        self.assertIn("workflows/README.rst", readme)
+        self.assertIn("workflows/README.rst", (ROOT / "docs/README.md").read_text(encoding="utf-8"))
         self.assertIn("docs/GETTING_STARTED.md", readme)
         self.assertIn("CITATION.cff", readme)
         self.assertTrue((ROOT / ".github/workflows/life-science-knowledge.yml").is_file())

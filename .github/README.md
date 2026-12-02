@@ -4,7 +4,7 @@
 
 **Canonical runtime:** [`.github/workflows/life-science-knowledge.yml`](workflows/life-science-knowledge.yml)
 
-This directory owns the scientific knowledge-production lifecycle, including workflow definition, deterministic knowledge projections, contract validation and state transitions. GitHub Actions **executes** the Knowledge Workflow; it is not a fourth independently callable asset
+This directory owns the scientific knowledge-production lifecycle, including workflow definition, deterministic knowledge projections, contract validation and state transitions. GitHub Actions executes Knowledge and independent checks; it is infrastructure, not a software asset
 
 | Location | Role |
 | --- | --- |
@@ -14,6 +14,10 @@ This directory owns the scientific knowledge-production lifecycle, including wor
 | `workflows/validate.yml` | Reproducibility and metadata gate for pull requests |
 | `workflows/life-science-evidence.yml` | Independent verification-tool CI |
 | `workflows/life-science-framework.yml` | Independent Linux and Windows checks for the experimental Framework |
+| `workflows/life-science-research-workflows.yml` | Separate Linux/Windows checks for experimental root Workflows |
+| `workflows/life-science-bio.yml` | Independent Bio CLI/CWL and pinned-source verification |
+| `workflows/life-science-continuity.yml` | Accepted-state continuity |
+| `workflows/life-science-live-evidence.yml` | Read-only source evidence drill |
 | `knowledge/main.cwl` | Portable offline computational sub-workflow and regression fixture |
 | `knowledge/test/` | Workflow replay inputs |
 | `runtime/life_science_ecosystem_lab/` | Native knowledge projection, memory and lifecycle engine |
@@ -26,6 +30,8 @@ The required `validate.yml` workflow uses four actor-neutral, read-only domains:
 **Publication boundaries:** WorkflowHub, LifeMonitor and additional registries require evidence of actual external records; a passing GitHub test is not proof of enrollment. WorkflowHub 2347.2, the private LifeMonitor object, Zenodo release DOI, bio.tools identity and OpenEBench synchronization are separate evidence objects recorded in [standards status](../docs/STANDARDS.md)
 
 **Experimental Framework:** [`../framework/`](../framework/README.md) is a separately installed software-contract package added after the frozen `v0.4.0` three-asset release. Its dedicated workflow preserves the existing Linux check and adds a Windows exact-byte replay check. It is not the WorkflowHub executable, a fourth Tool or a production writer
+
+The independent [Research Workflows](../workflows/README.rst) package is separate from the native runtime and WorkflowHub 2347. Its read-only CI is not part of the original aggregate verdict. Ten Actions definitions exist as of 2026-12-02.
 
 ## Three different customization boundaries
 

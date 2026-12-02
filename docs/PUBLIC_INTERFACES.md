@@ -14,6 +14,7 @@
 | Research Software Evidence Tool (`evidence/`) | 该软件研究对象的实现机制与限制 |
 | Independent Protein Bio Tool (`bio_tool/`) | 该软件研究对象的实现机制与限制 |
 | Experimental Cross-Domain Software Framework (`framework/`) | 该软件研究对象的实现机制与限制 |
+| Experimental Scientific Research Workflows (`workflows/`) | 独立科研计算流程、固定参考实现与输出边界 |
 | Composition | 该软件研究对象的实现机制与限制 |
 | Common methodological contract across research examples | 该软件研究对象的实现机制与限制 |
 
@@ -22,8 +23,7 @@
 
 [First-use commands](GETTING_STARTED.md) · [Result interpretation](VERIFYING_RESULTS.md) · [Documentation index](README.md)
 
-The released `v0.4.0` baseline publishes three peer software assets under one source-code and release identity. The current repository also contains one separately packaged experimental Framework added after that release.
-All four current components are usable by researchers and ordinary programs. None depends on a configured model, a prompt package, or an external Agent.
+The released `v0.4.0` baseline publishes three peer software assets under one source-code and release identity. Current source also contains the separately packaged experimental Framework and Research Workflows. All five CLI entry points can be used by researchers and ordinary programs; none requires a configured model, prompt package or external Agent. The root distribution supplies three entry points, not three distinct distributions.
 
 ## Knowledge Workflow (`.github/`)
 
@@ -75,9 +75,16 @@ The Tool never writes into the inspected research repository. It only writes the
 - Boundary: no scientific method execution, biological inference, production `data/` writes, external registration or certification
 - Release status: experimental version `0.1.0`, not part of the frozen repository `v0.4.0` software DOI or WorkflowHub workflow version
 
+## Experimental Scientific Research Workflows (`workflows/`)
+
+- Distribution `ls-research-workflows` 0.1.0; CLI `ls-research-workflow protein-file-quality --format fasta|pdb --input PATH --sha256 EXPECTED_SHA256` (select one format).
+- Input: one nonempty regular protein file, at most 2,000,000 bytes, with fixed lowercase SHA-256; output: JSON stdout on success, error JSON on stderr and nonzero exit on failure.
+- Four fixed reference source identities are verified before computation. The report separates input quality, evidence binding, engineering assessment and unreviewed scientific status. Temporary staging is removed; the report alone is not a complete run crate.
+- No native persistence, registry authority, biological conclusion or automatic upstream-code update. See [package guide](../workflows/README.rst).
+
 ## Composition
 
-The Knowledge Workflow may call Evidence as an external command, and independent researchers or CWL tools can call Bio Tool on supplied protein files. Evidence can inspect an unrelated repository without importing the knowledge runtime or relying on its scheduler. The Framework remains separately installed and may assess declared software relationships without importing any of the three released assets. Composition uses explicit CLI/file contracts rather than hidden runtime coupling.
+The native Knowledge runtime imports shared Evidence helpers as well as calling Evidence through CLI interfaces; independent callable identity does not imply zero source coupling. The Knowledge Workflow may call Evidence as an external command, and independent researchers or CWL tools can call Bio Tool on supplied protein files. Evidence can inspect an unrelated repository without importing the knowledge runtime or relying on its scheduler. The Framework remains separately installed and may assess declared software relationships without importing any of the three released assets. Use explicit CLI/file contracts for new composition; the fixed-reference research workflow avoids live legacy imports.
 
 External researchers and Agents may use human- or machine-readable outputs independently. They are not an internal runtime stage and cannot promote findings to accepted knowledge without repository governance and independent verification.
 ## Common methodological contract across research examples

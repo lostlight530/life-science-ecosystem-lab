@@ -1,6 +1,6 @@
 # Contributing to Life Science Ecosystem Lab
 
-The repository maintains **three established independent assets plus one experimental, separately installable Framework**, not an Agent/Skills package. Knowledge Workflow behavior belongs to [`.github/`](.github/README.md), independent evidence inspection to [`evidence/`](evidence/README.md), and bounded biological data processing to [`bio_tool/`](bio_tool/README.md). The peer [`framework/`](framework/README.md) evaluates life-sciences **cross-domain software-engineering contracts**, not biological conclusions. See the [documentation index](docs/README.md) before starting.
+The repository maintains **three established independent assets plus two experimental, separately installable components**, not an Agent/Skills package. Knowledge Workflow behavior belongs to [`.github/`](.github/README.md), independent evidence inspection to [`evidence/`](evidence/README.md), and bounded biological data processing to [`bio_tool/`](bio_tool/README.md). The peer [`framework/`](framework/README.md) evaluates life-sciences **cross-domain software-engineering contracts**, not biological conclusions. The experimental [Research Workflows](workflows/README.rst) uses fixed reference code and its own tests; no live legacy imports or automatic registry updates. See the [documentation index](docs/README.md) before starting.
 
 ## Reproduce your proposed change
 
@@ -54,4 +54,4 @@ When proposing a scientific-method or provenance clarification, specify the **ex
 
 Include fixed source and method identities, direct observation times, input bytes or digests, control cases, measurement units, numerator/denominator where relevant, excluded/missing cases, failures, replay boundaries and a responsible reviewer. Preserve disagreements and negative results. Agent-proposed text or schema-valid handoffs remain proposals, not identity attestation or automatic scientific approval.
 
-A documentation-only change must keep the existing Workflow, Evidence Tool, Bio Tool, experimental Framework runtime, source/topic registries, accepted data and historical release metadata unmodified. Verify the **actual** PR check conclusions before merging; do not install an extra external-service or Agent gate to make a prose obligation look executable.
+A documentation-only change must keep the existing Workflow, Evidence Tool, Bio Tool, experimental Framework and Research Workflows runtime, source/topic registries, accepted data and historical release metadata unmodified. Verify the **actual** PR check conclusions before merging; do not install an extra external-service or Agent gate to make a prose obligation look executable.

@@ -2,7 +2,7 @@
   "@context": "https://w3id.org/codemeta/3.0",
   "@type": "SoftwareSourceCode",
   "name": "Life Science Ecosystem Lab",
-  "description": "Three released independently callable research software assets plus an experimental, separately packaged life-sciences software-contract framework",
+  "description": "Current repository source inventory: three established research software assets in root distribution 0.4.0, plus independent experimental RSE Framework and Research Workflows. This is not the frozen v0.4.0 release manifest.",
   "codeRepository": "https://github.com/lostlight530/life-science-ecosystem-lab",
   "url": "https://github.com/lostlight530/life-science-ecosystem-lab",
   "license": "https://spdx.org/licenses/MIT",
@@ -31,6 +31,12 @@
     {
       "@id": "https://github.com/lostlight530/life-science-ecosystem-lab/tree/main/framework",
       "name": "Life Sciences Cross-Domain Research Software Engineering Framework",
+      "version": "0.1.0",
+      "developmentStatus": "experimental"
+    },
+    {
+      "@id": "https://github.com/lostlight530/life-science-ecosystem-lab/tree/main/workflows",
+      "name": "LS Research Workflows",
       "version": "0.1.0",
       "developmentStatus": "experimental"
     }

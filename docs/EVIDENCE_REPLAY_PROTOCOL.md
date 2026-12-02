@@ -23,7 +23,7 @@
 
 [Documentation index](README.md) · [Research methodology](RESEARCH_METHODOLOGY.md) · [Understanding results](VERIFYING_RESULTS.md) · [Production operations](PRODUCTION_OPERATIONS.md)
 
-This is a **read-only, reproducible research review protocol** for three established independent assets, the separately packaged experimental Framework and human/Agent contributions. It adds no runtime, Workflow, Tool, CI gate, accepted data write, scientific result or institutional accreditation. All commands below use existing public entrypoints.
+This is a **read-only, reproducible research review protocol** for three established independent assets, the separately packaged experimental Framework and human/Agent contributions. It adds no runtime, Workflow, Tool, CI gate, accepted data write, scientific result or institutional accreditation. All commands below use existing public entrypoints. This protocol's original scope does not include the 2026-12-02 experimental Research Workflows package; use its [separate replay guide](../workflows/README.rst).
 
 The invariant research cycle is **DEFINE → PIN → QUALIFY → EXECUTE → EVALUATE → AUDIT → REVIEW → REPLAY**. This document asks a practical question: *given an apparently successful report, which independently inspectable bytes, identities, observations and negative controls would actually support or refute the exact claim?*
 
@@ -97,7 +97,7 @@ ls-bio protein-pdb --input .github/bio/test/example.pdb --output build/replay-pd
 
 Independently hash the exact input bytes and compare their digest to the report; inspect residue counts and warnings. A parser's success is not a benchmark of structure prediction or folding accuracy. Such claims require appropriate independent experimental references and metrics.
 
-### Separate, unreleased experimental Framework
+### Separate experimental Framework
 
 ~~~sh
 python -m pip install --no-deps -e ./framework
