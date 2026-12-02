@@ -88,6 +88,18 @@ Its `PASS` is only an engineering-contract verdict. Automation that requires a p
 
 The repository pins text files to LF bytes because the fixture SHA-256 values are byte identities. The dedicated Framework workflow runs on Linux and Windows. If an older Windows checkout predates `.gitattributes`, create a fresh checkout before diagnosing digest mismatches
 
+## Path F — Independent experimental research workflow
+
+Use a separate virtual environment if you want only the new workflow collection:
+
+```sh
+python -m pip install --no-deps ./workflows
+ls-research-workflow --help
+python -m unittest discover -s workflows/tests -v
+```
+
+See [the component guide](../workflows/README.rst) for the protein file-quality workflow and the required input digest. Its stdout report is not accepted Knowledge state or a scientific verdict. The experimental package is not part of the root distribution or historical registry releases.
+
 ## Native GitHub Actions and persistence
 
 - [Knowledge lifecycle](../.github/workflows/life-science-knowledge.yml): scheduled weekly on Mondays at 03:23 UTC using the `native` profile; manual dispatch can select the reviewed `native` or isolated `protein_structure` profile

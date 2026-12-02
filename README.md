@@ -11,6 +11,12 @@ This open-source repository contains **three established independently callable 
 | [Bio Tool](bio_tool/README.md) | `ls-bio` independently / CWL wrappers | Real protein FASTA/PDB file analysis and bounded JSON results |
 | [Framework — experimental](framework/README.md) | Separate `pip install -e ./framework` / `ls-framework` | Life-science cross-domain software-contract and lineage assessment, not biological interpretation |
 
+## Independent research development
+
+The separately packaged [LS Research Workflows](workflows/README.rst) is an experimental, repository-local workflow collection introduced after the established three assets and Framework. Install it independently with `python -m pip install --no-deps ./workflows`; use `ls-research-workflow --help`. Its first protein file-quality pipeline composes fixed reference implementations without importing the installed established packages or writing native `data/`. The [separate verification workflow](.github/workflows/life-science-research-workflows.yml) tests this package without changing the original nine Actions definitions or their aggregate validation verdict.
+
+This is a new development identity, not another established asset, a migration of Knowledge, an external WorkflowHub registration or a retroactive addition to any archived release. WorkflowHub 2347 remains the portable Knowledge Workflow publication. Historical counts and evidence below remain date-scoped.
+
 ## From original pilot to independently audited research software
 
 The [initial October 30 root-to-cutoff reconstruction](docs/REPOSITORY_HISTORY_AND_PROVENANCE.md) correctly records **234 commits / 42 PR objects / 531 visible Runs at its historical cutoff**; it is not a permanently live total. The [full first-day-to-November-3 classification](docs/taxonomy/README.md) pins a later **250 main-reachable Commit / 57 PR / 274 tracked-blob** census at source main [94f5f087](https://github.com/lostlight530/life-science-ecosystem-lab/commit/94f5f0875e7f590846781e5557912730bc482221), while the [additive provenance registry](docs/provenance/README.md) reaches a separate **684-visible-Run** cutoff. The LS Git root is October 16, 2026; the February 15–17 engineering antecedent belongs to an independent predecessor repository. The accepted Knowledge state had four Receipts and four chained events at this source cutoff. These separate versioned evidence surfaces do not constitute independent scientific verification or current third-party certification.
@@ -91,6 +97,7 @@ Run from the cloned **repository root** with Python 3.11+. The CWL replay is off
 evidence/                 Independent installed Evidence Tool, profiles and schemas
 bio_tool/                 Independent protein FASTA/PDB analysis package
 framework/                Independent experimental cross-domain software engineering package
+workflows/                Independent experimental scientific workflow collection (fixed reference code)
 data/                     Git-tracked accepted inputs, graph, memory and receipts
 metadata/                 Public Bioschemas descriptors and standards-status data
 docs/                     Current methods, scope, interfaces and governance

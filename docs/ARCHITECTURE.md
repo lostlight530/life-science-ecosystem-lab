@@ -19,6 +19,12 @@ The frozen `v0.4.0` repository release and its Zenodo DOI cover the three establ
 
 **中英共同验证规则 / Shared verification rule:** Implementation source and machine receipts decide the behavior of each asset, a cross-asset call or schema pass does not by itself establish an externally accepted research claim, biological correctness, institutional enrollment or a historical release update / 任一层级的通过不得越级充当另一层级的结果
 
+## Independent research development boundary
+
+The experimental [research workflow collection](../workflows/README.rst) is a separate distribution, `ls-research-workflows`, with CLI `ls-research-workflow`. It is not a replacement for the native Knowledge Workflow or a new established asset. Its original four copied modules are commit- and blob-pinned reference implementations; only the new collection owns their update policy. No old package import, native acceptance or external registration is required. The original three-asset and Framework packaging and publication clocks remain distinct.
+
+The existing nine Actions definitions remain unchanged. The [new read-only verification definition](../.github/workflows/life-science-research-workflows.yml) owns only the experimental package installation and tests. It does not join the original four-domain aggregate verdict, schedule a production task or inherit production permissions. Historical registers retain their nine-definition cutoffs; current governance separately classifies the added automation definition and the narrowly scoped research-workflow source, tests, documentation and schema paths. Path classification is not code approval or scientific acceptance.
+
 ## Native lifecycle
 
 `Approved source profiles → Collect → Validate → Aggregate → Project Knowledge → Verify Knowledge → Compare to Active → Archive Superseded → Record Memory → Check World-line → Guarded Apply → Receipt`
