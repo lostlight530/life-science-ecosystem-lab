@@ -45,13 +45,14 @@ class RepositoryExperienceTests(unittest.TestCase):
 
     def test_public_evidence_guide_keeps_peer_proofs_and_refusal_guard_distinct(self):
         guide = (ROOT / "docs/VERIFYING_RESULTS.md").read_text(encoding="utf-8")
-        self.assertIn("## Six independent evidence surfaces", guide)
+        self.assertIn("## Seven independent evidence surfaces", guide)
         for expected in (
             "| Local Tool inspection |",
             "| Evidence collection/aggregation |",
             "| Computational knowledge replay |",
             "| Bio Tool data audit |",
             "| Independent Framework assessment |",
+            "| Independent research workflow report |",
             "| GitHub native durable lifecycle |",
         ):
             with self.subTest(surface=expected):

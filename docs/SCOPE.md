@@ -25,6 +25,8 @@
 - Evidence-based maintenance of repository documentation, citation and reusable Life Science infrastructure templates
 - Experimental, independent life-sciences cross-domain **software-engineering** contracts, with versioned synthetic adversarial challenges, deterministic replay, typed failures and explicit rejection/abstention, without biological interpretation
 
+- Independent experimental computational workflows on bounded public or non-sensitive inputs; separate execution and reports, with no automatic production acceptance
+
 ## Out of scope
 
 - Biological interpretation or efficacy claims

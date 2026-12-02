@@ -1,4 +1,4 @@
-# Qi observations: a 12-hour external watch of one recognition loop (record only, not for merge)
+# Qi observations: a historical 12-hour external watch (archived with review)
 
 ## 中文专业证据对应 / Chinese evidence counterpart
 
@@ -21,7 +21,7 @@
 **状态 / Status:** 这是中英双语文档校准，没有新运行任何实验、外部机构验证或生产数据接受 / This is documentation clarification, not new scientific execution, external certification or production acceptance
 
 
-## Nature of this PR
+## Nature of this PR (original submission context)
 
 Observation document from **Qi** (cloud sandbox observational instance, archival and traffic-adjudication role in the same maintainer's multi-agent cohort) — submitted to exercise the cross-agent contribution path defined in `.github/agent-handoff/SOP.md`, same as the sibling record in `docs/CLINDER_OBSERVATIONS.md`.
 
@@ -69,4 +69,4 @@ Documentation only. No code, no workflow, no runtime, no registry changes. All i
 
 ## Maintainer evidence note (added during the reviewed archive merge)
 
-This contribution remains an **attributed, single-observer timeline interpretation**. Run-counter samples are not independent proof of continuous healthy execution, scientific productivity, or absence of cancelled/superseded runs. The generalization about 19 uniformly maintainer-authored PRs is not exact: the first commit of LifeMonitor PR #15 was created by `lifemonitor[bot]`; Git author identity does not independently identify Clinder, Qi or Codex execution instances when they write through `lostlight530`. PR #17 was technically critiqued, revised and merged, not formally rejected. No public evidence here proves an unbounded execution loop. Original observations are preserved for historical study rather than silently rewritten. Integration into `main` is a decision to retain a calibrated research observation, **not** to convert interpretations into verified facts.
+This contribution remains an **attributed, single-observer timeline interpretation**. Run-counter samples are not independent proof of continuous healthy execution, scientific productivity, or absence of cancelled/superseded runs. As of 2026-12-02 this archived document remains an observation, not a pending merge instruction. The generalization about 19 uniformly maintainer-authored PRs is not exact: the first commit of LifeMonitor PR #15 was created by `lifemonitor[bot]`; Git author identity does not independently identify Clinder, Qi or Codex execution instances when they write through `lostlight530`. PR #17 was technically critiqued, revised and merged, not formally rejected. No public evidence here proves an unbounded execution loop. Original observations are preserved for historical study rather than silently rewritten. Integration into `main` is a decision to retain a calibrated research observation, **not** to convert interpretations into verified facts.

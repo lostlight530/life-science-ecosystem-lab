@@ -35,7 +35,7 @@ Current navigation reviewed 2026-12-02. Use owning guides for software behavior 
 
 ## Current observation and historical registers
 
-The 2026-12-02 [main snapshot 65d78185](https://github.com/lostlight530/life-science-ecosystem-lab/commit/65d78185d96eab321694bb935ad40761a6960c55) includes merged PR #103 and #104. The new package and separate CI are development objects; eight native acceptance events/receipts and seven archived candidates through Nov 30 remain unchanged. No scientific finding is inferred.
+The 2026-12-02 [main snapshot 65d78185](https://github.com/lostlight530/life-science-ecosystem-lab/commit/65d78185d96eab321694bb935ad40761a6960c55) includes merged PR #103 and #104. The [Dec 2 classification overlay](taxonomy/README.md#2026-12-02--independent-research-development-overlay) preserves the Dec 1 historical baseline. The new package and separate CI are development objects; eight native acceptance events/receipts and seven archived candidates through Nov 30 remain unchanged. No scientific finding is inferred.
 
 | Evidence surface | Canonical register |
 | --- | --- |
