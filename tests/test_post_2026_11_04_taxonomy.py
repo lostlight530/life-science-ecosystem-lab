@@ -11,7 +11,7 @@ import unittest
 
 from life_science_ecosystem_lab.lifecycle.state import StateRoots, verify_state
 from reviewed_framework_paths import REVIEWED_FRAMEWORK_PATHS
-from reviewed_workflow_paths import REVIEWED_WORKFLOW_PATHS
+from reviewed_workflow_paths import research_workflow_role, RESEARCH_WORKFLOW_CI
 from accepted_production_history import authorized_native_append_paths
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -89,13 +89,13 @@ class LiveTaxonomyAddendumTests(unittest.TestCase):
                        if path.startswith(prefix)]
             if path in REVIEWED_FRAMEWORK_PATHS:
                 matched.append("EXPERIMENTAL_FRAMEWORK")
-            if path in REVIEWED_WORKFLOW_PATHS:
-                matched.append("INDEPENDENT_RESEARCH_WORKFLOW")
+            if role := research_workflow_role(path):
+                matched.append(role)
             if path in production_append and path.startswith("data/"):
                 matched.append("ACCEPTED_PRODUCTION_STATE")
             self.assertEqual(len(matched), 1, "UNCLASSIFIED_NEW_PATH: " + path)
         self.assertEqual(len(self.wf["workflows"]), 9)
-        self.assertEqual({x["path"] for x in self.wf["workflows"]},
+        self.assertEqual({x["path"] for x in self.wf["workflows"]} | {RESEARCH_WORKFLOW_CI},
                          {p for p in tracked if p.startswith(".github/workflows/")})
 
     def test_actions_frozen_chain_and_current_visibility_are_distinct(self):
