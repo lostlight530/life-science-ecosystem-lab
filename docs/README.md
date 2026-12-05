@@ -1,6 +1,6 @@
 # Documentation — Life Science Ecosystem Lab
 
-Current navigation reviewed 2026-12-02. Use owning guides for software behavior and dated registers for evidence. Historical counts, Agent observations and accepted data have distinct authority.
+Current navigation reviewed 2026-12-05. Use owning guides for software behavior and dated registers for evidence. Historical counts, Agent observations and accepted data have distinct authority.
 
 ## Start here / 当前科研软件与方法
 
@@ -47,6 +47,18 @@ The 2026-12-02 [main snapshot 65d78185](https://github.com/lostlight530/life-sci
 | Remaining limitations | [Open Claim Register](CLAIM_VERIFICATION_GAPS.md) |
 
 Use the taxonomy/provenance registers for individual dated reports and machine witnesses, not repeated copies of the same navigation here. PR #77 merged the failure atlas; PR #78 closed without merge. Older observations retain original source cutoffs and authority.
+
+## Document lifecycle and navigation
+
+| Surface | Lifecycle and authority |
+| --- | --- |
+| Current software, methods and operations | Owning guides above; revise with actual implementation and scope |
+| External standards | [Standards](STANDARDS.md), [Interoperability](INTEROPERABILITY_REVIEW.md), [dated metadata review](../metadata/standards-status.json); official publishers own specifications |
+| Field cases and attributed observations | Retain original time, authorship, evidence and nonclaims; add clarification rather than replace history |
+| Historical machine evidence | [Provenance registry](provenance/README.md) and [Taxonomy](taxonomy/README.md); preserve immutable paths and original cutoffs |
+| Reusable failure lessons | [Failure atlas](lessons/2026-11-15-generalizable-research-software-failure-catalog.md), [schedule observability](lessons/2026-11-23-schedule-time-observability.md), [acceptance versus discovery](lessons/2026-11-24-acceptance-is-not-discovery.md) |
+
+The Dec 2 source snapshot above remains a dated observation. New periodic audit evidence must identify its own cutoff, preserve prior records, and be separately indexed when appropriate. Do not relocate frozen evidence or manufacture a new report merely to change its date.
 
 ## Contribution and support
 

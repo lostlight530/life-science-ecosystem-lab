@@ -11,7 +11,9 @@
   "name": "Life Science Protein File Audit",
   "version": "0.4.0",
   "description": "Offline, deterministic bioinformatics command-line analysis of amino-acid composition and ambiguous residues in protein FASTA files, and observed first-model C-alpha residue inventory in PDB coordinate files. Reports source SHA-256 and bounded quality warnings. Does not infer protein structures or validate molecular geometry.",
-  "applicationCategory": "Bioinformatics protein sequence and coordinate file quality control",
+  "applicationCategory": [
+    "Command-line tool"
+  ],
   "url": "https://github.com/lostlight530/life-science-ecosystem-lab/tree/main/bio_tool",
   "codeRepository": "https://github.com/lostlight530/life-science-ecosystem-lab",
   "license": "https://spdx.org/licenses/MIT",
@@ -23,11 +25,12 @@
     "identifier": "https://orcid.org/0009-0001-3617-0832"
   },
   "featureList": [
-    "FASTA protein sequence composition",
-    "ambiguous residue reporting",
-    "PDB first-model observed C-alpha residue counts",
-    "input-file SHA-256",
-    "machine-readable JSON quality reports"
+    "http://edamontology.org/operation_2403",
+    "http://edamontology.org/operation_2406"
   ],
-  "documentation": "https://github.com/lostlight530/life-science-ecosystem-lab/blob/main/bio_tool/README.md"
+  "documentation": "https://github.com/lostlight530/life-science-ecosystem-lab/blob/main/bio_tool/README.md",
+  "applicationSubCategory": [
+    "http://edamontology.org/topic_0078",
+    "http://edamontology.org/topic_0080"
+  ]
 }

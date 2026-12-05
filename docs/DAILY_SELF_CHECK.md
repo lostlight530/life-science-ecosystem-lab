@@ -48,7 +48,7 @@ GitHub Actions run log and 30-day artifacts are the operational receipt. Daily r
 - **External publisher:** owns its specification, institutional policy, uptime status, identity and service registration
 - **This project:** owns its manifest, self-check implementation, public scientific software and accepted Git state
 - **Independent Agent/human reviewer:** can suggest edits through reviewed PR, but no automatic acceptance or custom overwrite of institutional settings
-- **Known limitation:** a metadata preflight or successful 128+ unit tests is still not experimental biological validation or acceptance by an external registry
+- **Known limitation:** a metadata preflight or successful bounded regression suite is still not experimental biological validation or acceptance by an external registry
 - **Non-goal:** mixing official, custom, synthetic and real observations into a single undifferentiated PASS
 
 The independent existing `life-science-continuity.yml` daily accepted-state check remains in place; this new daily self-check complements it rather than replacing its original production-state role.
@@ -79,3 +79,7 @@ The original institutional/public job, its fixed allowlist, `NOT_RUN_OFFLINE` be
 ## Dated longitudinal audit (separate from configuration)
 
 The [2026-10-16 to 2026-10-30 native daily quality ledger](provenance/NATIVE_DAILY_QUALITY_2026-10-30.md) records each actually visible scheduled self-check and continuity run with its GitHub Run ID, local day, observed UTC creation time and final outcome. It confirms **twelve observed scheduled two-plane self-check executions**, all completed successfully within that observation; it does **not** claim twelve independent scientific productions, uninterrupted expected scheduling, or independently verified institution availability. The October 30 observation preceded the next nominal daily cron and is therefore explicitly partial. No schedule or check implementation is changed by this documentation note.
+
+## 2026-12-05 scope and interpretation
+
+Project manifest presence checks include experimental Workflows and contribution surfaces; its separate CI remains independent. The mandatory three root commands and eleven check IDs are unchanged. Distinguish the execution ledger PASS from the semantic ecosystem preflight REVIEW_REQUIRED; inspect the embedded report before drawing external conclusions. Institutional probe reachability is not specification review: see the monthly/change-triggered review policy in [institutional references](../checks/institutional/README.md).

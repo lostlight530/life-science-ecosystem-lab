@@ -1,6 +1,6 @@
 name: Research source proposal
 description: Propose an approved-public-source registry change for review, with immutable evidence
-labels: ["research-source"]
+labels: ["enhancement"]
 body:
   - type: input
     id: repo

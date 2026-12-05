@@ -116,6 +116,31 @@ class RepositoryExperienceTests(unittest.TestCase):
         self.assertTrue((ROOT / "lifemonitor.yaml").is_file())
         self.assertFalse((ROOT / ".lifemonitor.yaml").exists())
 
+    def test_current_contribution_and_architecture_scope(self):
+        template = (ROOT / ".github/pull_request_template.md").read_text(encoding="utf-8")
+        for component in ("Established Knowledge Workflow", "Established Evidence Tool", "Established Bio Tool", "Experimental RSE Framework", "Experimental Research Workflows"):
+            self.assertIn(component, template)
+        for name in ("research-source.yml", "verification-failure.yml"):
+            text = (ROOT / ".github/ISSUE_TEMPLATE" / name).read_text(encoding="utf-8")
+            self.assertRegex(text, r'(?m)^labels: \["(?:enhancement|bug)"\]_and_no_fabricated_release(self):
+        value = (ROOT / "CHANGELOG.md").read_text(encoding="utf-8")
+        self.assertEqual(len(re.findall(r"(?im)^## Unreleased\b", value)), 1)
+        self.assertIn("0.3.0", value)
+
+    def test_exact_byte_inputs_have_cross_platform_checkout_policy(self):
+        attributes = (ROOT / ".gitattributes").read_text(encoding="utf-8")
+        self.assertIn("* text=auto eol=lf", attributes)
+        self.assertIn("*.zip binary", attributes)
+        self.assertIn("*.sqlite binary", attributes)
+
+if __name__ == "__main__":
+    unittest.main()
+)
+        for name in ("AGENT_COLLABORATION", "CLAIM_VERIFICATION_GAPS", "EVIDENCE_REPLAY_PROTOCOL", "INTEROPERABILITY_REVIEW", "PROVENANCE", "PUBLIC_INTERFACES", "SCOPE", "STANDARDS", "VERIFYING_RESULTS"):
+            guide = (ROOT / "docs" / (name + ".md")).read_text(encoding="utf-8")
+            self.assertNotIn("Four-asset boundary", guide)
+            self.assertIn("three established assets and two experimental components", guide.lower())
+
     def test_changelog_has_single_unreleased_and_no_fabricated_release(self):
         value = (ROOT / "CHANGELOG.md").read_text(encoding="utf-8")
         self.assertEqual(len(re.findall(r"(?im)^## Unreleased\b", value)), 1)

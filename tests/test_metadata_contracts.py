@@ -5,11 +5,30 @@ import unittest
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT/'.github/scripts'))
-from check_metadata import verify
+from check_metadata import verify, verify_profile_fields
 
 class MetadataContracts(unittest.TestCase):
  def test_versions_creators_and_standard_statuses(self):
   verify()
+
+ def test_profile_field_controls_reject_missing_identity_and_untyped_operation(self):
+  import copy
+  workflow=json.loads((ROOT/'metadata/bioschemas-workflow.jsonld').read_text(encoding='utf-8'))
+  tools=[json.loads((ROOT/'metadata'/name).read_text(encoding='utf-8')) for name in ('bioschemas-tool.jsonld','bioschemas-bio-tool.jsonld')]
+  verify_profile_fields(workflow, tools)
+  for field in ('dateCreated','sdPublisher'):
+   bad=copy.deepcopy(workflow)
+   del bad[field]
+   with self.assertRaises(AssertionError):
+    verify_profile_fields(bad, tools)
+  bad=copy.deepcopy(workflow)
+  del bad['input'][0]['@id']
+  with self.assertRaises(AssertionError):
+   verify_profile_fields(bad, tools)
+  bad_tools=copy.deepcopy(tools)
+  bad_tools[0]['featureList']=['not an EDAM operation']
+  with self.assertRaises(AssertionError):
+   verify_profile_fields(workflow, bad_tools)
 
  def test_biotools_registration_identity_keeps_external_boundaries(self):
   descriptor=json.loads((ROOT/'metadata/biotools-protein-audit.draft.json').read_text(encoding='utf-8'))

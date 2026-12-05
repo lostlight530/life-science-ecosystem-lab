@@ -43,12 +43,18 @@
       "output": [
         {
           "data": {
-            "uri": "http://edamontology.org/data_2955",
-            "term": "Sequence report"
-          }
+            "uri": "http://edamontology.org/data_3914",
+            "term": "Quality control report"
+          },
+          "format": [
+            {
+              "uri": "http://edamontology.org/format_3464",
+              "term": "JSON"
+            }
+          ]
         }
       ],
-      "note": "Computes counts and source digests; flags uncertain codes without inferring function or sequence correctness.",
+      "note": "Computes counts and source digests; flags uncertain codes without inferring function or sequence correctness. Local descriptor proposal only; no external registry update is asserted.",
       "cmd": "ls-bio protein-fasta --input protein.fasta --output fasta-report.json"
     },
     {
@@ -75,12 +81,18 @@
       "output": [
         {
           "data": {
-            "uri": "http://edamontology.org/data_2955",
-            "term": "Sequence report"
-          }
+            "uri": "http://edamontology.org/data_3914",
+            "term": "Quality control report"
+          },
+          "format": [
+            {
+              "uri": "http://edamontology.org/format_3464",
+              "term": "JSON"
+            }
+          ]
         }
       ],
-      "note": "Counts only observed C-alpha residues in the first PDB model; not a geometry or fold quality assessment.",
+      "note": "Counts only observed C-alpha residues in the first PDB model; not a geometry or fold quality assessment. Local descriptor proposal only; no external registry update is asserted.",
       "cmd": "ls-bio protein-pdb --input structure.pdb --output pdb-report.json"
     }
   ],

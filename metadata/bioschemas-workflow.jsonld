@@ -2,7 +2,15 @@
   "@context": [
     "https://schema.org/",
     {
-      "dct": "http://purl.org/dc/terms/"
+      "dct": "http://purl.org/dc/terms/",
+      "ComputationalWorkflow": "https://bioschemas.org/terms/ComputationalWorkflow",
+      "FormalParameter": "https://bioschemas.org/terms/FormalParameter",
+      "input": {
+        "@id": "https://bioschemas.org/terms/input"
+      },
+      "output": {
+        "@id": "https://bioschemas.org/terms/output"
+      }
     }
   ],
   "@type": "ComputationalWorkflow",
@@ -28,7 +36,8 @@
       "name": "approved_sources",
       "description": "GitHub approved-source registry, JSON",
       "encodingFormat": "application/json",
-      "valueRequired": true
+      "valueRequired": true,
+      "@id": "https://github.com/lostlight530/life-science-ecosystem-lab/blob/main/.github/workflows/life-science-knowledge.yml#input-approved_sources"
     },
     {
       "@type": "FormalParameter",
@@ -36,7 +45,8 @@
       "name": "knowledge_topics",
       "description": "Topic taxonomy, JSON",
       "encodingFormat": "application/json",
-      "valueRequired": true
+      "valueRequired": true,
+      "@id": "https://github.com/lostlight530/life-science-ecosystem-lab/blob/main/.github/workflows/life-science-knowledge.yml#input-knowledge_topics"
     }
   ],
   "output": [
@@ -45,15 +55,24 @@
       "dct:conformsTo": "https://bioschemas.org/profiles/FormalParameter/1.0-RELEASE",
       "name": "knowledge_map",
       "description": "Source-cited, replayable life-science knowledge with explicit gaps",
-      "encodingFormat": "application/json"
+      "encodingFormat": "application/json",
+      "@id": "https://github.com/lostlight530/life-science-ecosystem-lab/blob/main/.github/workflows/life-science-knowledge.yml#output-knowledge_map"
     },
     {
       "@type": "FormalParameter",
       "dct:conformsTo": "https://bioschemas.org/profiles/FormalParameter/1.0-RELEASE",
       "name": "validation_receipt",
       "description": "Provenance and verification decisions, JSON",
-      "encodingFormat": "application/json"
+      "encodingFormat": "application/json",
+      "@id": "https://github.com/lostlight530/life-science-ecosystem-lab/blob/main/.github/workflows/life-science-knowledge.yml#output-validation_receipt"
     }
   ],
-  "softwareRequirements": "GitHub Actions; Python 3.12; GitHub REST read-only access"
+  "softwareRequirements": "GitHub Actions; Python 3.12; GitHub REST read-only access",
+  "dateCreated": "2026-10-16",
+  "sdPublisher": {
+    "@type": "Person",
+    "name": "Xuanyi Jiang",
+    "identifier": "https://orcid.org/0009-0001-3617-0832",
+    "@id": "https://orcid.org/0009-0001-3617-0832"
+  }
 }

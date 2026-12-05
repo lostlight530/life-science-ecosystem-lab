@@ -1,33 +1,36 @@
 ## Research question / purpose
 
-What observable scientific-workflow knowledge or verification capability does this change add or correct?
+State the observable problem, falsifier, affected scope and expected result.
 
-## Asset impact
+## Affected surfaces (select applicable)
 
-- [ ] Knowledge Workflow (`.github/`)
-- [ ] Evidence Tool (`evidence/`)
-- [ ] Standardized metadata / source documentation
+- [ ] Established Knowledge Workflow
+- [ ] Established Evidence Tool
+- [ ] Established Bio Tool
+- [ ] Experimental RSE Framework
+- [ ] Experimental Research Workflows
+- [ ] Execution infrastructure / checks / tests
+- [ ] Current documentation / metadata / contribution contracts
+- [ ] Historical evidence (additive only)
+- [ ] Accepted state or authority change (separate explicit authorization required)
 
 ## Evidence and reproducibility
 
-Source identities / frozen commits, fixture inputs, commands, outputs, expected failures
+Record exact base/head SHA, input identities, method versions, commands, outputs, negative controls, actual applicable CI and remaining limitations. Distinguish frozen observations from current source state.
 
 ## State and governance
 
-Any changes to source approvals, write authority, external credentials or registry status?
+Specify source/profile approvals, write authority, external registry scope and any preserved historical paths. No credentials, private data, unverified institutional status or scientific claim promotion.
 
-## First-time user experience
+## Verification (select applicable)
 
-- [ ] Existing CLI commands, import paths, public links, and sample commands still work
-- [ ] Public documentation inventory and asset navigation are updated when needed
-
-## Test result
-
-- [ ] Regression suite
-- [ ] Independent Evidence Tool tests and docs audit
-- [ ] GitHub workflow contract and CWL execution
-- [ ] Workflow RO-Crate and Bioschemas metadata review
+- [ ] Root regression / four-domain aggregate validation
+- [ ] Independent Evidence / Bio verification
+- [ ] Independent Framework / Research Workflows CI
+- [ ] Documentation inventory, relative links and metadata preflight
+- [ ] Institutional and project checks interpreted separately
+- [ ] Exact-head review and readback; untouched scope confirmed
 
 ## Non-claims and limitations
 
-Describe what was not verified or requires external service evidence
+Report unexecuted checks, unknowns, failures and review responsibility. A checked box is not execution evidence.

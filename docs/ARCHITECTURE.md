@@ -7,15 +7,17 @@
 3. **Bio Tool** — `bio_tool/` is an independent Python package and CLI for bounded protein FASTA/PDB quality analysis, with portable CWL command wrappers
 4. **Framework (experimental)** — `framework/` is an independent Python distribution for *life-sciences cross-domain software engineering contracts*. It is not a Tool, a biological interpretation engine or part of the other three assets. See [ADR](ADR-INDEPENDENT-LS-FRAMEWORK.md)
 
+5. **Research Workflows (experimental)** — `workflows/` is a separate computational workflow distribution using byte-pinned reference implementations. It has its own read-only CI and no native production authority.
+
 Each established asset has an independently callable entry point. **No software entity's identity is defined by that call graph**. The root distribution packages the three established assets; native Knowledge imports shared Evidence helpers. Framework and Research Workflows install separately; the latter uses pinned reference copies, not live legacy imports.
 
 The frozen `v0.4.0` release and Zenodo DOI cover the three established assets. Framework 0.1.0 appears in later repository archives, but is not a separately registered release. Research Workflows 0.1.0 entered main on 2026-12-02 after v0.5.1. CodeMeta inventories five current source components without expanding earlier DOI or registry scopes.
 
 ## 中文架构身份与责任分界 / Bilingual architecture and responsibility boundary
 
-**中文：** 三个已建立的软件资产和一个独立实验性 Framework 是并列的执行与合同身份，`.github/` 中的 Knowledge Workflow 有受门禁保护的生产写入边界，Evidence Tool 与 Bio Tool 是各自可调用的 CLI，Framework 不属于这三个资产的依赖树或 `v0.4.0` 冻结发行范围
+**中文：** 三个已建立的软件资产与两个独立实验组件（Framework、Research Workflows）具有明确的执行与合同身份，`.github/` 中的 Knowledge Workflow 有受门禁保护的生产写入边界，Evidence Tool 与 Bio Tool 是各自可调用的 CLI，Framework 不属于这三个资产的依赖树或 `v0.4.0` 冻结发行范围
 
-**English:** The three established peer assets and separately packaged experimental Framework are distinct runtime/contract owners, not a single agent harness or four mutually dependent tools, only the native Knowledge acceptance path may persist governed `data/` after its own validation and approval gates
+**English:** The three established peer assets and two separately packaged experimental components are distinct runtime/contract owners, not a single agent harness or five mutually dependent tools, only the native Knowledge acceptance path may persist governed `data/` after its own validation and approval gates
 
 **中英共同验证规则 / Shared verification rule:** Implementation source and machine receipts decide the behavior of each asset, a cross-asset call or schema pass does not by itself establish an externally accepted research claim, biological correctness, institutional enrollment or a historical release update / 任一层级的通过不得越级充当另一层级的结果
 

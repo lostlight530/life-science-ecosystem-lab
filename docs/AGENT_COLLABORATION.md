@@ -19,7 +19,7 @@
 | Independent reviewer base check | 该软件研究对象的实现机制与限制 |
 | Heterogeneous multi-Agent research submissions | 该软件研究对象的实现机制与限制 |
 
-**四资产分界 / Four-asset boundary:** 原生 Knowledge Workflow 是唯一受门禁约束的 `data/` 接受路径，Evidence CLI、Bio CLI 和独立 Framework 不会因为组合调用而继承写入授权 / Only the guarded native lifecycle owns accepted knowledge writes, no peer asset or Agent proposal inherits that authority
+**三项正式资产与两项独立实验组件的权责分界 / Three established assets and two experimental components:** 原生 Knowledge Workflow 是唯一受门禁约束的 `data/` 接受路径；Evidence Tool、Bio Tool、实验性 Framework、Research Workflows 和 Agent 提案均不继承生产写入授权 / Only guarded native Knowledge acceptance may persist governed `data/`; neither peer assets, experimental components nor Agent proposals inherit that authority.
 
 
 The frozen `v0.4.0` Life Science Ecosystem Lab release has **three peer software assets**, not an embedded Agent orchestration service. The current source tree also has a separately packaged experimental [Framework](../framework/README.md) for software-contract assessment and [Research Workflows](../workflows/README.rst) for repository-local computational workflows. Neither inherits native acceptance authority. The independent [Bio Tool](../bio_tool/README.md) processes supplied protein FASTA/PDB files without an Agent. The existing [Knowledge Workflow](../.github/README.md) is authoritative for approved-source ingestion, native topic matching, graph projection, accepted `data/` state, receipts and Git-based replay; the independent [Evidence Tool](../evidence/README.md) is a reusable validator and inspector. None requires an LLM API or an Agent scheduler.

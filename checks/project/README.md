@@ -19,3 +19,7 @@ Use `python -m evidence.daily_selfcheck project --manifest checks/project/manife
 The compact execution receipt records the registry SHA-256, GitHub execution identity where supplied by Actions, check durations, outcome and hashes of captured logs, **never raw stderr/stdout**. Existing detailed JSON diagnostics remain separate files in the same project Artifact. Institutional public endpoint observations remain strictly in the other job and Artifact. Changes to known check commands or mandatory gate membership require a reviewed code change and regression tests, rather than arbitrary manifest-level execution.
 
 `Project Custom` is a version-controlled assurance contract, not an Actions-time research selector. Its receipt distinguishes tested SHA, merge/head/base refs, workflow ref and run attempt. Knowledge source/topic profiles are resolved by the separate Knowledge Workflow and cannot be changed through this registry
+
+## Current scope review · 2026-12-05
+
+The manifest now also checks the presence and byte identity of the independent experimental Research Workflows entry files and CI definition, collaboration templates and current navigation guides. The three established required commands remain unchanged; independent experimental suites retain their separate CI. A presence check is not execution of an experimental suite. The daily runner's aggregate execution PASS is distinct from an embedded ecosystem preflight REVIEW_REQUIRED or other substantive verdict. Read both reports; an advisory result must not be presented as registry acceptance.

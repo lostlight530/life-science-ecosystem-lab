@@ -1,6 +1,6 @@
 name: Evidence or knowledge verification failure
 description: Report a reproducible public verification or knowledge regression
-labels: ["verification"]
+labels: ["bug"]
 body:
   - type: textarea
     id: expected
