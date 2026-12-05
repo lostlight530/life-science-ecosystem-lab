@@ -18,7 +18,7 @@
       "@id": "./",
       "@type": "Dataset",
       "name": "Source-Grounded Life Science Workflow Knowledge Cartography",
-      "description": "Executable research workflow that constructs a topic-linked, source-cited knowledge map from immutable GitHub evidence snapshots, verifies provenance and reports unknowns; no biology or clinical inference",
+      "description": "Executable research workflow that constructs a topic-linked, source-cited knowledge map from immutable GitHub evidence snapshots, verifies provenance and reports unknowns; no biology or clinical inference The repository-native main workflow has a distinct execution and publication scope from the standalone portable CWL crate; this is a structural description, not independent portability certification.",
       "license": {
         "@id": "https://spdx.org/licenses/MIT"
       },
@@ -533,6 +533,12 @@
     {
       "@id": "metadata/biotools-protein-audit.draft.json",
       "@type": "File"
+    },
+    {
+      "@id": "SECURITY.md",
+      "@type": "File",
+      "encodingFormat": "text/markdown",
+      "name": "Publication and security boundary"
     }
   ]
 }

@@ -26,6 +26,10 @@ class ProjectSelfcheckTests(unittest.TestCase):
     def test_project_owns_file_inventory_not_institutional_defaults(self):
         paths = validate_project_manifest(self.project)
         self.assertIn("bio_tool/cli.py", paths)
+        self.assertIn("workflows/README.rst", paths)
+        self.assertIn(".github/workflows/life-science-research-workflows.yml", paths)
+        self.assertIn(".github/pull_request_template.md", paths)
+        self.assertEqual(self.project["required_commands"], ["ls-knowledge", "ls-evidence", "ls-bio"])
         self.assertIn(".github/workflows/life-science-knowledge.yml", paths)
         self.assertIn("lifemonitor.yaml", paths)
         self.assertNotIn(".lifemonitor.yaml", paths)

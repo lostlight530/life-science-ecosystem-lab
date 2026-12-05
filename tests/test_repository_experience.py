@@ -116,6 +116,18 @@ class RepositoryExperienceTests(unittest.TestCase):
         self.assertTrue((ROOT / "lifemonitor.yaml").is_file())
         self.assertFalse((ROOT / ".lifemonitor.yaml").exists())
 
+    def test_current_contribution_and_architecture_scope(self):
+        template = (ROOT / ".github/pull_request_template.md").read_text(encoding="utf-8")
+        for component in ("Established Knowledge Workflow", "Established Evidence Tool", "Established Bio Tool", "Experimental RSE Framework", "Experimental Research Workflows"):
+            self.assertIn(component, template)
+        for name, label in (("research-source.yml", "enhancement"), ("verification-failure.yml", "bug")):
+            text = (ROOT / ".github/ISSUE_TEMPLATE" / name).read_text(encoding="utf-8")
+            self.assertIn('labels: ["' + label + '"]', text.splitlines())
+        for name in ("AGENT_COLLABORATION", "CLAIM_VERIFICATION_GAPS", "EVIDENCE_REPLAY_PROTOCOL", "INTEROPERABILITY_REVIEW", "PROVENANCE", "PUBLIC_INTERFACES", "SCOPE", "STANDARDS", "VERIFYING_RESULTS"):
+            guide = (ROOT / "docs" / (name + ".md")).read_text(encoding="utf-8")
+            self.assertNotIn("Four-asset boundary", guide)
+            self.assertIn("three established assets and two experimental components", guide.lower())
+
     def test_changelog_has_single_unreleased_and_no_fabricated_release(self):
         value = (ROOT / "CHANGELOG.md").read_text(encoding="utf-8")
         self.assertEqual(len(re.findall(r"(?im)^## Unreleased\b", value)), 1)

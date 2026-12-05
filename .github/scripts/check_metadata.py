@@ -5,6 +5,23 @@ import re
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[2]
 
+def verify_profile_fields(workflow: dict, tools: list[dict]) -> None:
+    """Bounded field-level checks, not JSON-LD expansion or SHACL certification."""
+    assert re.fullmatch(r"\d{4}-\d{2}-\d{2}", workflow.get("dateCreated", "")), "workflow dateCreated missing or malformed"
+    assert workflow.get("sdPublisher", {}).get("@type") in {"Person", "Organization"}, "workflow sdPublisher missing"
+    params = [(kind, item) for kind in ("input", "output") for item in workflow[kind]]
+    ids = [item.get("@id") for _, item in params]
+    assert params and len(set(ids)) == len(ids), "FormalParameter identities must be unique"
+    for kind, item in params:
+        assert item.get("@type") == "FormalParameter", "parameter type mismatch"
+        assert item.get("@id") == workflow["@id"] + "#" + kind + "-" + item["name"], "FormalParameter identity missing or inconsistent"
+        assert item.get("dct:conformsTo") == "https://bioschemas.org/profiles/FormalParameter/1.0-RELEASE"
+    for tool in tools:
+        assert tool.get("applicationCategory") == ["Command-line tool"], "tool category mismatch"
+        assert tool.get("applicationSubCategory") and all(re.fullmatch(r"http://edamontology.org/topic_\d+", x) for x in tool["applicationSubCategory"]), "EDAM topic syntax mismatch"
+        assert all(re.fullmatch(r"http://edamontology.org/operation_\d+", x) for x in tool.get("featureList", [])), "EDAM operation syntax mismatch"
+
+
 def verify() -> None:
     project=(ROOT/'pyproject.toml').read_text(encoding='utf-8')
     cff=(ROOT/'CITATION.cff').read_text(encoding='utf-8')
@@ -70,6 +87,14 @@ def verify() -> None:
     bio=json.loads((ROOT/'metadata/bioschemas-bio-tool.jsonld').read_text(encoding='utf-8'))
     assert bio['@type']=='SoftwareApplication' and bio['version']==version, 'Bio Tool descriptor mismatch'
     assert bio['license'].endswith('/MIT'), 'Bio Tool license mismatch'
+    verify_profile_fields(
+        json.loads((ROOT/'metadata/bioschemas-workflow.jsonld').read_text(encoding='utf-8')),
+        [json.loads((ROOT/'metadata/bioschemas-tool.jsonld').read_text(encoding='utf-8')), bio],
+    )
+    current_review = status['current_source_review']
+    assert current_review['research_workflows']['registration'] == 'NOT_CLAIMED'
+    assert current_review['research_workflows']['production_authority'] == 'NONE'
+    assert current_review['scope'] == 'LOCAL_METADATA_AND_PUBLIC_REFERENCE_REVIEW_NOT_REGISTRY_REVALIDATION'
     draft=json.loads((ROOT/'metadata/biotools-protein-audit.draft.json').read_text(encoding='utf-8'))
     assert draft['name']=='Life Science Protein File Audit', 'bio.tools draft identity mismatch'
     assert draft['version']==version, 'bio.tools draft version mismatch'

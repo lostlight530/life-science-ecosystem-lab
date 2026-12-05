@@ -4,6 +4,8 @@ Copy into your own task system or issue/PR; **do not** create a new GitHub Actio
 
 **Task identifier:** <stable-id>
 **Research question:** <falsifiable investigation>
+**Task class:** <source research / software development / independent replay / historical audit / supporting-infrastructure review>
+**Allowed paths / untouched assets:** <explicit boundary>
 **Scope:** <domain or hypothesis; not an automatic native topic-registry change>
 **Time window / cutoff:** <UTC ISO date range>
 **Read-only sources:** <public repositories, official standards or external citations>

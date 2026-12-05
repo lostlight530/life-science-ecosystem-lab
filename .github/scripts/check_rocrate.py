@@ -13,6 +13,7 @@ ROOT = Path(__file__).resolve().parents[2]
 def verify() -> None:
     value = json.loads((ROOT / 'ro-crate-metadata.json').read_text(encoding='utf-8'))
     graph = {i['@id']: i for i in value['@graph']}
+    assert len(graph) == len(value['@graph']), 'duplicate crate entity identity'
     main = graph['./']['mainEntity']['@id']
     assert main == '.github/workflows/life-science-knowledge.yml'
     assert {'File', 'SoftwareSourceCode', 'ComputationalWorkflow'}.issubset(set(graph[main]['@type']))
@@ -29,6 +30,7 @@ def verify() -> None:
     assert github_service['name'] == 'Github Actions'
     assert github_service['url']['@id'] == 'https://github.com'
     for p in graph['./']['hasPart']:
+        assert p['@id'] in graph, 'undeclared crate member entity: ' + p['@id']
         if not (ROOT / p['@id']).exists():
             raise ValueError('missing declared crate member: ' + p['@id'])
     for param in graph[main]['input'] + graph[main]['output']:

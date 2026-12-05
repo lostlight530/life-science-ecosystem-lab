@@ -14,7 +14,7 @@
 | Cross-component evidence and authority boundaries | 该软件研究对象的实现机制与限制 |
 | Cross-infrastructure metadata and identity reconciliation | 该软件研究对象的实现机制与限制 |
 
-**四资产分界 / Four-asset boundary:** 原生 Knowledge Workflow 是唯一受门禁约束的 `data/` 接受路径，Evidence CLI、Bio CLI 和独立 Framework 不会因为组合调用而继承写入授权 / Only the guarded native lifecycle owns accepted knowledge writes, no peer asset or Agent proposal inherits that authority
+**三项正式资产与两项独立实验组件的权责分界 / Three established assets and two experimental components:** 原生 Knowledge Workflow 是唯一受门禁约束的 `data/` 接受路径；Evidence Tool、Bio Tool、实验性 Framework、Research Workflows 和 Agent 提案均不继承生产写入授权 / Only guarded native Knowledge acceptance may persist governed `data/`; neither peer assets, experimental components nor Agent proposals inherit that authority.
 
 
 The [dated origin-to-October-30 reconstruction](REPOSITORY_HISTORY_AND_PROVENANCE.md) recorded 42 PR objects, 234 main-reachable commits and 531 currently visible Runs at **that original historical cutoff**, not at all future times. The [full-history classification](taxonomy/README.md) separately pins 250 main-reachable commits, 57 PR objects and 274 tracked files at source main 94f5f0875e7f590846781e5557912730bc482221; the [additive provenance index](provenance/README.md) retains a later 684-Run source cutoff. The separately dated JSON snapshots are **project-authored, non-production historical evidence**: they do not replace Git objects, accepted `data/`, external institution records, expired Actions artifacts, direct scientific observations or reviewer authority. The [open claim/falsifier register](CLAIM_VERIFICATION_GAPS.md) keeps unknown, negative and unmerged evidence independently visible.
@@ -39,6 +39,8 @@ Authentication success, linked accounts, local metadata, or a passing unit test 
 
 
 ## Cross-component evidence and authority boundaries
+
+**Current-source scope (2026-12-05):** [Research Workflows](../workflows/README.rst) has its own pinned implementation and report lineage; its results are experimental, not native acceptance, external registry verification or independent scientific truth. Frozen earlier counts and evidence surfaces remain unchanged.
 
 An evidence identifier proves only the object and operation it names. Keep each independent product's evidence separate rather than converting a local success status into a cross-system certification.
 

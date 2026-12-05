@@ -10,7 +10,7 @@
   "dct:conformsTo": "https://bioschemas.org/profiles/ComputationalTool/1.0-RELEASE",
   "name": "Life Science Evidence Tool",
   "version": "0.4.0",
-  "description": "Standalone, nonexecuting research-software inspection and approved GitHub evidence provenance, deterministic aggregation, metadata/documentation auditing and validation",
+  "description": "Standalone, nonexecuting research-software inspection and approved GitHub evidence provenance, deterministic aggregation, metadata/documentation auditing and validation. Capabilities: approved GitHub source collection; commit/tree/blob provenance; content SHA-256 verification; semantic evidence change classification; repository Markdown link auditing; read-only GitHub topic discovery; independent local research-software inspection; machine-readable JSON and SARIF reporting; human-readable Markdown diagnostics.",
   "url": "https://github.com/lostlight530/life-science-ecosystem-lab/tree/main/evidence",
   "codeRepository": "https://github.com/lostlight530/life-science-ecosystem-lab",
   "license": "https://spdx.org/licenses/MIT",
@@ -21,17 +21,11 @@
     "name": "Xuanyi Jiang",
     "identifier": "https://orcid.org/0009-0001-3617-0832"
   },
-  "applicationCategory": "Research software quality and provenance assurance",
-  "featureList": [
-    "approved GitHub source collection",
-    "commit/tree/blob provenance",
-    "content SHA-256 verification",
-    "semantic evidence change classification",
-    "repository Markdown link auditing",
-    "read-only GitHub topic discovery",
-    "independent local research-software inspection",
-    "machine-readable JSON and SARIF reporting",
-    "human-readable Markdown diagnostics"
+  "applicationCategory": [
+    "Command-line tool"
   ],
-  "documentation": "https://github.com/lostlight530/life-science-ecosystem-lab/blob/main/evidence/README.md"
+  "documentation": "https://github.com/lostlight530/life-science-ecosystem-lab/blob/main/evidence/README.md",
+  "applicationSubCategory": [
+    "http://edamontology.org/topic_3572"
+  ]
 }

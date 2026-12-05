@@ -2,6 +2,8 @@
 
 ## Unreleased source changes · root package metadata 0.4.0 (independent GitHub Release clocks)
 
+- 2026-12-05: reconcile current supporting-infrastructure documentation, contribution templates, project presence checks and bounded Bioschemas fields; retain frozen release identities, historical records and native data. This is not a new software release or external certification.
+
 - 2026-12-02 (#103): add independent experimental `ls-research-workflows` 0.1.0 and its first bounded protein file-quality workflow using four byte-pinned reference implementations; no native write or external registration authority.
 - 2026-12-02 (#104): introduce typed namespace and independent Linux/Windows CI; retain all nine original definitions, aggregate verdict, accepted state and source.
 - Consolidate current documentation navigation and source metadata through Dec 2 without rewriting archived releases, accepted evidence or historical observations.

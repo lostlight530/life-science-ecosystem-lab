@@ -18,6 +18,8 @@
 
 **四资产分界 / Four-asset boundary:** 原生 Knowledge Workflow 是唯一受门禁约束的 `data/` 接受路径，Evidence CLI、Bio CLI 和独立 Framework 不会因为组合调用而继承写入授权 / Only the guarded native lifecycle owns accepted knowledge writes, no peer asset or Agent proposal inherits that authority
 
+**2026-12-05 scope clarification:** This original Framework decision predates the independent Research Workflows collection; its four-component terminology is historical, not a current established-asset count. The current architecture is three established assets plus two independent experimental components, neither experiment owns production acceptance.
+
 
 Decision proposed: 2026-10-19
 Implementation merged: 2026-10-20 via PR #30 at main commit 20b3cdd03eb1df690ab26ddb2816121df3af54a7

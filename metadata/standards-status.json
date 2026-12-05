@@ -110,5 +110,42 @@
       "Local upload is not evidence of automatic WorkflowHub synchronization",
       "Passing CI is not biological, clinical or scientific validation"
     ]
+  },
+  "current_source_review": {
+    "reviewed_on": "2026-12-05",
+    "base_commit": "8d12b1fb650b227498447cd780b628e39c60186a",
+    "scope": "LOCAL_METADATA_AND_PUBLIC_REFERENCE_REVIEW_NOT_REGISTRY_REVALIDATION",
+    "historical_records": "Original release and registry observations above retain their dates, identities and authority; not live status.",
+    "research_workflows": {
+      "path": "workflows/",
+      "maturity": "EXPERIMENTAL",
+      "version": "0.1.0",
+      "registration": "NOT_CLAIMED",
+      "production_authority": "NONE"
+    },
+    "profiles": {
+      "ComputationalWorkflow": "1.0-RELEASE",
+      "ComputationalTool": "1.0-RELEASE",
+      "FormalParameter": "1.0-RELEASE"
+    },
+    "external_observation": {
+      "workflowhub": "PUBLIC_SEARCH_INDEX_ONLY",
+      "bio_tools": "DIRECT_API_UNAVAILABLE",
+      "openebench": "DIRECT_API_UNAVAILABLE",
+      "zenodo": "DIRECT_API_UNAVAILABLE",
+      "lifemonitor": "PRIVATE_ACCOUNT_NOT_ACCESSED"
+    },
+    "residual_gaps": [
+      "No full JSON-LD or SHACL conformance validation",
+      "Native main workflow portability not independently verified",
+      "EDAM mapping for Evidence Tool operations and bio.tools output semantics require curator review"
+    ],
+    "official_references": [
+      "https://bioschemas.org/profiles/ComputationalWorkflow/1.0-RELEASE",
+      "https://bioschemas.org/profiles/ComputationalTool/1.0-RELEASE",
+      "https://bioschemas.org/profiles/FormalParameter/1.0-RELEASE",
+      "https://about.workflowhub.eu/Workflow-RO-Crate/1.1/",
+      "https://lifemonitor.eu/lm_wft_best_practices_github_app"
+    ]
   }
 }

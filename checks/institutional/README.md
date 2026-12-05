@@ -11,3 +11,7 @@ This directory must **not** contain our project's CWL, YAML, Bio Tool schemas, p
 On GitHub Actions, upstream reports are retained only at `build/daily-selfcheck/institutional-defaults/` and in the separate `institutional-defaults` Artifact. They are regenerated, not committed as a fake official snapshot.
 
 External official references: [LS Login](https://lifescience-ri.eu/ls-login/), [WorkflowHub profile](https://about.workflowhub.eu/Workflow-RO-Crate/1.1/), [LifeMonitor test monitoring](https://lifemonitor.eu/lm_test_monitoring), [ELIXIR OpenEBench](https://elixir-europe.org/services/openebench), [FAIRDOMHub](https://fairdomhub.org/), [bio.tools](https://bio.tools/components/about/about.html).
+
+## Periodic reference review
+
+A scheduled GET observes a probe endpoint, not the current text of the linked specification. At least monthly, and after a relevant upstream or local interface change, a maintainer should inspect the authoritative documentation, record URL, version, observation date and changed requirements or explicit unknowns, and review any necessary local pointer change through a PR. No additional automatic schedule or institution-owned configuration is implied. Preserve prior observations rather than overwriting history.

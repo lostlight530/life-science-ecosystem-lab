@@ -54,6 +54,21 @@
     "framework/docs/CONTRACT_CHALLENGE.md",
     "docs/ADR-INDEPENDENT-LS-FRAMEWORK.md",
     ".github/workflows/life-science-framework.yml",
-    "framework/docs/ASSURANCE.md"
+    "framework/docs/ASSURANCE.md",
+    "workflows/README.rst",
+    "workflows/pyproject.toml",
+    "workflows/src/ls_research_workflows/pipeline.py",
+    "workflows/src/ls_research_workflows/origin.py",
+    "workflows/tests/test_protein_file_quality.py",
+    ".github/workflows/life-science-research-workflows.yml",
+    ".github/pull_request_template.md",
+    ".github/ISSUE_TEMPLATE/research-source.yml",
+    ".github/ISSUE_TEMPLATE/verification-failure.yml",
+    ".github/ISSUE_TEMPLATE/research-software-inspection.yml",
+    ".github/agent-handoff/SOP.md",
+    ".github/agent-handoff/TASK_TEMPLATE.md",
+    "docs/README.md",
+    "docs/ARCHITECTURE.md",
+    "docs/VERIFYING_RESULTS.md"
   ]
 }
