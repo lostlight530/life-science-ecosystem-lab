@@ -42,6 +42,8 @@ The owning guides in the primary classification define behavior, maintenance, ex
 
 The 2026-12-02 [main snapshot 65d78185](https://github.com/lostlight530/life-science-ecosystem-lab/commit/65d78185d96eab321694bb935ad40761a6960c55) includes merged PR #103 and #104. Its [dated classification overlay](taxonomy/README.md#2026-12-02--independent-research-development-overlay) preserves the Dec 1 historical baseline. The new package and separate CI are development objects; eight native acceptance events/receipts and seven archived candidates through Nov 30 remain unchanged at that cutoff. No scientific finding is inferred. PR #77 merged the failure atlas; PR #78 closed without merge. These are historical observations, not live counters.
 
+Direct historical entrypoints retained for the existing November 15 navigation contract: [Full History Classification](taxonomy/FULL_HISTORY_CLASSIFICATION_2026-11-15.md) · [Failure Atlas](lessons/2026-11-15-generalizable-research-software-failure-catalog.md).
+
 ## Document lifecycle and navigation
 
 - Current guides: correct on demonstrated implementation or contract changes, preserve stable paths.
