@@ -38,6 +38,7 @@ The flat Python package and its published import/CLI identities are intentional.
 - Daily check modules produce reports and invoke reviewed checks; institutional endpoint responses, project execution status and ecosystem preflight verdict remain distinct.
 - `field-tests/` contains fixed historical witnesses, `examples/` contains reproducible examples, and `profiles/docs.json` is the current Markdown audit inventory. Longitudinal repository provenance belongs in [docs/provenance](../docs/provenance/INDEX.md), reusable lessons in [docs/lessons](../docs/lessons/README.md), and accepted research state in `data/` under native authority.
 - Keep established package layout, imports, CLI names, schema identities, reviewed source/topic profiles and pinned historical field files stable. Update this navigation map when a reviewed path change occurs.
+- The four local JSON Schemas declare Draft 2020-12. Their existing `$id` values use earlier path conventions: an identifier is not necessarily a dereferenceable URL. Use the actual tracked schema paths in the table above; retain existing identifiers unless a separately reviewed consumer-compatibility migration is warranted.
 
 ## Standalone CLI
 
@@ -61,7 +62,7 @@ Source records carry approved repository, commit, tree, blob, path, normalized S
 - The source registry (`profiles/sources.json`) is the authority for permitted repos and documents
 - GitHub topic search can propose but never automatically approve a source
 - Validation is independent of the scientific meaning of the content
-- The tool can write only to the specified output path, not `main`, active ledgers, registries or workflow definitions
+- CLI commands write to caller-selected output paths. Use an authorized scratch/output directory (for example `build/`); do not target accepted `data/`, governed registries or workflow definitions. The tool does not grant native acceptance or Git write authority, and its caller-selected file output is not a filesystem sandbox.
 - GitHub Actions runs the tool independently in `../.github/workflows/life-science-evidence.yml`
 
 This is research software **about** workflow evidence, not a biological analysis tool or claim of bio.tools eligibility
@@ -88,6 +89,7 @@ The collector can emit optional-source diagnostics with `--diagnostics-output`; 
 
 ```sh
 ls-evidence audit-knowledge --knowledge data/knowledge/current.json --output build/quality.json
+ls-evidence audit-knowledge --knowledge data/knowledge/current.json --candidate data/inputs/current/candidate.json --topics evidence/profiles/topics.json --output build/source-bound-quality.json
 ls-evidence audit-knowledge --knowledge build/new-knowledge.json --previous data/knowledge/current.json --labels build/review-labels.json --output build/version-quality.json
 ls-evidence audit-ecosystem --root . --output build/interop.json
 ```
