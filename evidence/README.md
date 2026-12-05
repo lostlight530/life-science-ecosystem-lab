@@ -6,6 +6,39 @@ Independent and reusable tool for GitHub-source provenance, change detection, do
 
 The tool shares a repository with the [knowledge workflow](../.github/README.md) but **does not rely on the workflow scheduler for its own validation**. Its code is in this directory, its root package is `evidence`, and its console entry point is `ls-evidence`
 
+## Logical package and evidence-object map
+
+The flat Python package and its published import/CLI identities are intentional. This map assigns one primary responsibility to each tracked module; it is not a proposal to move files, introduce subpackages, or imply dependency isolation.
+
+| Responsibility | Existing modules |
+| --- | --- |
+| Entry points and public identity | [__init__.py](__init__.py) · [__main__.py](__main__.py) · [cli.py](cli.py) |
+| Collection / transport | [collector.py](collector.py) · [github.py](github.py) · [transport.py](transport.py) · [discovery.py](discovery.py) |
+| Evidence processing | [aggregation.py](aggregation.py) · [normalization.py](normalization.py) · [selection.py](selection.py) · [models.py](models.py) |
+| Verification and quality | [validation.py](validation.py) · [knowledge_quality.py](knowledge_quality.py) · [inspection.py](inspection.py) |
+| Documentation and ecosystem readiness | [documentation.py](documentation.py) · [interoperability.py](interoperability.py) |
+| External research proposal contracts | [agent_handoff.py](agent_handoff.py) · [agent_identity.py](agent_identity.py) · [research_case.py](research_case.py) |
+| Assurance execution | [daily_selfcheck.py](daily_selfcheck.py) · [daily_custom_runner.py](daily_custom_runner.py) |
+| Profile parsing and resolution | [profiles.py](profiles.py) · [workflow_profiles.py](workflow_profiles.py) |
+
+| Non-code authority | Existing paths |
+| --- | --- |
+| Production source/topic and reviewed workflow-profile authority | [profiles/sources.json](profiles/sources.json) · [profiles/topics.json](profiles/topics.json) · [profiles/workflow-profiles.json](profiles/workflow-profiles.json) |
+| Documentation inventory only | [profiles/docs.json](profiles/docs.json) |
+| Domain-specific research profile / sample declarations | [profiles/research/protein_structure/sample-manifest.json](profiles/research/protein_structure/sample-manifest.json) · [profiles/research/protein_structure/sources.json](profiles/research/protein_structure/sources.json) · [profiles/research/protein_structure/topics.json](profiles/research/protein_structure/topics.json) |
+| Versioned configuration and output schema contracts | [profiles/sources.schema.json](profiles/sources.schema.json) · [profiles/topics.schema.json](profiles/topics.schema.json) · [schemas/candidate-evidence.schema.json](schemas/candidate-evidence.schema.json) · [schemas/workflow-profile.schema.json](schemas/workflow-profile.schema.json) |
+| Reproducible examples (not accepted data) | [examples/evidence-records.json](examples/evidence-records.json) · [examples/records/input.json](examples/records/input.json) · [examples/workflow-profile.json](examples/workflow-profile.json) |
+| Historical field witnesses (retain original bytes) | [field-tests/2026-10-17-live-readonly.json](field-tests/2026-10-17-live-readonly.json) · [field-tests/2026-10-17-protein-structure-demo.json](field-tests/2026-10-17-protein-structure-demo.json) · [field-tests/2026-10-17/lifemonitor-inspection.json](field-tests/2026-10-17/lifemonitor-inspection.json) · [field-tests/2026-10-17/rnaseq-inspection.json](field-tests/2026-10-17/rnaseq-inspection.json) |
+
+### Dependency and authority boundaries
+
+- The public CLI composes collection, aggregation, validation, inspection, documentation and ecosystem checks; local Knowledge runtime also consumes shared Evidence helpers. Independently callable is not fully decoupled.
+- `profiles.py` and `workflow_profiles.py` parse or resolve reviewed configuration; they are not the similarly named `profiles/` data directory. Transport protocols and GitHub implementation are separate from source selection and registry approval.
+- `knowledge_quality.py` can bind a knowledge map against an explicitly supplied candidate and topics; a candidate-relative PASS is not remote source authenticity or scientific truth.
+- Daily check modules produce reports and invoke reviewed checks; institutional endpoint responses, project execution status and ecosystem preflight verdict remain distinct.
+- `field-tests/` contains fixed historical witnesses, `examples/` contains reproducible examples, and `profiles/docs.json` is the current Markdown audit inventory. Longitudinal repository provenance belongs in [docs/provenance](../docs/provenance/INDEX.md), reusable lessons in [docs/lessons](../docs/lessons/README.md), and accepted research state in `data/` under native authority.
+- Keep established package layout, imports, CLI names, schema identities, reviewed source/topic profiles and pinned historical field files stable. Update this navigation map when a reviewed path change occurs.
+
 ## Standalone CLI
 
 ```sh
