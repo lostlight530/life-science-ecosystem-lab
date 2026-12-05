@@ -125,3 +125,8 @@ This procedure does not change the established three assets, either experimental
 ## Supporting infrastructure review · 2026-12-05
 
 Review current professional documentation, institutional references, project presence/check contracts, metadata, contribution templates and their bounded tests at least monthly and on relevant interface or external-standard changes. Keep original releases, historical observations and accepted data immutable; corrections to current descriptions do not expand archived DOI scopes. Preserve original `docs/` paths and use logical lifecycle navigation. Institutional endpoint probes, semantic specification review, advisory ecosystem verdicts and independent registration reads are separate evidence classes. No extra schedule, new production permission or new research finding is implied. Unknown external records stay unknown; a no-change review is valid.
+
+
+## Stable documentation and Evidence navigation
+
+Maintain one primary logical map for root docs, [lessons](lessons/README.md), [provenance](provenance/INDEX.md) and [Evidence package objects](../evidence/README.md). New material dated observations should have separate evidence files and index entries, registered Markdown and an exact source cutoff; retain the original ledger and frozen files. No folder move or package refactor is justified by presentation alone. The navigation regression checks actual tracked paths; it does not require reclassification of frozen populations or alter the production contract.

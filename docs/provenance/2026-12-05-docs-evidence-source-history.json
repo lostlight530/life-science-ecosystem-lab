@@ -1,0 +1,783 @@
+{
+  "schema_version": "1.0.0",
+  "kind": "DOCS_EVIDENCE_DEBT_SOURCE_HISTORY_DELTA",
+  "source_main_sha": "94d5dc55ba211e55f3f28dd1ddea21605bcee30f",
+  "prior_frozen_archive": "docs/taxonomy/full-history-classification-2026-11-15.json",
+  "prior_archive_blob_sha": "9282c61db5ac58aec3b8dc15de51de5c4b57ff59",
+  "commit_pages": [
+    100,
+    100,
+    100,
+    72,
+    0
+  ],
+  "commit_count": 372,
+  "unique_commits": 372,
+  "root": "00009a38bc136a7c245270770b005e4e102a870d",
+  "parent_closure": true,
+  "prior_commit_count": 299,
+  "prior_commit_identity_mismatches": [],
+  "new_commits": [
+    {
+      "sha": "94d5dc55ba211e55f3f28dd1ddea21605bcee30f",
+      "parents": [
+        "8d12b1fb650b227498447cd780b628e39c60186a"
+      ],
+      "tree_sha": "364f261cdbc725d92567d4492c7f4cee38794ec0"
+    },
+    {
+      "sha": "8d12b1fb650b227498447cd780b628e39c60186a",
+      "parents": [
+        "10a69af23394a49bb96595033617ed50899dc6f6"
+      ],
+      "tree_sha": "6ad6f504cd7dfc303c210df5ed2bd83aa45c5d03"
+    },
+    {
+      "sha": "10a69af23394a49bb96595033617ed50899dc6f6",
+      "parents": [
+        "7e11bdc0edacb20b5d3794c0956fc8c7741db8ce"
+      ],
+      "tree_sha": "5053186fbedd19f2ce03fb16a7cec6161e9e4359"
+    },
+    {
+      "sha": "7e11bdc0edacb20b5d3794c0956fc8c7741db8ce",
+      "parents": [
+        "3f722fa804b4d92b1b8a1cfa280201d19e5141e0"
+      ],
+      "tree_sha": "13b2232f112a2af910f3854d3ba780af0867c6bd"
+    },
+    {
+      "sha": "3f722fa804b4d92b1b8a1cfa280201d19e5141e0",
+      "parents": [
+        "d883ca39d1c8c14f421bef38ba6496a54b5acd7c"
+      ],
+      "tree_sha": "1d79c4057ed55e1442c4c3097f1fa812e2c2f4f5"
+    },
+    {
+      "sha": "d883ca39d1c8c14f421bef38ba6496a54b5acd7c",
+      "parents": [
+        "63d6cfa793026163032bf21f6a64b611dcb5f7e0"
+      ],
+      "tree_sha": "050be4174525da3178a0bbcc1a07818d05442b95"
+    },
+    {
+      "sha": "63d6cfa793026163032bf21f6a64b611dcb5f7e0",
+      "parents": [
+        "1e2d889fcc27a9a28f7961d046a6a9ee5e4bf94f"
+      ],
+      "tree_sha": "851252a6af68c83d802cee92385d30ffc3265796"
+    },
+    {
+      "sha": "1e2d889fcc27a9a28f7961d046a6a9ee5e4bf94f",
+      "parents": [
+        "65d78185d96eab321694bb935ad40761a6960c55",
+        "695a86de0ec80a4019ad90dbf307b874902e704a"
+      ],
+      "tree_sha": "1a8662a95bcdc65b10b2d9ea92790bad29aeacef"
+    },
+    {
+      "sha": "695a86de0ec80a4019ad90dbf307b874902e704a",
+      "parents": [
+        "511497c8a2afe9e8efff8b1f12a5206460d5c1d5"
+      ],
+      "tree_sha": "1a8662a95bcdc65b10b2d9ea92790bad29aeacef"
+    },
+    {
+      "sha": "511497c8a2afe9e8efff8b1f12a5206460d5c1d5",
+      "parents": [
+        "9d3fe58d310f084126099ad44730349c6b5e1673"
+      ],
+      "tree_sha": "28bfb422d2f0ed38a2aa45244ccdbc4d3944a50d"
+    },
+    {
+      "sha": "9d3fe58d310f084126099ad44730349c6b5e1673",
+      "parents": [
+        "65d78185d96eab321694bb935ad40761a6960c55"
+      ],
+      "tree_sha": "c4936dfa158dd5d26308f789ac49ce930fdb0bad"
+    },
+    {
+      "sha": "65d78185d96eab321694bb935ad40761a6960c55",
+      "parents": [
+        "ebc5e0821800e798944ae10c13286dcc8d178b71",
+        "b16c715a9b1d0daf0d1a36995cb1de2bfbb8f9d2"
+      ],
+      "tree_sha": "0237dec5dcc723812a0f319b213b696801d9aacc"
+    },
+    {
+      "sha": "b16c715a9b1d0daf0d1a36995cb1de2bfbb8f9d2",
+      "parents": [
+        "ebc5e0821800e798944ae10c13286dcc8d178b71"
+      ],
+      "tree_sha": "0237dec5dcc723812a0f319b213b696801d9aacc"
+    },
+    {
+      "sha": "ebc5e0821800e798944ae10c13286dcc8d178b71",
+      "parents": [
+        "a313fe835d764ce9798a2074364d49fb544bde4a",
+        "dce56452f8a786005527422131a2fb1def2993dc"
+      ],
+      "tree_sha": "24cd1e0a01f41a2d87afeefa2a238811ea48c4ce"
+    },
+    {
+      "sha": "dce56452f8a786005527422131a2fb1def2993dc",
+      "parents": [
+        "a313fe835d764ce9798a2074364d49fb544bde4a"
+      ],
+      "tree_sha": "24cd1e0a01f41a2d87afeefa2a238811ea48c4ce"
+    },
+    {
+      "sha": "a313fe835d764ce9798a2074364d49fb544bde4a",
+      "parents": [
+        "06d6c59a9aea03ec00348827d88213dfb61afe90"
+      ],
+      "tree_sha": "fcb786f1b0995fdbc50203aca149438637a49e72"
+    },
+    {
+      "sha": "06d6c59a9aea03ec00348827d88213dfb61afe90",
+      "parents": [
+        "1e8dffd03d43e035fc6c30add7c8016fda49eb52"
+      ],
+      "tree_sha": "6847ee445e6654850e552dffacc925c1f800bb75"
+    },
+    {
+      "sha": "1e8dffd03d43e035fc6c30add7c8016fda49eb52",
+      "parents": [
+        "de697d0b5e323d0e769f41350af308c704cb7b40"
+      ],
+      "tree_sha": "092d62f39c7dbc6687259a294d3f3ade7e7566dd"
+    },
+    {
+      "sha": "de697d0b5e323d0e769f41350af308c704cb7b40",
+      "parents": [
+        "300802d85f2ffa773962164debea62ec61bcc675"
+      ],
+      "tree_sha": "d61c7245ca10a306eb18266616e08de1ee39161b"
+    },
+    {
+      "sha": "300802d85f2ffa773962164debea62ec61bcc675",
+      "parents": [
+        "5ce1c4b4c217ebe20372464789353015dc80756a"
+      ],
+      "tree_sha": "fac90cefcedc06d2a063399cf96677262627a542"
+    },
+    {
+      "sha": "5ce1c4b4c217ebe20372464789353015dc80756a",
+      "parents": [
+        "ce9197fc850373fa491947d56aadcb5884b03f6d"
+      ],
+      "tree_sha": "7f03c94d3f96ae5254daca6f23bd15d03dcb195d"
+    },
+    {
+      "sha": "ce9197fc850373fa491947d56aadcb5884b03f6d",
+      "parents": [
+        "3eb8640f658db7ffbf5b2e41e2a2fed72fb4df66"
+      ],
+      "tree_sha": "646b4662b8f5f62eabaa019c6e79797e3d11269a"
+    },
+    {
+      "sha": "3eb8640f658db7ffbf5b2e41e2a2fed72fb4df66",
+      "parents": [
+        "dc55d115b9d0746203e866a4c90a097ec041986c"
+      ],
+      "tree_sha": "35456e75863887f73bf32c8dfb0ebc0d44824ce6"
+    },
+    {
+      "sha": "dc55d115b9d0746203e866a4c90a097ec041986c",
+      "parents": [
+        "3f7dc1ac11d4e4e4a8b73809023f3c9e10f4c241"
+      ],
+      "tree_sha": "beab122e93913434e0feb4acb4c864080b384e74"
+    },
+    {
+      "sha": "3f7dc1ac11d4e4e4a8b73809023f3c9e10f4c241",
+      "parents": [
+        "41b46662f91643b210b6caf77003dc586fe8d9cc"
+      ],
+      "tree_sha": "ee9a95aa2304e8653eeec32e633147ef64d1bfbf"
+    },
+    {
+      "sha": "41b46662f91643b210b6caf77003dc586fe8d9cc",
+      "parents": [
+        "1d1321a7960e3625637d1c87d436de9700302a2b"
+      ],
+      "tree_sha": "c8603ff14f6961a51d51acea535c103787f68e9b"
+    },
+    {
+      "sha": "1d1321a7960e3625637d1c87d436de9700302a2b",
+      "parents": [
+        "d1aa636801f5c74ff0fe825bce0d80e89dfb219b"
+      ],
+      "tree_sha": "da3717b532660bda4018097d478b7b448d98a097"
+    },
+    {
+      "sha": "d1aa636801f5c74ff0fe825bce0d80e89dfb219b",
+      "parents": [
+        "b0fd18326f16b8e514ed438d7a2f58bbc0e661ac"
+      ],
+      "tree_sha": "46f2476911bf22c695d6e9517487636a66b28d3b"
+    },
+    {
+      "sha": "b0fd18326f16b8e514ed438d7a2f58bbc0e661ac",
+      "parents": [
+        "853a3736ba0b4db6ca979e485fa88028f2e4d00a"
+      ],
+      "tree_sha": "b685f65697f07ef655b45ab4e2cff6e449c6d855"
+    },
+    {
+      "sha": "853a3736ba0b4db6ca979e485fa88028f2e4d00a",
+      "parents": [
+        "dcdb8b963e6eed42430770ca343a4890614f4b38"
+      ],
+      "tree_sha": "d9a17a2e60581355df2894860e1a446718a46d70"
+    },
+    {
+      "sha": "dcdb8b963e6eed42430770ca343a4890614f4b38",
+      "parents": [
+        "dd2902a4b7acaa6e39112cb356a79fc1748ccb39"
+      ],
+      "tree_sha": "e974651d896c7008d9da13a70e6640e531b00a5a"
+    },
+    {
+      "sha": "dd2902a4b7acaa6e39112cb356a79fc1748ccb39",
+      "parents": [
+        "c2fdd0ea165a1e89e17203a94415c665cbf70f2b"
+      ],
+      "tree_sha": "1863069c8aa56e7d912a747e46aa7b0aab29d90e"
+    },
+    {
+      "sha": "c2fdd0ea165a1e89e17203a94415c665cbf70f2b",
+      "parents": [
+        "dfd44c14c6ffbed64b9a19fdbe4c03243214821a"
+      ],
+      "tree_sha": "ff43a8b3355bc5648cc5f37052ce2c6a9c6e066b"
+    },
+    {
+      "sha": "dfd44c14c6ffbed64b9a19fdbe4c03243214821a",
+      "parents": [
+        "c11343ece9ac3671700bb533cbf4eb00afac4d12",
+        "5f1372940da10e0dd46dd91867c0714ffa307565"
+      ],
+      "tree_sha": "14bc7d7f5e9d692a76675655de493d9a0d949ff6"
+    },
+    {
+      "sha": "5f1372940da10e0dd46dd91867c0714ffa307565",
+      "parents": [
+        "16944d821ec52279417b3300886001e07bbb7376"
+      ],
+      "tree_sha": "14bc7d7f5e9d692a76675655de493d9a0d949ff6"
+    },
+    {
+      "sha": "16944d821ec52279417b3300886001e07bbb7376",
+      "parents": [
+        "0af664d76c03fb3f10b1638bbc385edcb110dba6"
+      ],
+      "tree_sha": "38b72c26d8529a1611489688e341590829db33c3"
+    },
+    {
+      "sha": "0af664d76c03fb3f10b1638bbc385edcb110dba6",
+      "parents": [
+        "177cdfb0710bf6f1b4908d344097d4ed0d36157b"
+      ],
+      "tree_sha": "d30325d5f148ef95b828b2b9dd847a56bed4e936"
+    },
+    {
+      "sha": "177cdfb0710bf6f1b4908d344097d4ed0d36157b",
+      "parents": [
+        "359cc4d632bb52592808388d9819fa5ab2d4dcd1"
+      ],
+      "tree_sha": "dc17415336866f451398a996e2a0e2495b4a9992"
+    },
+    {
+      "sha": "359cc4d632bb52592808388d9819fa5ab2d4dcd1",
+      "parents": [
+        "91752576db16079c7ef61252b1744ca63366e075"
+      ],
+      "tree_sha": "3b6d7f052b49e405fd79b3f3f79178e064f00310"
+    },
+    {
+      "sha": "91752576db16079c7ef61252b1744ca63366e075",
+      "parents": [
+        "cbfc5a9d3a3ffd0c098f5e7e96975fd16546e982"
+      ],
+      "tree_sha": "e066ce79bb0f630df1f3ca0395458b5b6b35c2cd"
+    },
+    {
+      "sha": "cbfc5a9d3a3ffd0c098f5e7e96975fd16546e982",
+      "parents": [
+        "c11343ece9ac3671700bb533cbf4eb00afac4d12"
+      ],
+      "tree_sha": "f6e7ecfd02817cd4ff42bf707da292bde478612a"
+    },
+    {
+      "sha": "c11343ece9ac3671700bb533cbf4eb00afac4d12",
+      "parents": [
+        "e813369d4d12dd676e123e21cd13c609255e5670"
+      ],
+      "tree_sha": "9ff448473ff8d67c81fed7c0631a075e7b944155"
+    },
+    {
+      "sha": "e813369d4d12dd676e123e21cd13c609255e5670",
+      "parents": [
+        "e5997e4221b6218d0315db9f146c33b289d6f8d7",
+        "de7c1fddc528e8ab17b8747aaca8c05d5540889b"
+      ],
+      "tree_sha": "544fdf3760706024947ba84d3d7a42e76aaaa762"
+    },
+    {
+      "sha": "de7c1fddc528e8ab17b8747aaca8c05d5540889b",
+      "parents": [
+        "d7794867dac64c89bf2fe4fd6be28190ac3ee7b7"
+      ],
+      "tree_sha": "544fdf3760706024947ba84d3d7a42e76aaaa762"
+    },
+    {
+      "sha": "d7794867dac64c89bf2fe4fd6be28190ac3ee7b7",
+      "parents": [
+        "e5997e4221b6218d0315db9f146c33b289d6f8d7"
+      ],
+      "tree_sha": "1808e142bcb1848d664efdee3006a40be4cdfd5b"
+    },
+    {
+      "sha": "e5997e4221b6218d0315db9f146c33b289d6f8d7",
+      "parents": [
+        "36cd0b14a8d0dd13fd36a506be2d85e6e500c79f",
+        "24b0f24690550450dbb60588cb9833029027dd31"
+      ],
+      "tree_sha": "f4447b403dbfd1ed537f66040dc63209320b55c4"
+    },
+    {
+      "sha": "24b0f24690550450dbb60588cb9833029027dd31",
+      "parents": [
+        "36cd0b14a8d0dd13fd36a506be2d85e6e500c79f"
+      ],
+      "tree_sha": "f4447b403dbfd1ed537f66040dc63209320b55c4"
+    },
+    {
+      "sha": "36cd0b14a8d0dd13fd36a506be2d85e6e500c79f",
+      "parents": [
+        "fe03f5bd935c0d64b90fb217feac40f0f15ce078",
+        "6f6ebe23ead86804f4df1cabe0d8978af7bdd339"
+      ],
+      "tree_sha": "57aaef5e145e64b82d85b3bea27d780f3428115b"
+    },
+    {
+      "sha": "6f6ebe23ead86804f4df1cabe0d8978af7bdd339",
+      "parents": [
+        "ad77bdeb0e74014e723a67793a378e5d801c5ed5"
+      ],
+      "tree_sha": "57aaef5e145e64b82d85b3bea27d780f3428115b"
+    },
+    {
+      "sha": "ad77bdeb0e74014e723a67793a378e5d801c5ed5",
+      "parents": [
+        "ee3aef70eb7b137f5dcb44840ceb08d359766af9"
+      ],
+      "tree_sha": "3a9cb49fbaa187191cf2786880f4582168b0a962"
+    },
+    {
+      "sha": "ee3aef70eb7b137f5dcb44840ceb08d359766af9",
+      "parents": [
+        "34003394ba95bb41848579dbf49b88d753aa27d5"
+      ],
+      "tree_sha": "7008a7028cfcc7e060987481f9d00941abf4a805"
+    },
+    {
+      "sha": "34003394ba95bb41848579dbf49b88d753aa27d5",
+      "parents": [
+        "0d39aa77b327671ac842929458f4ddee7c39cdce"
+      ],
+      "tree_sha": "5e7410458cc6ac772b6b19748076992e7dc6f2c3"
+    },
+    {
+      "sha": "0d39aa77b327671ac842929458f4ddee7c39cdce",
+      "parents": [
+        "0a736e0be78794286b24f978cce5c5f7c0b9821a"
+      ],
+      "tree_sha": "c0e8c00581ac0288c0eed53f86e43438366ff94b"
+    },
+    {
+      "sha": "0a736e0be78794286b24f978cce5c5f7c0b9821a",
+      "parents": [
+        "687686aba0a55018828e18adec8fdb01147c3207"
+      ],
+      "tree_sha": "d2a2045cae5639468065fdb0418af59f94bd5de2"
+    },
+    {
+      "sha": "687686aba0a55018828e18adec8fdb01147c3207",
+      "parents": [
+        "fe03f5bd935c0d64b90fb217feac40f0f15ce078"
+      ],
+      "tree_sha": "2e49f375aade17452b1f71ef00091283de93e022"
+    },
+    {
+      "sha": "fe03f5bd935c0d64b90fb217feac40f0f15ce078",
+      "parents": [
+        "e731d0d658b14b92052b248ffe12de43a5780a67",
+        "0f10818f61f4ada8f65ec201d30c2f84c1587992"
+      ],
+      "tree_sha": "7628fd0b2ef1e13676eeab28f360f2fc7b7ccc92"
+    },
+    {
+      "sha": "0f10818f61f4ada8f65ec201d30c2f84c1587992",
+      "parents": [
+        "e731d0d658b14b92052b248ffe12de43a5780a67"
+      ],
+      "tree_sha": "7628fd0b2ef1e13676eeab28f360f2fc7b7ccc92"
+    },
+    {
+      "sha": "e731d0d658b14b92052b248ffe12de43a5780a67",
+      "parents": [
+        "225ca965a16532dcde4ec7ef2999783f5489a14f"
+      ],
+      "tree_sha": "da3ba47f79a4985fd7fd273c603313b3bfd588dc"
+    },
+    {
+      "sha": "225ca965a16532dcde4ec7ef2999783f5489a14f",
+      "parents": [
+        "93d4cfb5f26c258880a92c700ad14192400a5b17",
+        "95befe09ac215ed1d782f7701dc59752cdfa290b"
+      ],
+      "tree_sha": "958ec30d3caad9807548e303c4075796ba4a595f"
+    },
+    {
+      "sha": "95befe09ac215ed1d782f7701dc59752cdfa290b",
+      "parents": [
+        "36dd8c9be922f9b54d5e479d67f78830e685458e"
+      ],
+      "tree_sha": "958ec30d3caad9807548e303c4075796ba4a595f"
+    },
+    {
+      "sha": "36dd8c9be922f9b54d5e479d67f78830e685458e",
+      "parents": [
+        "93f42e3f7694fe2594990d63b194440f8e116e6e"
+      ],
+      "tree_sha": "a134578227b357da7879a87e0a2e2eed413098ab"
+    },
+    {
+      "sha": "93f42e3f7694fe2594990d63b194440f8e116e6e",
+      "parents": [
+        "60c6a866e0f56aa9802e14c4a31e04b96af1ab66"
+      ],
+      "tree_sha": "e2000e34a78c45fcce72ec5b2b81d551024f8100"
+    },
+    {
+      "sha": "60c6a866e0f56aa9802e14c4a31e04b96af1ab66",
+      "parents": [
+        "a3f2454b397fb487958f93f62a18daa1a4f43bf6"
+      ],
+      "tree_sha": "80080c6e4f4f1c7d0830ce4b317f6c157fd0cfcb"
+    },
+    {
+      "sha": "a3f2454b397fb487958f93f62a18daa1a4f43bf6",
+      "parents": [
+        "f75bb6740225faf60cbc997ecf0aaf6710a505d3"
+      ],
+      "tree_sha": "0afc58458dbb241b9efcd9d20703366bcfd7c347"
+    },
+    {
+      "sha": "f75bb6740225faf60cbc997ecf0aaf6710a505d3",
+      "parents": [
+        "fc95591691e7072e5c7fad286e8824aae260da6a"
+      ],
+      "tree_sha": "6a94bfafaa567c080100516beef6d298f0f6e991"
+    },
+    {
+      "sha": "fc95591691e7072e5c7fad286e8824aae260da6a",
+      "parents": [
+        "292a2930d6150eebee05c5a4603193c5ab0cfc66"
+      ],
+      "tree_sha": "1af87b56d508ec749e0672e50192793bc596f387"
+    },
+    {
+      "sha": "292a2930d6150eebee05c5a4603193c5ab0cfc66",
+      "parents": [
+        "8ffd50213d82a0c284b4714c117dab4627492658"
+      ],
+      "tree_sha": "ab8661c86208b5aa603f9d4af152b6cb29f9e041"
+    },
+    {
+      "sha": "8ffd50213d82a0c284b4714c117dab4627492658",
+      "parents": [
+        "a112033b11faa264e9a0bf0ee51b861af32217e7"
+      ],
+      "tree_sha": "fa07c62d1e6d11220e619da3e5b59bf8ef6c18e0"
+    },
+    {
+      "sha": "a112033b11faa264e9a0bf0ee51b861af32217e7",
+      "parents": [
+        "55eb16ffb68c2c41ec3e0e9d45dc12b1c8d0a068"
+      ],
+      "tree_sha": "383fb887deb9bac257e52f44fb8a41d498bf6cad"
+    },
+    {
+      "sha": "55eb16ffb68c2c41ec3e0e9d45dc12b1c8d0a068",
+      "parents": [
+        "93d4cfb5f26c258880a92c700ad14192400a5b17"
+      ],
+      "tree_sha": "ed758f4f1b0f174a3c990cc201f166b9b098def5"
+    },
+    {
+      "sha": "93d4cfb5f26c258880a92c700ad14192400a5b17",
+      "parents": [
+        "101baf41d4a1ecd6bafcb4c867edc434ce20dd5a"
+      ],
+      "tree_sha": "27167cb7656bf3047b72b056e7aa29ea9d2520e7"
+    },
+    {
+      "sha": "101baf41d4a1ecd6bafcb4c867edc434ce20dd5a",
+      "parents": [
+        "f2eeec69a1fe3295bf40aff06f0279a2f69c5ae5",
+        "f1364419a267065d46b7f4e64581db6876b1c6e8"
+      ],
+      "tree_sha": "77dadf5f8651be38b22023973f161314db23656e"
+    },
+    {
+      "sha": "f1364419a267065d46b7f4e64581db6876b1c6e8",
+      "parents": [
+        "f2eeec69a1fe3295bf40aff06f0279a2f69c5ae5"
+      ],
+      "tree_sha": "77dadf5f8651be38b22023973f161314db23656e"
+    }
+  ],
+  "pr_pages": [
+    100,
+    12
+  ],
+  "pr_count": 112,
+  "prior_pr_count": 76,
+  "prior_pr_title_or_disposition_mismatches": [],
+  "new_prs": [
+    {
+      "number": 77,
+      "original_title": "docs(test): complete first-day→Nov15 provenance taxonomy and reusable research failure atlas",
+      "disposition": "MERGED",
+      "merge_commit_sha": "101baf41d4a1ecd6bafcb4c867edc434ce20dd5a"
+    },
+    {
+      "number": 78,
+      "original_title": "docs(research): consolidate origin-to-current lessons and classification",
+      "disposition": "CLOSED_UNMERGED",
+      "merge_commit_sha": null
+    },
+    {
+      "number": 79,
+      "original_title": "docs: bilingual coverage of all 23 life-science professional documents",
+      "disposition": "MERGED",
+      "merge_commit_sha": "e731d0d658b14b92052b248ffe12de43a5780a67"
+    },
+    {
+      "number": 80,
+      "original_title": "test(provenance): repair frozen/live acceptance drift and replay LS to Nov 17",
+      "disposition": "MERGED",
+      "merge_commit_sha": "225ca965a16532dcde4ec7ef2999783f5489a14f"
+    },
+    {
+      "number": 81,
+      "original_title": "docs: surface v0.5.1 archive and date the CI snapshot",
+      "disposition": "MERGED",
+      "merge_commit_sha": "fe03f5bd935c0d64b90fb217feac40f0f15ce078"
+    },
+    {
+      "number": 82,
+      "original_title": "docs(test): reconcile frozen 889 to current 915 Runs and preserve deleted failure evidence",
+      "disposition": "MERGED",
+      "merge_commit_sha": "36cd0b14a8d0dd13fd36a506be2d85e6e500c79f"
+    },
+    {
+      "number": 83,
+      "original_title": "docs(test): reconcile Nov 20–22 native quality and preserve historical failure evidence",
+      "disposition": "MERGED",
+      "merge_commit_sha": "e5997e4221b6218d0315db9f146c33b289d6f8d7"
+    },
+    {
+      "number": 84,
+      "original_title": "docs(test): pin native schedule-clock quality and reconcile 932→939 Runs",
+      "disposition": "MERGED",
+      "merge_commit_sha": "e813369d4d12dd676e123e21cd13c609255e5670"
+    },
+    {
+      "number": 85,
+      "original_title": "docs(test): reconcile 939→949 native Runs and seventh accepted Knowledge event",
+      "disposition": "MERGED",
+      "merge_commit_sha": "dfd44c14c6ffbed64b9a19fdbe4c03243214821a"
+    },
+    {
+      "number": 86,
+      "original_title": "docs(test): record post-949 bounded native self-check evidence",
+      "disposition": "MERGED",
+      "merge_commit_sha": "c2fdd0ea165a1e89e17203a94415c665cbf70f2b"
+    },
+    {
+      "number": 87,
+      "original_title": "docs(test): reconcile 960→968 Runs and close Nov 24 continuity visibility gap",
+      "disposition": "MERGED",
+      "merge_commit_sha": "dd2902a4b7acaa6e39112cb356a79fc1748ccb39"
+    },
+    {
+      "number": 88,
+      "original_title": "Verify candidate-relative source binding and real-artifact method transfer",
+      "disposition": "MERGED",
+      "merge_commit_sha": "dcdb8b963e6eed42430770ca343a4890614f4b38"
+    },
+    {
+      "number": 89,
+      "original_title": "docs(test): reconcile Nov 26 native quality and method-transfer evidence",
+      "disposition": "MERGED",
+      "merge_commit_sha": "853a3736ba0b4db6ca979e485fa88028f2e4d00a"
+    },
+    {
+      "number": 90,
+      "original_title": "docs(test): reconcile Nov 27 native quality and exact visible Run baseline",
+      "disposition": "MERGED",
+      "merge_commit_sha": "b0fd18326f16b8e514ed438d7a2f58bbc0e661ac"
+    },
+    {
+      "number": 91,
+      "original_title": "docs(test): preserve independent Nov 27 artifact byte and source replay evidence",
+      "disposition": "MERGED",
+      "merge_commit_sha": "d1aa636801f5c74ff0fe825bce0d80e89dfb219b"
+    },
+    {
+      "number": 92,
+      "original_title": "docs(test): preserve exact Nov 28 run join and native artifact visibility",
+      "disposition": "MERGED",
+      "merge_commit_sha": "1d1321a7960e3625637d1c87d436de9700302a2b"
+    },
+    {
+      "number": 93,
+      "original_title": "docs(test): independently verify Nov 28 artifact bytes and preserve inconclusive probe",
+      "disposition": "MERGED",
+      "merge_commit_sha": "41b46662f91643b210b6caf77003dc586fe8d9cc"
+    },
+    {
+      "number": 94,
+      "original_title": "docs(test): preserve independent portable recovery and actual cross-asset replay",
+      "disposition": "MERGED",
+      "merge_commit_sha": "3f7dc1ac11d4e4e4a8b73809023f3c9e10f4c241"
+    },
+    {
+      "number": 95,
+      "original_title": "fix(graph): controlled malformed-graph diagnostics with independent Nov 29 replay",
+      "disposition": "MERGED",
+      "merge_commit_sha": "dc55d115b9d0746203e866a4c90a097ec041986c"
+    },
+    {
+      "number": 96,
+      "original_title": "docs(provenance): November native quality and artifact visibility census",
+      "disposition": "MERGED",
+      "merge_commit_sha": "3eb8640f658db7ffbf5b2e41e2a2fed72fb4df66"
+    },
+    {
+      "number": 97,
+      "original_title": "docs(provenance): reconcile Nov 30 daily evidence and month cutoff",
+      "disposition": "MERGED",
+      "merge_commit_sha": "ce9197fc850373fa491947d56aadcb5884b03f6d"
+    },
+    {
+      "number": 98,
+      "original_title": "docs(provenance): reconcile October–November periodic evidence after eighth acceptance",
+      "disposition": "MERGED",
+      "merge_commit_sha": "300802d85f2ffa773962164debea62ec61bcc675"
+    },
+    {
+      "number": 99,
+      "original_title": "docs(provenance): close November window and independently verify eighth accepted state",
+      "disposition": "MERGED",
+      "merge_commit_sha": "de697d0b5e323d0e769f41350af308c704cb7b40"
+    },
+    {
+      "number": 100,
+      "original_title": "docs(provenance): independently replay native artifacts and audit all visible scheduled jobs",
+      "disposition": "MERGED",
+      "merge_commit_sha": "1e8dffd03d43e035fc6c30add7c8016fda49eb52"
+    },
+    {
+      "number": 101,
+      "original_title": "docs(governance): reconcile origin-to-current classification and artifact visibility drift",
+      "disposition": "MERGED",
+      "merge_commit_sha": "06d6c59a9aea03ec00348827d88213dfb61afe90"
+    },
+    {
+      "number": 102,
+      "original_title": "docs(provenance): close post-101 publication evidence delta",
+      "disposition": "MERGED",
+      "merge_commit_sha": "a313fe835d764ce9798a2074364d49fb544bde4a"
+    },
+    {
+      "number": 103,
+      "original_title": "feat(workflows): independent scientific workflow pilot without native migration",
+      "disposition": "MERGED",
+      "merge_commit_sha": "ebc5e0821800e798944ae10c13286dcc8d178b71"
+    },
+    {
+      "number": 104,
+      "original_title": "refactor(governance): isolate research development from historical path and CI debt",
+      "disposition": "MERGED",
+      "merge_commit_sha": "65d78185d96eab321694bb935ad40761a6960c55"
+    },
+    {
+      "number": 105,
+      "original_title": "docs(governance): consolidate and correct current repository documentation through December 2",
+      "disposition": "MERGED",
+      "merge_commit_sha": "1e2d889fcc27a9a28f7961d046a6a9ee5e4bf94f"
+    },
+    {
+      "number": 106,
+      "original_title": "docs(provenance): independently replay native outputs and reconcile late Daily observation",
+      "disposition": "MERGED",
+      "merge_commit_sha": "63d6cfa793026163032bf21f6a64b611dcb5f7e0"
+    },
+    {
+      "number": 107,
+      "original_title": "docs(provenance): verify continuity payload identity across native executions",
+      "disposition": "MERGED",
+      "merge_commit_sha": "d883ca39d1c8c14f421bef38ba6496a54b5acd7c"
+    },
+    {
+      "number": 108,
+      "original_title": "docs(provenance): verify independent Workflows and Framework-engine replay",
+      "disposition": "MERGED",
+      "merge_commit_sha": "3f722fa804b4d92b1b8a1cfa280201d19e5141e0"
+    },
+    {
+      "number": 109,
+      "original_title": "docs(provenance): reconcile full scheduled census and cross-platform artifact evidence",
+      "disposition": "MERGED",
+      "merge_commit_sha": "7e11bdc0edacb20b5d3794c0956fc8c7741db8ce"
+    },
+    {
+      "number": 110,
+      "original_title": "docs(provenance): persist Dec 4 native increment and independent replay",
+      "disposition": "MERGED",
+      "merge_commit_sha": "10a69af23394a49bb96595033617ed50899dc6f6"
+    },
+    {
+      "number": 111,
+      "original_title": "docs(provenance): verify late Bio evidence and Dec 5 portable replay",
+      "disposition": "MERGED",
+      "merge_commit_sha": "8d12b1fb650b227498447cd780b628e39c60186a"
+    },
+    {
+      "number": 112,
+      "original_title": "fix(governance): reconcile supporting research infrastructure and metadata",
+      "disposition": "MERGED",
+      "merge_commit_sha": "94d5dc55ba211e55f3f28dd1ddea21605bcee30f"
+    }
+  ],
+  "pr_disposition": {
+    "MERGED": 108,
+    "CLOSED_UNMERGED": 4
+  },
+  "prior_path_count": 331,
+  "missing_prior_paths": [],
+  "frozen_blob_count": 46,
+  "frozen_mismatches": [],
+  "source_tree_count": 402,
+  "source_tree_truncated": false,
+  "limits": [
+    "API main-reachable ancestry only; branch-only commits not included",
+    "No historical private task execution attestation",
+    "Source snapshot precedes this publication PR"
+  ]
+}
