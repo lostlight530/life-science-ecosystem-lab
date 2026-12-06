@@ -625,3 +625,58 @@ Pinned source `8d12b1fb650b227498447cd780b628e39c60186a`: 402 tracked files, 296
 ## December 5 · documentation and Evidence debt review (separate source observation)
 
 The [complete provenance file index](INDEX.md) now provides navigation without relocating original reports. See the [pinned review](2026-12-05-docs-evidence-debt-review.md) and its source-history and visible-run machine witnesses for the #112 follow-through. Preserve all earlier ledger bytes, including initial failed-run evidence; do not infer failure absence from current provider visibility.
+
+
+## December 6 · bounded native increment and five-component independent replay
+
+**DEFINE / PIN / QUALIFY:** Owner-authorized follow-through of the [December 5 pinned review](2026-12-05-docs-evidence-debt-review.md), not a new historical baseline or a scientific discovery. Source main `37e07f4d8837c9223285600e184e139fcdbfdba4`, tree `40258879cc7028a1ad0a64c3c96a6ea7cbdcfdfb`; observation window 2026-12-06 approximately 03:57–08:34 UTC (11:57–16:34 Asia/Shanghai). Run census latest included creation 2026-12-05 13:28:22 UTC; per-request acquisition timestamps were not recorded. Publication and its CI are later objects. Preserve the existing frozen machine witnesses and all earlier observations.
+
+**EXECUTE / EVALUATE — source and Run increment:** Main-reachable pagination 100/100/100/74/0 yields 374 unique commits, one root `00009a38bc136a7c245270770b005e4e102a870d` and no missing parents. PR population 114 (110 merged, four closed unmerged, zero open), three Releases, 408 tracked blobs. Relative to the Dec 5 source witness at #112: two main commits, six added and five modified paths, no removals. All 28 data paths and Blob identities match the Nov 30 accepted tree `5ce1c4b4c217ebe20372464789353015dc80756a`.
+
+The current visible Run population was independently paged twice on Dec 6: 11 pages of 100 and a last page of 78, 1,178 unique IDs. All 1,165 prior witness IDs retained, 13 new IDs, none missing. Conclusions 1,127 success / 51 cancelled; events 598 push / 465 pull_request / 111 schedule / 4 workflow_dispatch; all returned latest attempts 1. The eight October and four #112 initial failure IDs already absent from the previous census remain absent; no new deletion cause is inferred. This is a current visible population, not full historical retention.
+
+All 111 visible scheduled parents succeeded: Daily 48, Continuity 49, Knowledge 7, Bio 7. New scheduled Continuity [47525179969](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/47525179969), main `37e07f4`, created Dec 5 13:28:22 UTC, offset +9h11m22s against same-Shanghai-date nominal 04:17 UTC, Job 145690050191 (9 successful steps), Artifact 15934841992. Dec 5 Daily 47505953154 created 09:46:21 UTC (+8h05m21s against 01:41); Dec 4 Bio 47346237321 created 13:41:28 UTC (+11h22m28s against 02:19). These are creation offsets, not queue latency. Dec 6 Daily and Continuity are NOT_OBSERVED_AT_CUTOFF after their nominal cron times; not declared missed or failed. Weekly Knowledge/Bio are not due Dec 6.
+
+| Increment Run ID (latest attempt 1) | Head (abbreviated) / event | Jobs / successful Steps | Artifact IDs |
+| --- | --- | --- | --- |
+| 47525179969 | 37e07f4 schedule | 1 / 9 | 15934841992 |
+| 47516235140 | 37e07f4 push | 5 / 46 | 15931585815, 15930917049, 15930847287, 15930678456 |
+| 47516235113 | 37e07f4 push | 1 / 10 | 15930946855 |
+| 47516156307 | 462e036 pull_request | 1 / 10 | 15930797137 |
+| 47516156254 | 462e036 pull_request | 5 / 46 | 15931031638, 15930727561, 15930699779, 15930688139 |
+| 47516151916 | 462e036 push | 1 / 10 | 15931371043 |
+| 47515767518 | 7ab2b82 push | 1 / 10 | 15930393658 |
+| 47515767464 | 7ab2b82 push | 1 success + 1 skipped / 10 | 15930074277 |
+| 47515767455 | 7ab2b82 push | 5 / 46 | 15931250205, 15931140691, 15931066094, 15930248808 |
+| 47515677130 | 7160708 pull_request | 1 / 10 | 15930637879 |
+| 47515677127 | 7160708 pull_request | 2 / 18 | 15930746725, 15930074140 |
+| 47515677125 | 7160708 pull_request | 5 / 46 | 15931430184, 15931165686, 15931135452, 15930756601 |
+| 47515672158 | 7160708 push | 1 / 10 | 15931280205 |
+
+31 returned Jobs (30 success, one conditional Bio pinned-field skip, Job 145660845295); 281 successful Steps; 26 associated unexpired Artifact records. Exact-head #113 PR aggregate/Evidence/Bio and #114 aggregate/Evidence succeeded; both merged, Review lists empty. The four-domain aggregate, independent assets and server-side branch policy are separate.
+
+**AUDIT / REPLAY — actual independent execution:** Nine downloaded ZIPs were freshly SHA-256/CRC checked against their provider digest, not merely inspected by name:
+
+| Artifact ID | Recomputed SHA-256 |
+| --- | --- |
+| 15934841992 | 30f3f36fb1fb73f24834d304414493fa1ede7cf582d1fdea88c191b55bc9a443 |
+| 15930678456 | 8a3e6569d7444bc7fe93c207c261e35bb21f6ff59edbbb0b2d4bc939cd7efb92 |
+| 15930946855 | 347ae83d52f4448f23fa8758a60eecf59c916461c45ffe2dc0ffa8ce33f18f65 |
+| 15385571979 | 01a37e67c1741e9124e31a2859bb996945c891e5134fe4f2852607c9d61ad931 |
+| 15927035516 | 5db8b2342979b6f1b8e233ab1abbe4ac5ab5097a6b25c0a992d35a9f59522c77 |
+| 15926801720 | 1c7e9e4495760aaba4d7a12fdcd6523fecb57b28ef97f3428a9096705d432504 |
+| 15847856889 | 13fc1e41ff91c4a9baa1566376a5652932312c6b40a7c77e70a9fab6bfabda47 |
+| 15929603062 | 3247a0db6e70da3dcdcbff63b33eead41ea40e563e932fb1f947d2f481e2646f |
+| 15930226638 | e086b7e286b0d0204f5dae756ac2534949099383e3cf4832e60c3735c8746139 |
+
+Nested portable crate 74 members, SHA-256 `9a918ff51e97d9fd87fb988be76b081a747f3795872472a59b0a75514a1460a7`, CRC PASS. Python 3.13.5 temporary reconstruction: 39/39 Python source Blob identities in the three assets match main; eight actual positive CLI invocations (Evidence validate, Knowledge build/verify, Graph project/verify, candidate-bound audit-knowledge, Bio FASTA/PDB), six output byte comparisons (four accepted Knowledge/Graph outputs and two portable Bio reports), three actual negative CLI controls exit 2 (zeroed candidate output digest, FASTA AC*, tampered graph entity). FASTA fixture WARN_UNCERTAIN_RESIDUES retained; PDB PASS.
+
+Accepted Nov 30 candidate, knowledge, entities, relations and manifest Blob IDs match current Git; all eight Receipt/event joins match execution, snapshot, evidence digest, date, outcome, change kind and predecessor pointers. Latest `gh-46433633485-1` APPLIED / DOCUMENT_TEXT_UNCHANGED; no new acceptance. Candidate 15 documents / four sources / three topics; graph 17 entities and 26 relations. Source-byte strengthening beyond the Dec 5 provider identity read: fetch all 15 upstream files at exact recorded commits as Base64, decode actual bytes, independently recompute Git Blob SHA-1 and compare lengths; independently implement UTF-8 BOM/line-ending/NFC normalization and SHA-256 (standard test vectors pass). All 15 normalized texts and content_sha256 values equal the accepted candidate, all 15 appended-text digest controls disagree as expected. This attests pinned input identity, not authority of all upstream statements.
+
+Local candidate-bound quality report 26 fragments, nine review candidates, PASS, upstream_authenticity NOT_ATTESTED, scientific_truth NOT_EVALUATED, NO_HUMAN_LABELS; precision/recall null. Canonical report digest `53871d5c84e5a4f5879ede5db09792cf50f34dee0bd11e8b277d3f9e33e57854` independently recomputed. Continuity Artifact 15934841992 carries a structural-only report (digest `0be81825079a5f289993f51bb9f9a9f8be4d0116ed47cded851165638657c67c`); after excluding source_binding and report_sha256 the reports are equal. Different declared inputs, not a regression or source-bound Continuity claim.
+
+**Independent experimental verification:** Direct Git clone failed DNS; recover original Python files through fixed-commit connector reads and byte-verified portable sources. All Framework six modules, three test modules and nine fixture files match pinned Git Blob identities; the accepted-state test uses byte-identical local Nov 30 Knowledge with a temporary Git-root marker, never the production checkout. Run the complete original Framework suite (39/39 PASS), standalone assess and challenge: 19/19 expected results (2 PASS, 13 FAIL, 4 INDETERMINATE). Local assessment and all four Linux/Windows assessment/replay members from 15929603062 and 15930226638 are byte-identical, SHA-256 `cce5fda4c8d3bd3c0edb123a1dd48dd55bedac16a00623a5ef2c08aa099abdeb`; challenge SHA-256 `5a2214929b87fe1f181ece1cab1e140ce9029b576e4482df2553a6dc48441d1a`. All eight Research Workflows modules plus its original test file match pinned Git Blob identities; complete original suite 5/5 PASS. All four fixed-reference source identities independently match original commit `a313fe835d764ce9798a2074364d49fb544bde4a`. Framework native run 47513830028 (Linux/Windows) and Research Workflows run 46839362423 (Ubuntu 3.11/Windows 3.12) both have two successful Jobs. Total 57 Python source/test Blob comparisons across the five components; 44 experimental unit tests, not 44 scientific experiments. No local full repository checkout or standalone CWL-engine execution claimed.
+
+**Institutional/project separation:** Scheduled Dec 5 institutional report 15926801720: LS Login 301; WorkflowHub/FAIRDOMHub 200; LifeMonitor/OpenEBench/bio.tools 206; no inconclusive probe. Its sibling project report 15927035516: 11 checks exit 0, project PASS, ecosystem preflight REVIEW_REQUIRED. Fresh Dec 6 public reference review: [LS Login current official entry](https://www.lifescience-ri.eu/life-science-login/) and [registration guide](https://www.lifescience-ri.eu/ls-login-and-registration-guide/) distinguish identity/consent from service authorization; the older configured documentation URL could not be read by the web reader. [Workflow RO-Crate 1.1](https://about.workflowhub.eu/Workflow-RO-Crate/1.1/) states RO-Crate 1.3+ and main workflow metadata requirements; current root metadata declares 1.3 and the 1.1 profile, not full conformance. [LifeMonitor](https://lifemonitor.eu/lm_test_monitoring) distinguishes monitoring pipeline from enrollment; [OpenEBench](https://elixir-europe.org/services/openebench) describes benchmarking/technical monitoring; [FAIRDOMHub](https://fairdomhub.org/) describes SEEK-backed research-asset sharing/access control; [bio.tools](https://bio.tools/components/about/about.html) describes registry IDs, EDAM and biotoolsSchema. Direct current registry-record reads for WorkflowHub 2347 v2, bio.tools, OpenEBench and Zenodo 23447089 unavailable via this reader; private LifeMonitor not accessed. Preserve dated metadata authority; no registry status promotion, external mutation or configuration change.
+
+**REVIEW:** This is an append-only operational follow-through, not a replacement historical archive or new debt register. The existing main branch metadata again reports protected=false and visible rulesets []; detailed protection API 403. Existing authority gap, no server-enforced review assertion and no administrative mutation. No confirmed implementation defect in the executed scope; no formal research data, native schedules, registries, software assets, institution pointers, metadata, frozen files, Release or DOI edits. Residual limits: all historical attempts/logs/artifact bytes, full local checkout and standalone CWL execution, private and inaccessible external records not independently reverified. Publication requires exact-head applicable CI and subsequent main readback; do not count those before they occur. Disposition: `FIVE_COMPONENT_BOUNDED_REPLAY_PASS / FOUR_SOURCE_INPUT_TEXT_AND_DIGESTS_MATCH / NATIVE_INCREMENT_RECONCILED / NO_MATERIAL_CHANGE_TO_ACCEPTED_STATE / NO_NEW_SCIENTIFIC_CLAIM`.
