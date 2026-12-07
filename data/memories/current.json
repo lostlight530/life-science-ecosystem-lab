@@ -1,10 +1,10 @@
 {
   "change_kind": "DOCUMENT_TEXT_UNCHANGED",
-  "current_knowledge_digest": "c5d769901e35c44c5ddc473a514da2d8adb6a0c096fe834f6094c8903c3af94d",
-  "previous_knowledge_digest": "df485b7d4599a1831e20a72ed437843aa8b89fcb1d20bb49e0232f7bac33e9d2",
+  "current_knowledge_digest": "daef2e7a8bce736381929a38c2a3bbe77091207a9fcdbd5edfcb172885a987d0",
+  "previous_knowledge_digest": "c5d769901e35c44c5ddc473a514da2d8adb6a0c096fe834f6094c8903c3af94d",
   "record_count": 15,
   "schema_version": "1.0.0",
-  "source_bundle": "57fce80776d39d4669d2740dd5707560bf6921b0db5f230ce1c0b54091985e22",
+  "source_bundle": "469b45ec678be458ddaed8f71d4caf51536ae1136755f72d0cac595ad1e754a6",
   "topic_count": 3,
   "topic_transitions": [
     {
