@@ -106,3 +106,20 @@ The [WorkflowHub workflow version 2](https://workflowhub.eu/workflows/2347?versi
 6. Submit a reviewed project observation if reproducible; do not mutate the live registry or accepted data/ based only on an external difference
 
 This policy uses the entity/activity/agent distinction described in [W3C PROV-O](https://www.w3.org/TR/prov-o/) and component/version provenance concerns emphasized by [FAIR4RS](https://doi.org/10.15497/RDA00068). It does not claim RDF serialization, standards certification or that external systems adopt LS-specific review vocabulary.
+
+## Native and accepted-state increment — Shanghai December 7–8, 2026
+
+**Review boundary:** source main [`47824991`](https://github.com/lostlight530/life-science-ecosystem-lab/commit/47824991cc275f4b738640b316dc3814b978a513); Actions creation-time query `2026-12-06T16:00:00Z .. 2026-12-08T04:43:46Z` (December 7 full Shanghai calendar day and December 8 as of the cutoff). The API returned all 8 rows it reported for this query; this is a visible-record census for the window, not the count of all historical executions
+
+| Shanghai day | Daily Self-check | Continuity | Knowledge | Bio QA |
+| --- | --- | --- | --- | --- |
+| 2026-12-07 | [47801005683](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/47801005683), Attempt 1, scheduled, both Jobs successful, head `18fc2456` | [47857020933](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/47857020933), Attempt 1, scheduled, verify Job successful, head `47824991` | [47834383333](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/47834383333), Attempt 1, scheduled, validate and apply Jobs successful, head `18fc2456` | No Bio run returned; weekly Friday cadence |
+| 2026-12-08, partial | No run returned by cutoff | No run returned by cutoff | No run returned; weekly Monday cadence | No run returned; weekly Friday cadence |
+
+The December 7 scheduled creations were at 10:31:30, 15:40:50 and 13:47:19 UTC for Daily, Continuity and Knowledge respectively. Compared with the corresponding same-day nominal UTC schedule times (01:41, 04:17 and 03:23), those are offsets of +08:50:30, +11:23:50 and +10:24:19. They are offsets of visible creation times, not measurements of dispatch or queue delay. On December 8 both daily nominal times had passed by the cutoff; no visible row by that point is neither a failed run nor full-day absence
+
+**Formal acceptance witness:** the native Knowledge run's [receipt at the accepted commit](https://github.com/lostlight530/life-science-ecosystem-lab/blob/47824991cc275f4b738640b316dc3814b978a513/data/receipts/gh-47834383333-1.json) reports `APPLIED` and binds its validated head to `18fc2456`. The main commit records the receipt alongside the `data/` update; the separate Continuity run checks the resulting head `47824991`. The receipt classifies this as `DOCUMENT_TEXT_UNCHANGED`: record the persisted state increment, not an increment in source document text or a scientific finding
+
+The other five visible successes are push or pull-request checks. The [aggregate validate run](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/47715897579) and [Evidence Tool run](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/47715897472) belong to `18fc2456`, not `47824991`. This review checked remote commit, receipt and Job metadata; it did not download Artifacts, rerun asset tests or replay earlier source bytes
+
+**中文对账：**12 月 7 日返回 8 条运行记录，其中 3 条为定时运行；核对了自检、Knowledge 接受回执及最新主分支的 Continuity 验证。12 月 8 日只覆盖到观测截止点，无返回不等于失败或全日未运行。正式状态确有增量，回执分类为文档正文未变，不能记成新增科研内容
