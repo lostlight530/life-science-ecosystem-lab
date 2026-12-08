@@ -147,3 +147,20 @@ At the pinned main, read all nine accepted events and nine corresponding receipt
 **Quality and temporal control:** Knowledge and Continuity quality-report member bytes are identical; the earlier Daily Self-check quality report is different. Do not collapse these temporally distinct reports into a single simultaneous measurement. Knowledge Quality reports PASS with NO_HUMAN_LABELS, 26 fragments, three topics and nine review candidates; the earlier custom run reports PASS, 11 selected checks and zero blocking/advisory failures, but its embedded ecosystem preflight reports REVIEW_REQUIRED / MAIN_WORKFLOW_PORTABILITY_NOT_VERIFIED. The institutional report contains six public probes; neither account authority, registry admission, actual service health nor scientific validity is established. No frozen archive or external registry changed.
 
 **Disposition:** independent bounded artifact/source-identity and visible Run-ID replay PASS; full historical job/attempt/artifact census and full independent local asset execution PARTIAL/BLOCKED. Local Git transport could not resolve github.com; no claim of rerunning every package test. Existing five-component and production-write contracts unchanged. New PR validation remains an engineering gate, not a new accepted knowledge event.
+
+## December 8 Shanghai close — scheduled self-check and continuity
+
+The two daily runs arrived after the earlier partial review. Both use [`d8bfa806`](https://github.com/lostlight530/life-science-ecosystem-lab/commit/d8bfa8063df43ea7a82bcf8dad57f7b483f96140), attempt 1, and completed successfully. The observation window closes at December 9 00:00 Asia/Shanghai (December 8 16:00 UTC)
+
+| Scheduled workflow | UTC creation / Shanghai | Jobs | Retained artifact IDs |
+| --- | --- | --- | --- |
+| [Daily Self-check](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/48058892773) | 12:22:00 / 20:22:00 | Institutional defaults `147451491614`; project custom `147451491077` | `16166573717`, `16166602070` |
+| [Accepted knowledge continuity](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/48096320506) | 15:39:54 / 23:39:54 | Verify `147583310756`, accepted-state check and bounded Knowledge Quality audit | `16182774319` |
+
+Creation offsets from the UTC cron expressions were +10:41:00 and +11:22:54 respectively, not measured scheduler latency. The bounded Actions query after the prior 04:55:10 UTC visible-history cutoff returned seven new IDs: the two scheduled rows above and five push or pull-request checks. No Knowledge or Bio QA scheduled run was returned for the December 8 Shanghai window; Tuesday is not their Monday or Friday cadence respectively. The separate [portable source/package replay](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/47993055139) is a CI run, not an accepted knowledge event
+
+All three newly listed artifacts were unexpired at inspection and had service-supplied digests. The direct public ZIP endpoint for the continuity artifact returned HTTP 401, so its bytes, member checks and digest were not independently verified in this review. The `data/` tree at this head is byte-identical to the previously accepted `47824991` tree; the last recorded acceptance remains `APPLIED / DOCUMENT_TEXT_UNCHANGED`
+
+Independent local checks on the pinned Git tree: 353 root, 39 Framework and 5 Research Workflows tests passed. The committed-state world-line checker, RO-Crate structural preflight, metadata and publication-boundary checks also passed. This does not establish any new production acceptance, external certification or scientific validation
+
+**中文对账：**上海时间 12 月 8 日晚补齐了自检和连续性两条定时运行证据，晚到不等于此前的观测有误。独立核验覆盖 Git 状态与本地测试；新证据包仅核到登记，未将 HTTP 401 当作包不存在，也没有把连续性检查记成新增科研成果
