@@ -166,3 +166,20 @@ The data tree at this head (faaabe9b0729bc51911c6e261c10364b7037a254) is byte-id
 Independent local checks on the pinned Git tree: 353 root, 39 Framework and 5 Research Workflows tests passed. The committed-state world-line checker, RO-Crate structural preflight, metadata and publication-boundary checks also passed. This does not establish any new production acceptance, external certification or scientific validation
 
 **中文对账：**上海时间 12 月 8 日晚补齐了自检和连续性两条定时运行证据，晚到不等于此前的观测有误。独立核验覆盖 Git 状态与本地测试；三份证据包核到了上传日志和登记中的相同摘要，但未取得 ZIP 原件；本地复算与连续性日志一致，也没有把连续性检查记成新增科研成果
+
+## December 9 UTC — bounded Daily observation and independent event-chain check
+
+**PIN:** remote main [f8133225c9c90861d026af43e78906332b694016](https://github.com/lostlight530/life-science-ecosystem-lab/commit/f8133225c9c90861d026af43e78906332b694016), committed 2026-12-09T12:54:09Z. Latest scheduled Run included in this bounded query was created 2026-12-09T13:38:58Z (21:38:58 Asia/Shanghai); the Shanghai day is not closed. The Actions query reported 1,214 visible Run objects and the schedule-filtered query reported 119; only the recent 30 and 20 rows respectively were retrieved in this pass, not a full population enumeration or all-attempt census.
+
+**EXECUTE / AUDIT:** [Daily Self-check 48314632773](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/48314632773), attempt 1, exact pinned main, two successful Jobs and 16 successful Steps. The creation offset from the same-date 01:41 UTC cron is +11h57m58s, not measured scheduler latency. The project-custom log records all eleven check exits as PASS, including the advisory preflight process; its embedded semantic verdict was not read from the ZIP. Institutional log records PUBLIC_HTTP_READ_ONLY, not institutional approval or service health.
+
+| Artifact | Provider-listed and upload-log SHA-256 |
+| --- | --- |
+| project-custom 16289208369 | 5b48416070c8e793321141e45bdd2172234615b30d9267be8e4a7de62f56e39b |
+| institutional-defaults 16290779075 | be097b71b75674163bcbeef9ff30e8e8534e5e40047269751dd761b201934ade |
+
+Both are unexpired in the API observation. ZIP bytes were not recovered in this pass; this is same-provider metadata agreement. December 9 Continuity was NOT_OBSERVED_AT_CUTOFF in the retrieved schedule rows; do not infer missed execution or scheduler cause. Latest observed scheduled Bio QA [47346237321](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/47346237321) (December 4 13:41:28 UTC) has two successful Jobs, 18 Steps listed; not a new Bio experiment in this pass.
+
+**REPLAY:** exact Git compare from [47824991](https://github.com/lostlight530/life-science-ecosystem-lab/commit/47824991cc275f4b738640b316dc3814b978a513) to the pinned main returns five commits and one changed path, this document only. The latest accepted receipt remains gh-47834383333-1, APPLIED / DOCUMENT_TEXT_UNCHANGED. Independently read nine events and nine receipts at the pinned main; all nine execution ID, date, snapshot, evidence/output digest, outcome and change-kind joins and predecessor pointers agree. A separate JavaScript SHA-256 implementation (standard abc vector checked) recomputed 9/9 canonical ASCII event digests; changing each event outcome invalidated 9/9 original hashes. This verifies recorded event identity, not full candidate/source/graph reconstruction, biological truth or new acceptance.
+
+**REVIEW:** branch metadata protected=false, visible repository rulesets [], detailed protection GET 403; no administrative changes or bypass claim. Local Git transport failed DNS resolution, so full independent source-suite execution and historical runner/Artifact recovery remain PARTIAL/BLOCKED. Frozen negative evidence remains in the historical ledger. No changes to accepted data, release identities, registry policy, schedules or component implementations are justified by this bounded observation.

@@ -1,6 +1,6 @@
 # Provenance — complete file navigation
 
-This is the living directory index, not a new observation ledger. The [original ledger](README.md) retains its original paths, anchors, correction history and evidence cutoffs. New dated observations should use separate files and explicit source revisions. Do not replace historical JSON or infer current counts from old titles.
+This is the living directory index, not a new observation ledger. The [original ledger](README.md) retains its original paths, anchors, correction history and evidence cutoffs. New substantial machine-readable evidence may use separate reviewed files and explicit source revisions. Bounded incremental observations already recorded in the living policy need not duplicate historical files. See [recent native and independent evidence](../PROVENANCE.md#native-and-accepted-state-increment--shanghai-december-78-2026) and the [December 9 bounded observation](../PROVENANCE.md#december-9-utc--bounded-daily-observation-and-independent-event-chain-check). Do not replace historical JSON or infer current counts from old titles.
 
 ## Human-readable dated reports
 
