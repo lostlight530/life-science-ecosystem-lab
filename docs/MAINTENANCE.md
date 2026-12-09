@@ -130,3 +130,17 @@ Review current professional documentation, institutional references, project pre
 ## Stable documentation and Evidence navigation
 
 Maintain one primary logical map for root docs, [lessons](lessons/README.md), [provenance](provenance/INDEX.md) and [Evidence package objects](../evidence/README.md). New material dated observations should have separate evidence files and index entries, registered Markdown and an exact source cutoff; retain the original ledger and frozen files. No folder move or package refactor is justified by presentation alone. The navigation regression checks actual tracked paths; it does not require reclassification of frozen populations or alter the production contract.
+
+## Independent maintenance acceptance
+
+The existing eight-stage methodology governs maintenance evidence as well as replaceable research cases. For a material correction, keep three independently scoped review records in the PR or existing provenance surface, not three repetitions of a single command:
+
+| Review scope | Evidence required | Acceptance limit |
+| --- | --- | --- |
+| Source and contracts | Pinned base/head, exact diff, independent asset entrypoints and applicable tests; distinguish original four-domain validate from separate Bio, Evidence, Framework and Research Workflows checks | Source review and hosted CI do not establish an independently executed local test |
+| Evidence and replay | Source bytes/digests, receipt and event identity joins, prior-state comparison, negative controls and explicit method limitations | Provider log/API agreement is not independently recovered Artifact bytes; a missing Run or Artifact is not proof of nonexecution |
+| Integration and remote state | Fresh main, exact PR head, applicable completed checks, unresolved reviews and available server-side policy; after authorized merge, re-read main and applicable push checks, then compare protected paths and accepted state | A merge is not scientific acceptance; post-merge verification is a separate observation |
+
+For each scope record the actual execution environment, source revision, observation cutoff, evidence obtained, failures and omitted checks. Do not describe a previously archived replay as a new independent execution. If a required gate cannot be established, retain PARTIAL or BLOCKED and do not override it; path-filtered jobs not triggered for an unchanged component are not PASS. An observed server-side policy read must distinguish branch metadata, ruleset visibility and unavailable protection detail. Re-read the effective requirements before merge; a connector reporting write access does not establish bypass permission.
+
+Use the existing [provenance policy and recent bounded observations](PROVENANCE.md) and [historical evidence index](provenance/INDEX.md) together. No material change is a valid maintenance outcome. This contract introduces no executable status, schedule, source admission, production writer or release.
