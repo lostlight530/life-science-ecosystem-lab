@@ -133,7 +133,7 @@ Review current professional documentation, institutional references, project pre
 
 ## Stable documentation and Evidence navigation
 
-Maintain one primary logical map for root docs, [lessons](lessons/README.md), [provenance](provenance/INDEX.md) and [Evidence package objects](../evidence/README.md). New material dated observations should have separate evidence files and index entries, registered Markdown and an exact source cutoff; retain the original ledger and frozen files. No folder move or package refactor is justified by presentation alone. The navigation regression checks actual tracked paths; it does not require reclassification of frozen populations or alter the production contract.
+Maintain one primary logical map for root docs, [lessons](lessons/README.md), [provenance](provenance/INDEX.md) and [Evidence package objects](../evidence/README.md). New substantial dated evidence may require a separate evidence file and index entry with exact source cutoff and registered Markdown. Bounded incremental observations may be appended to the existing living provenance policy when sufficient; retain the original ledger and frozen files, and do not duplicate an already retained observation. No folder move or package refactor is justified by presentation alone. The navigation regression checks actual tracked paths; it does not require reclassification of frozen populations or alter the production contract.
 
 ## Independent maintenance acceptance
 
