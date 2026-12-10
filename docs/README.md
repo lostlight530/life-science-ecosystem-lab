@@ -38,7 +38,7 @@ The owning guides in the primary classification define behavior, maintenance, ex
 | Provenance — dated Git, PR, Actions, Artifacts, failures and corrections | [Complete file index](provenance/INDEX.md) · [Original living ledger](provenance/README.md) |
 | Taxonomy — original IDs, classification and corrections | [Taxonomy register](taxonomy/README.md) |
 | Lessons — transferable research-software failure modes and methods | [Thematic index](lessons/README.md) |
-| Current source-bound review of documentation/Evidence debt | [December 5 report](provenance/2026-12-05-docs-evidence-debt-review.md) |
+| Dated source-bound review of documentation/Evidence maintenance | [December 5 report](provenance/2026-12-05-docs-evidence-debt-review.md) |
 
 The 2026-12-02 [main snapshot 65d78185](https://github.com/lostlight530/life-science-ecosystem-lab/commit/65d78185d96eab321694bb935ad40761a6960c55) includes merged PR #103 and #104. Its [dated classification overlay](taxonomy/README.md#2026-12-02--independent-research-development-overlay) preserves the Dec 1 historical baseline. The new package and separate CI are development objects; eight native acceptance events/receipts and seven archived candidates through Nov 30 remain unchanged at that cutoff. No scientific finding is inferred. PR #77 merged the failure atlas; PR #78 closed without merge. These are historical observations, not live counters.
 
@@ -46,14 +46,14 @@ Direct historical entrypoints retained for the existing November 15 navigation c
 
 ## Document lifecycle and navigation
 
-- Current guides: correct on demonstrated implementation or contract changes, preserve stable paths.
+- Current guides: correct on demonstrated implementation or contract changes, preserve stable paths. Use the [file and documentation debt boundary](MAINTENANCE.md#file-and-documentation-debt) to distinguish repository defects from genuine research/evidence limitations.
 - Attributed observations, dated reports, accepted state and machine witnesses: preserve original identities, sources, cutoffs and nonclaims; append corrections rather than replace evidence.
-- Use one canonical index per directory. Register new Markdown in the documentation inventory and link new dated evidence or lessons from their owning index in the same reviewed change. Repair confirmed file/document defects at the owning path under [maintenance](MAINTENANCE.md#file-and-documentation-debt); historical failure records remain evidence, not debt by themselves.
+- Use one canonical index per directory. Register new Markdown in the documentation inventory and link new dated evidence or lessons from their owning index in the same reviewed change.
 - Keep new substantive provenance observations in separate dated files with machine witnesses where warranted; do not keep extending the original ledger merely for cadence. The ledger remains readable and retains its original content and anchors.
 - Never relocate historical files to satisfy a presentation convention. Any physical package or file move requires a separately reviewed dependency, release and replay analysis.
 
 ## Contribution and support
 
-[Repository README](../README.md) · [Contribution guide](../CONTRIBUTING.md) · [Issue forms](../.github/ISSUE_TEMPLATE/) · [PR template](../.github/pull_request_template.md) · [Agent task template](../.github/agent-handoff/TASK_TEMPLATE.md) · [Security](../SECURITY.md) · [Changelog](../CHANGELOG.md)
+[Repository README](../README.md) · [Contribution guide](../CONTRIBUTING.md) · [Issue forms](../.github/ISSUE_TEMPLATE/) · [Security](../SECURITY.md) · [Changelog](../CHANGELOG.md)
 
 **Authority / 权责边界:** documentation describes and indexes evidence; it is not a runtime, production permission, institutional certification or new scientific conclusion.

@@ -1,5 +1,5 @@
 name: Research software inspection
-description: Report a reproducible research-software inspection issue using public or synthetic data
+description: Report a reproducible static Tool inspection issue using public or synthetic data
 body:
   - type: markdown
     attributes:
@@ -12,23 +12,17 @@ body:
       placeholder: "https://github.com/owner/repo at commit SHA"
     validations:
       required: true
-  - type: input
-    id: asset
-    attributes:
-      label: Owning asset or component
-      description: Knowledge Workflow, Evidence Tool, Bio Tool, experimental Framework or Research Workflows, or shared infrastructure
-    validations:
-      required: true
   - type: textarea
     id: expected
     attributes:
-      label: Expected observable behavior
+      label: Expected observable behavior and falsifying control
+      description: State the inspected interface, method, pinned inputs and expected negative or abstention behavior
     validations:
       required: true
   - type: textarea
     id: actual
     attributes:
       label: Actual tool result and command
-      description: Provide the exact command, exit status, minimized output, source identity and limits; do not paste secrets or private internal designs
+      description: Give actual command, exit state, tool revision and bounded evidence; distinguish static inspection from execution and scientific evaluation. Provide only sanitized output.
     validations:
       required: true

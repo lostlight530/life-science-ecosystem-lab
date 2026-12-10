@@ -1,6 +1,6 @@
 ## Research question / purpose
 
-State the observable problem, falsifier, affected scope and expected result. Identify the owning existing paths; justify each new file by its distinct role and dependency.
+State the observable problem, falsifier, affected scope and expected result.
 
 ## Affected surfaces (select applicable)
 
@@ -16,15 +16,11 @@ State the observable problem, falsifier, affected scope and expected result. Ide
 
 ## Evidence and reproducibility
 
-Record exact base/head SHA, input identities, method versions, commands, outputs, negative controls, actual applicable CI and remaining limitations. Distinguish frozen observations from current source state.
-
-## File and documentation maintenance
-
-For a maintenance defect, identify the violated current or historically applicable convention, affected path/blob and consumer. Repair the owning file or index in place where possible. Actual failed research, unresolved claims and unavailable historical evidence are not file debt by themselves. Keep frozen witnesses and the correction chain intact; no duplicate report is required for routine maintenance.
+Record exact base/head SHA, input identities, method versions, commands, outputs, negative controls, actual applicable CI and remaining limitations. Distinguish frozen observations from current source state, provider Artifact metadata from independently recovered ZIP bytes, and Agent proposals from native acceptance.
 
 ## State and governance
 
-Specify source/profile approvals, write authority, external registry scope and any preserved historical paths. No credentials, private data, unverified institutional status or scientific claim promotion.
+Specify source/profile approvals, write authority, external registry scope and any preserved historical paths. For file/document maintenance, identify the applicable convention, owning path, dependency closure and necessity of the correction; repair in place when possible. No new report is required for a no-change review. No credentials, private data, unverified institutional status or scientific claim promotion.
 
 ## Verification (select applicable)
 
@@ -33,10 +29,9 @@ Specify source/profile approvals, write authority, external registry scope and a
 - [ ] Independent Framework / Research Workflows CI
 - [ ] Documentation inventory, relative links and metadata preflight
 - [ ] Institutional and project checks interpreted separately
-- [ ] Source/contract review: exact base/head and affected component checks
-- [ ] Evidence/replay review: independent byte or behavior checks and negative controls, where applicable
-- [ ] Integration review: applicable exact-head CI, review/mergeability, server policy and post-merge main readback
+- [ ] Exact-head review and readback; untouched scope confirmed
+- [ ] Source/contract, evidence/replay and integration/remote-state review scopes identified separately; actual tests and omissions stated
 
 ## Non-claims and limitations
 
-Report unexecuted checks, path-filtered jobs, unknowns, failures and review responsibility. A checked box is not execution evidence. Separate software correctness, evidence integrity, method suitability, scientific evaluation and native acceptance.
+Report unexecuted checks, unknowns, failures and review responsibility. A checked box is not execution evidence. Distinguish applicable checks from path-filtered or conditional skips, independent local execution from hosted CI, and branch/ruleset observations from enforced protection. Preserve original evidence and report post-merge main separately.
