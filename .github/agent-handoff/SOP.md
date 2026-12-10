@@ -26,6 +26,6 @@ Jules tasks, GPT scheduled tasks or other Agent schedulers may reuse this SOP wi
 
 See [task template](TASK_TEMPLATE.md), [example handoff](example-handoff.json) and [Agent collaboration](../../docs/AGENT_COLLABORATION.md)
 
-## Task scopes · 2026-12-05
+## Task scopes
 
-Identify whether the request is source research, software development, independent replay, historical evidence audit, or supporting-infrastructure maintenance. Declare the exact allowed paths and untouched assets before proposing changes; check current component documentation and applicable independent CI. The same eight-stage method and proposal-only authority apply. An audit may end with no change; historical handoffs are not rewritten to satisfy a new template.
+Identify whether the request is source research, software development, independent replay, historical evidence audit, or supporting-infrastructure maintenance. Declare the exact allowed paths and untouched assets before proposing changes; check current component documentation and applicable independent CI. The same eight-stage method and proposal-only authority apply. An audit may end with no change; historical handoffs are not rewritten to satisfy a new template. Apply the existing [maintenance acceptance](../../docs/MAINTENANCE.md#independent-maintenance-acceptance) and file/document governance: repair demonstrated nonconformance in its owning file, distinguish actual evidence gaps from document defects, and avoid duplicate evidence or report files. Record each independently scoped review and actual limitations; only native guarded acceptance writes formal research state.
