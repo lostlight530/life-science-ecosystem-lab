@@ -131,6 +131,10 @@ Review current professional documentation, institutional references, project pre
 
 Maintain one primary logical map for root docs, [lessons](lessons/README.md), [provenance](provenance/INDEX.md) and [Evidence package objects](../evidence/README.md). New material dated observations should have separate evidence files and index entries, registered Markdown and an exact source cutoff; retain the original ledger and frozen files. No folder move or package refactor is justified by presentation alone. The navigation regression checks actual tracked paths; it does not require reclassification of frozen populations or alter the production contract.
 
+## File and documentation debt
+
+A maintenance debt is an existing file, document, namespace assignment or dependency that violates its applicable repository contract: for example an unnecessary duplicate, wrong owning surface, inconsistent template, misleading current claim, broken reference or omitted inventory entry. Assess historical objects against their original applicable convention unless a reviewed migration applies. Preserve the original path/blob, correction history and consumers; prefer a minimal in-place correction to a parallel report. Real failed/cancelled research runs, negative outcomes, unknown historical evidence, access limits and unresolved scientific questions are not file debt by themselves. Keep these in their existing evidence and claims registers, not a new debt register. Report the actual audit scope, not repository-wide conformance inferred from CI.
+
 ## Independent maintenance acceptance
 
 The existing eight-stage methodology governs maintenance evidence as well as replaceable research cases. For a material correction, keep three independently scoped review records in the PR or existing provenance surface, not three repetitions of a single command:

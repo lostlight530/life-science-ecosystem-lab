@@ -12,11 +12,13 @@ body:
     id: observed
     attributes:
       label: Observed failure, commit SHA, public non-sensitive logs
+      description: Identify the owning asset, Run ID, Job, Attempt and Artifact or Receipt where applicable; distinguish actual failure from missing historical evidence.
     validations:
       required: true
   - type: textarea
     id: replay
     attributes:
       label: Minimal replay command and inputs
+      description: Pin input bytes/digests, actual command and exit status, comparator and negative control where applicable. State unexecuted checks.
     validations:
       required: true

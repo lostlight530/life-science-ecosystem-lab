@@ -28,6 +28,13 @@ python -m ls_framework.challenge --bundle framework/fixtures/software-cross-doma
 
 These tests are synthetic software-contract evidence, **not** biological or institutional verification. For scientific research proposals, preserve falsifiable questions, fixed references, failures and unresolved limitations, and keep accepted data strictly under the existing native authority
 
+For independent Research Workflows changes, install and test that package separately:
+
+```sh
+python -m pip install --no-deps -e ./workflows
+python -m unittest discover -s workflows/tests -v
+```
+
 6. Changes to CWL, GitHub Actions inputs/outputs or public descriptions must update the relevant [RO-Crate](ro-crate-metadata.json), [Bioschemas](metadata/) and documentation contracts; verify CWL with [Getting Started](docs/GETTING_STARTED.md)
 7. For a structural documentation change, update `docs/README.md` **and** the authoritative documentation inventory `evidence/profiles/docs.json`. CI checks every Markdown file in the repository's public guide, Agent handoff, self-check and Framework documentation directories, including `.github/pull_request_template.md`; external URLs remain inventory-only, not live link verification
 
@@ -53,6 +60,8 @@ Contributions affecting longitudinal evidence or releases must identify asset sc
 When proposing a scientific-method or provenance clarification, specify the **exact falsifiable claim** and the alternatives it must discriminate. Distinguish software correctness, evidence integrity, method suitability and scientific evaluation as four separate responsibilities. Use the [research methodology review contract](docs/RESEARCH_METHODOLOGY.md) for bounded outcomes and the [cross-platform provenance worksheet](docs/PROVENANCE.md) for upstream/downstream source comparisons.
 
 Include fixed source and method identities, direct observation times, input bytes or digests, control cases, measurement units, numerator/denominator where relevant, excluded/missing cases, failures, replay boundaries and a responsible reviewer. Preserve disagreements and negative results. Agent-proposed text or schema-valid handoffs remain proposals, not identity attestation or automatic scientific approval.
+
+Classify actual file/document defects by their owning path, applicable convention and dependencies. Repair existing files in place; do not create duplicate reports or reinterpret frozen evidence to match a newer template. See [maintenance acceptance](docs/MAINTENANCE.md#independent-maintenance-acceptance).
 
 A documentation-only change must keep the existing Workflow, Evidence Tool, Bio Tool, experimental Framework and Research Workflows runtime, source/topic registries, accepted data and historical release metadata unmodified. Verify the **actual** PR check conclusions before merging; do not install an extra external-service or Agent gate to make a prose obligation look executable.
 

@@ -48,12 +48,12 @@ Direct historical entrypoints retained for the existing November 15 navigation c
 
 - Current guides: correct on demonstrated implementation or contract changes, preserve stable paths.
 - Attributed observations, dated reports, accepted state and machine witnesses: preserve original identities, sources, cutoffs and nonclaims; append corrections rather than replace evidence.
-- Use one canonical index per directory. Register new Markdown in the documentation inventory and link new dated evidence or lessons from their owning index in the same reviewed change.
+- Use one canonical index per directory. Register new Markdown in the documentation inventory and link new dated evidence or lessons from their owning index in the same reviewed change. Repair confirmed file/document defects at the owning path under [maintenance](MAINTENANCE.md#file-and-documentation-debt); historical failure records remain evidence, not debt by themselves.
 - Keep new substantive provenance observations in separate dated files with machine witnesses where warranted; do not keep extending the original ledger merely for cadence. The ledger remains readable and retains its original content and anchors.
 - Never relocate historical files to satisfy a presentation convention. Any physical package or file move requires a separately reviewed dependency, release and replay analysis.
 
 ## Contribution and support
 
-[Repository README](../README.md) · [Contribution guide](../CONTRIBUTING.md) · [Issue forms](../.github/ISSUE_TEMPLATE/) · [Security](../SECURITY.md) · [Changelog](../CHANGELOG.md)
+[Repository README](../README.md) · [Contribution guide](../CONTRIBUTING.md) · [Issue forms](../.github/ISSUE_TEMPLATE/) · [PR template](../.github/pull_request_template.md) · [Agent task template](../.github/agent-handoff/TASK_TEMPLATE.md) · [Security](../SECURITY.md) · [Changelog](../CHANGELOG.md)
 
 **Authority / 权责边界:** documentation describes and indexes evidence; it is not a runtime, production permission, institutional certification or new scientific conclusion.

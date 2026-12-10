@@ -11,10 +11,10 @@ Copy into your own task system or issue/PR; **do not** create a new GitHub Actio
 **Read-only sources:** <public repositories, official standards or external citations>
 **Allowed actions:** network research, local evidence inspection, draft and reviewed PR
 **Disallowed actions:** bypass source registry, directly mutate accepted `data/`, invoke `persist=true`, claim enrollment or biological verification without proof
-**Desired deliverables:** source URLs + immutable Git revision when possible, findings vs uncertainty, proposed improvements and review steps
+**Desired deliverables:** source URLs + immutable Git revision when possible, input digests, actual observation/execution windows, findings vs uncertainty, comparator and controls, proposed improvements and independent review steps
 **World-line anchor:** new handoff JSON declares `base: {commit, observed_at}` (immutable base SHA + UTC observation instant) — see SOP fresh-state protocol; local shape validation does not prove GitHub freshness, and the reviewer must supply an independently fetched `--expected-base-sha` for equality check
-**Output:** structured handoff JSON, optional review Markdown, exact issue/PR/CI references or `NO_FINDINGS`
-**When incomplete:** report `BLOCKED` with evidence and next check; do not fabricate success
+**Output:** structured handoff JSON where useful, existing owning review surface, exact issue/PR/CI references or `NO_FINDINGS` / `NO_CHANGE_REQUIRED`; create new records only for distinct necessary evidence
+**When incomplete:** report `PARTIAL` / `BLOCKED` / `UNKNOWN` with actual retained evidence, unexecuted checks and next check; do not fabricate success or classify a missing original as file debt
 **Schedule:** set separately in Jules / GPT / other Agent scheduler, if desired
 **Review owner:** repository maintainer; no implicit automatic approval
 

@@ -13,12 +13,13 @@ body:
     id: evidence
     attributes:
       label: Scientific relevance and authority
-      description: Which evidence does the source add, and how is its authority established?
+      description: Give the public source URL, immutable revision or version, observation time, relevance, license and limitations; discovery is not admission.
     validations:
       required: true
   - type: textarea
     id: documents
     attributes:
-      label: Relevant document paths and proposed approval boundaries
+      label: Relevant document paths, topic scope and proposed approval boundaries
+      description: Identify the native registry or isolated research profile, necessary evidence, and explicit review owner. A proposal is not source approval or production authority.
     validations:
       required: true
