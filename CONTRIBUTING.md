@@ -45,6 +45,7 @@ Contributions affecting longitudinal evidence or releases must identify asset sc
 - External Agents may independently contribute via normal GitHub review; they are not runtime requirements or trusted decision authorities
 - Private or access-controlled repository sources, private plans, internal research methods, credentials, unpublished texts, personal/health information and nonpublic URLs must **not** be submitted to this public repository, issues or CI logs. Public source links and minimized fixtures are acceptable only within applicable license and privacy boundaries
 - Maintainers accept source and state changes under independent provenance, world-line and write-boundary checks, not merely because a proposed solution runs
+- Use the [PR evidence fields](.github/pull_request_template.md) to identify the exact checked revision and verification role. Distinguish the producer’s readback, a separate documentary review, and a reviewer’s independent execution; none is a substitute for a native acceptance receipt or authorization to write accepted state
 
 [Verification results](docs/VERIFYING_RESULTS.md) · [Maintenance and privacy](docs/MAINTENANCE.md) · [Security](SECURITY.md)
 

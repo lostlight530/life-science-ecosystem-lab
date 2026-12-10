@@ -18,6 +18,8 @@ State the observable problem, falsifier, affected scope and expected result.
 
 Record exact base/head SHA, input identities, method versions, commands, outputs, negative controls, actual applicable CI and remaining limitations. Distinguish frozen observations from current source state, provider Artifact metadata from independently recovered ZIP bytes, and Agent proposals from native acceptance.
 
+For each material check, identify the revision checked, the evidence reference, and the verification role (producer readback, separate reviewer, or independent execution). Record a later main readback separately from checks on the PR head; neither a merge nor a repeat source read establishes independent reproduction or native acceptance.
+
 ## State and governance
 
 Specify source/profile approvals, write authority, external registry scope and any preserved historical paths. For file/document maintenance, identify the applicable convention, owning path, dependency closure and necessity of the correction; repair in place when possible. No new report is required for a no-change review. No credentials, private data, unverified institutional status or scientific claim promotion.
