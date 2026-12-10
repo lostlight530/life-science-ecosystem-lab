@@ -15,6 +15,7 @@ Copy into your own task system or issue/PR; **do not** create a new GitHub Actio
 **World-line anchor:** new handoff JSON declares `base: {commit, observed_at}` (immutable base SHA + UTC observation instant) — see SOP fresh-state protocol; local shape validation does not prove GitHub freshness, and the reviewer must supply an independently fetched `--expected-base-sha` for equality check
 **Output:** structured handoff JSON, optional review Markdown, exact issue/PR/CI references or `NO_FINDINGS`
 **When incomplete:** report `PARTIAL`, `BLOCKED` or `UNKNOWN` with actual evidence and unexecuted checks; report `NO_CHANGE_REQUIRED` for a maintenance review with no necessary change. Do not fabricate success or create redundant files.
+**Archive / release (if warranted):** <prior tag, candidate SHA, material change, evidence and unresolved blockers; otherwise not applicable>. Preparation does not authorize publication.
 **Schedule:** set separately in Jules / GPT / other Agent scheduler, if desired
 **Review owner:** repository maintainer; no implicit automatic approval. Separate source/contract review, evidence/replay and integration/readback; hosted CI is not independent local execution.
 

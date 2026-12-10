@@ -2,6 +2,18 @@
 
 ## Unreleased source changes · root package metadata 0.4.0 (independent GitHub Release clocks)
 
+### Material repository delta since v0.5.1 (unreleased)
+
+- #88: add candidate-relative knowledge source binding and real-artifact transfer checks using fixed upstream fixtures; distinguish source binding from upstream authenticity and scientific validity.
+- #94–#95: recover portable source and independently replay outputs; reject malformed graph relation or manifest inputs through controlled diagnostics without changing valid graph output.
+- #96–#102: preserve the November native-quality observation, independent artifact recovery and visibility/acceptance reconciliation; historical run populations are not experiment counts.
+- #103–#104: introduce the independent experimental Research Workflows package and its separate Linux/Windows checks; no change to native write authority.
+- #112 and #121–#123: reconcile supporting infrastructure, open research templates and separately attributed native evidence. The accepted event ledger remains the authority for production changes; these reviews do not establish new scientific findings.
+
+This is an unreleased repository-level change summary, not a published replacement for the root 0.4.0 distribution or its frozen DOI. Component versions, prior release/tag identities and external registrations retain their existing scopes until separately reviewed. See [release preparation](docs/MAINTENANCE.md#release-preparation-and-identity-review).
+
+### Existing source history
+
 - 2026-12-05: reconcile current supporting-infrastructure documentation, contribution templates, project presence checks and bounded Bioschemas fields; retain frozen release identities, historical records and native data. This is not a new software release or external certification.
 
 - 2026-12-02 (#103): add independent experimental `ls-research-workflows` 0.1.0 and its first bounded protein file-quality workflow using four byte-pinned reference implementations; no native write or external registration authority.

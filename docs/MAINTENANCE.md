@@ -9,7 +9,7 @@ For a complete, frozen baseline of the repository's actual evolution, review [th
 - Pull requests: run code regression, offline CWL replay, graph JSONL reconstruction and Tool inspection tests before merging
 - Periodic knowledge cycle: read only approved sources, verify source identities, build knowledge and graph projections, compare to active knowledge, accept verified meaningful changes only
 - Independent Tool cycle: validate the installable CLI, test isolated third-party fixtures, audit local documentation and emit a reusable machine report
-- Release review: reconcile `pyproject.toml`, `CITATION.cff`, CodeMeta, Bioschemas, RO-Crate, changelog and all public links to actual released functionality
+- Release review (as needed): distinguish repository source archives, installable distributions and frozen registry records; follow the [release preparation and identity review](#release-preparation-and-identity-review) below
 - External integration: record registration/enrollment states as prepared, submitted, accepted or externally verified; never infer acceptance from CI
 - Cross-platform byte contracts: keep root `.gitattributes`, fixture digests and Linux/Windows Framework checks aligned; a Linux-only green result is insufficient for exact-byte portability
 
@@ -148,3 +148,17 @@ The existing eight-stage methodology governs maintenance evidence as well as rep
 For each scope record the actual execution environment, source revision, observation cutoff, evidence obtained, failures and omitted checks. Do not describe a previously archived replay as a new independent execution. If a required gate cannot be established, retain PARTIAL or BLOCKED and do not override it; path-filtered jobs not triggered for an unchanged component are not PASS. An observed server-side policy read must distinguish branch metadata, ruleset visibility and unavailable protection detail. Re-read the effective requirements before merge; a connector reporting write access does not establish bypass permission.
 
 Use the existing [provenance policy and recent bounded observations](PROVENANCE.md) and [historical evidence index](provenance/INDEX.md) together. No material change is a valid maintenance outcome. This contract introduces no executable status, schedule, source admission, production writer or release.
+
+## Release preparation and identity review
+
+Archive and release review is need-driven, not a daily, weekly or monthly deliverable. A repository-level source archive, a Python distribution, a portable workflow crate and an external registry/DOI record are distinct publication objects. A candidate tag does not change component versions, authorize uploads or supersede frozen references. The root distribution and frozen citation target remain 0.4.0; experimental distributions have independent versions. If a modified distribution is separately published, review its distribution version rather than distribute different implementation bytes under an already published identity.
+
+When material changes warrant an explicitly authorized release, record in the existing PR or release notes:
+
+- Previous release/tag and exact candidate commit; compare the full tracked tree, describe material changes, preserved assets and experimental maturity, and reconcile the existing changelog without rewriting prior observations.
+- Applicable completed CI at the candidate SHA; for path-filtered component checks, identify the tested revision and compare relevant source, fixture and CI identities. Record unexecuted or unavailable checks and require fresh replay where identity or applicability cannot be established.
+- Actual build/replay commands and environment, distribution or crate identity, file inventory, archive digest and size where available. Separate independently recovered bytes from provider metadata and source review from runtime verification.
+- Third-party fixture/source license and redistribution review, attribution, public-data minimization and publication-boundary preflight. Keep unresolved license or sensitive-content findings as release blockers; a narrow static scan is not a complete security review.
+- Distinct citation and external registration scopes. Do not claim an archive or DOI has been published before verification; after authorized publication, read back the exact tag/commit and archive/registry identities and update only current owning metadata where warranted.
+
+A maintenance PR may prepare this review but must not publish a tag, package, archive or external registration. No new CI status, schedule, native write permission or scientific acceptance is introduced. If no material change warrants publication, retain the existing release.

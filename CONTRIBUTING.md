@@ -37,13 +37,13 @@ The required validation workflow is actor-neutral. Do not add contributor-specif
 
 涉及长期数据或软件版本的 PR 应给出资产范围、准确修订号、实际测试与退出状态、原始／派生证据、引用版本及未测范围；不要把一次模型输出当作独立复现，不要公开私人或个人级生物医学资料；README 修改不授权更改已经接受的 `data/` 和旧 Actions 结果
 
-Contributions affecting longitudinal evidence or releases must identify asset scope, exact revision, actual test/exit state, raw versus derived evidence, cited version and untested limits. Model output is not independent reproduction; do not publish private or person-level biomedical information. README edits do not authorize modifying accepted `data/` or historical runs
+Contributions affecting longitudinal evidence or releases must identify asset scope, exact revision, actual test/exit state, raw versus derived evidence, cited version and untested limits. When preparing an archive or release, follow [release preparation and identity review](docs/MAINTENANCE.md#release-preparation-and-identity-review). Model output is not independent reproduction; do not publish private or person-level biomedical information. README edits do not authorize modifying accepted `data/` or historical runs
 
 ## Review boundaries
 
 - PR tests and static inspection cannot establish biological truth, full external standards certification, publication or registry acceptance
 - External Agents may independently contribute via normal GitHub review; they are not runtime requirements or trusted decision authorities
-- Repository sources, private plans, internal research methods, credentials, unpublished texts, personal/health information and nonpublic URLs must **not** be submitted to this public repository, issues or CI logs
+- Private or access-controlled repository sources, private plans, internal research methods, credentials, unpublished texts, personal/health information and nonpublic URLs must **not** be submitted to this public repository, issues or CI logs. Public source links and minimized fixtures are acceptable only within applicable license and privacy boundaries
 - Maintainers accept source and state changes under independent provenance, world-line and write-boundary checks, not merely because a proposed solution runs
 
 [Verification results](docs/VERIFYING_RESULTS.md) · [Maintenance and privacy](docs/MAINTENANCE.md) · [Security](SECURITY.md)
