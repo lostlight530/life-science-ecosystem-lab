@@ -27,7 +27,7 @@ The last row contains dated observations and design decisions, not automatically
 
 ## Operations, governance and external interoperability
 
-[Institutional reference checks](../checks/institutional/README.md) · [Project custom checks](../checks/project/README.md) · [Current and historical metadata review](../metadata/standards-status.json) · [Markdown inventory](../evidence/profiles/docs.json)
+[Institutional reference checks](../checks/institutional/README.md) · [Project custom checks](../checks/project/README.md) · [Current and historical metadata review](../metadata/standards-status.json) · [Markdown inventory](../evidence/profiles/docs.json) · [Release preparation and identity review](MAINTENANCE.md#release-preparation-and-identity-review)
 
 The owning guides in the primary classification define behavior, maintenance, external standards and contribution authority. Only guarded native Knowledge acceptance may persist governed data; no peer asset, experimental component or Agent proposal inherits that authority.
 
@@ -49,7 +49,7 @@ Direct historical entrypoints retained for the existing November 15 navigation c
 - Current guides: correct on demonstrated implementation or contract changes, preserve stable paths. Use the [file and documentation debt boundary](MAINTENANCE.md#file-and-documentation-debt) to distinguish repository defects from genuine research/evidence limitations.
 - Attributed observations, dated reports, accepted state and machine witnesses: preserve original identities, sources, cutoffs and nonclaims; append corrections rather than replace evidence.
 - Use one canonical index per directory. Register new Markdown in the documentation inventory and link new dated evidence or lessons from their owning index in the same reviewed change.
-- Keep new substantive provenance observations in separate dated files with machine witnesses where warranted; do not keep extending the original ledger merely for cadence. The ledger remains readable and retains its original content and anchors.
+- Keep new substantive provenance observations in separate dated files with machine witnesses where warranted; bounded increments may be appended to the existing living provenance policy when sufficient. Do not extend or duplicate historical ledgers merely for cadence; preserve original content and anchors.
 - Never relocate historical files to satisfy a presentation convention. Any physical package or file move requires a separately reviewed dependency, release and replay analysis.
 
 ## Contribution and support

@@ -32,6 +32,10 @@ Specify source/profile approvals, write authority, external registry scope and a
 - [ ] Exact-head review and readback; untouched scope confirmed
 - [ ] Source/contract, evidence/replay and integration/remote-state review scopes identified separately; actual tests and omissions stated
 
+## Release or archive preparation (if applicable)
+
+Identify the previous tag and immutable candidate SHA, material changes, repository archive scope versus each distribution version, citation target, third-party redistribution rights and applicable replay evidence. Record unresolved publication blockers. A maintenance merge does not authorize creating a tag, release, package or DOI.
+
 ## Non-claims and limitations
 
 Report unexecuted checks, unknowns, failures and review responsibility. A checked box is not execution evidence. Distinguish applicable checks from path-filtered or conditional skips, independent local execution from hosted CI, and branch/ruleset observations from enforced protection. Preserve original evidence and report post-merge main separately.
