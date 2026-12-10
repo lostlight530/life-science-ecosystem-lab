@@ -15,13 +15,14 @@ body:
   - type: textarea
     id: expected
     attributes:
-      label: Expected observable behavior
+      label: Expected observable behavior and falsifying control
+      description: State the inspected interface, method, pinned inputs and expected negative or abstention behavior
     validations:
       required: true
   - type: textarea
     id: actual
     attributes:
       label: Actual tool result and command
-      description: Provide only sanitized output; do not paste secrets or private internal designs
+      description: Give actual command, exit state, tool revision and bounded evidence; distinguish static inspection from execution and scientific evaluation. Provide only sanitized output.
     validations:
       required: true

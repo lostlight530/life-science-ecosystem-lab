@@ -73,6 +73,10 @@ The GitHub-native `validate` aggregate check fails when an internal domain fails
 
 Any maintenance PR that changes source declarations, metadata or documentation should preserve the frozen `v0.4.0` release identity and distinguish the later experimental Framework and Research Workflows package versions `0.1.0`; never rewrite old registry records to include new software retroactively
 
+## File and documentation debt
+
+File/document debt is a demonstrated violation of the applicable repository convention by a file, document, path assignment or dependency: unnecessary or duplicate material, incompatible naming or format, missing owning-index coverage, conflicting current guidance or broken references. Audit the actual tree, owning contract and consumers before classifying a defect. Preserve valid historical records under their original conventions; an explicit migration or correction must preserve source identities. Repair confirmed defects in existing owning surfaces, without creating a separate debt register or duplicate report. Genuine failed research, unresolved claims, missing historic evidence and external access limits are not file debt by themselves. Keep scientific validity, evidence quality, execution capability and repository conformance separate. Report the inspected scope rather than inferring absence of debt from CI.
+
 ## Documentation-only research-governance reviews
 
 A claim-review or cross-infrastructure provenance correction may tighten **review expectations** without modifying executable capabilities. Cold-start from current remote main, enumerate proposed changed files and protect the following existing production and executable contracts when the change is explicitly documentation-only: .github/workflows/, .github/runtime/, .github/knowledge/, evidence/, bio_tool/, framework/src/, framework/tests/, workflows/src/, workflows/tests/, data/, registered source/topic profiles, frozen release metadata and CI fixtures.
