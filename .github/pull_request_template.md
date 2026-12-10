@@ -1,6 +1,6 @@
 ## Research question / purpose
 
-State the observable problem, falsifier, affected scope and expected result. For maintenance, identify the existing file owner and confirmed defect; a genuine negative scientific result or missing historical evidence is not itself file debt.
+State the observable problem, falsifier, affected scope and expected result.
 
 ## Affected surfaces (select applicable)
 
@@ -16,11 +16,11 @@ State the observable problem, falsifier, affected scope and expected result. For
 
 ## Evidence and reproducibility
 
-Record exact base/head SHA, cutoff, input identities, method versions, commands, outputs, negative controls and remaining limitations under DEFINE → PIN → QUALIFY → EXECUTE → EVALUATE → AUDIT → REVIEW → REPLAY. Distinguish frozen observations, provider metadata, independently checked bytes and current source state.
+Record exact base/head SHA, input identities, method versions, commands, outputs, negative controls, actual applicable CI and remaining limitations. Distinguish frozen observations from current source state, provider Artifact metadata from independently recovered ZIP bytes, and Agent proposals from native acceptance.
 
 ## State and governance
 
-Specify source/profile approvals, write authority, external registry scope and any preserved historical paths. No credentials, private data, unverified institutional status or scientific claim promotion.
+Specify source/profile approvals, write authority, external registry scope and any preserved historical paths. For file/document maintenance, identify the applicable convention, owning path, dependency closure and necessity of the correction; repair in place when possible. No new report is required for a no-change review. No credentials, private data, unverified institutional status or scientific claim promotion.
 
 ## Verification (select applicable)
 
@@ -30,15 +30,8 @@ Specify source/profile approvals, write authority, external registry scope and a
 - [ ] Documentation inventory, relative links and metadata preflight
 - [ ] Institutional and project checks interpreted separately
 - [ ] Exact-head review and readback; untouched scope confirmed
-
-## Independent acceptance (record actual evidence, not repeated commands)
-
-- Source/contracts: changed paths, applicable independent tests and untouched assets
-- Evidence/replay: source and receipt identities, comparison, independent controls and missing originals
-- Integration: exact-head CI/Job conclusions, mergeability, available branch/ruleset policy, remote main readback and post-merge checks
-
-For an unchanged component, a path-filtered check that did not run is not PASS. Link prior evidence as prior evidence only.
+- [ ] Source/contract, evidence/replay and integration/remote-state review scopes identified separately; actual tests and omissions stated
 
 ## Non-claims and limitations
 
-Report unexecuted checks, unknowns, failures and review responsibility. A checked box is not execution evidence.
+Report unexecuted checks, unknowns, failures and review responsibility. A checked box is not execution evidence. Distinguish applicable checks from path-filtered or conditional skips, independent local execution from hosted CI, and branch/ruleset observations from enforced protection. Preserve original evidence and report post-merge main separately.

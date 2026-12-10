@@ -4,19 +4,6 @@ body:
   - type: markdown
     attributes:
       value: "Report only public project links and minimized synthetic fixtures. Do not submit credentials, private research plans or personal/health data."
-  - type: dropdown
-    id: asset
-    attributes:
-      label: Owning asset or surface
-      options:
-        - Evidence Tool
-        - Knowledge Workflow
-        - Bio Tool
-        - Experimental Framework
-        - Experimental Research Workflows
-        - Shared documentation or checks
-    validations:
-      required: true
   - type: input
     id: object
     attributes:
@@ -28,13 +15,14 @@ body:
   - type: textarea
     id: expected
     attributes:
-      label: Expected observable behavior
+      label: Expected observable behavior and falsifying control
+      description: State the inspected interface, method, pinned inputs and expected negative or abstention behavior
     validations:
       required: true
   - type: textarea
     id: actual
     attributes:
       label: Actual tool result and command
-      description: Provide the tool/method version, exact command, exit state and minimized evidence; distinguish actual execution from static inspection
+      description: Give actual command, exit state, tool revision and bounded evidence; distinguish static inspection from execution and scientific evaluation. Provide only sanitized output.
     validations:
       required: true

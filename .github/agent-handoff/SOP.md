@@ -11,7 +11,7 @@
 5. Separate **observations**, **interpretations**, **uncertainties**, **proposed changes**, and **verified implementation**. A research topic match is not a scientific fact or a registry enrollment
 6. Optionally write a proposal in the documented JSON handoff format and validate with `ls-evidence validate-handoff`. A schema-PASS is **not** proof of any observed claim
 7. When authorized to code, open a dedicated branch/PR, run regressions, dry-run or real readonly checks as appropriate, review the patch and wait for normal merge authority. **No direct change to accepted `data/`**
-8. Report exact PRs, commits, CI runs, accepted/rejected observations, remaining risks, and explicitly say `NO_FINDINGS`, `NO_CHANGE_REQUIRED`, `PARTIAL` or `BLOCKED` when appropriate. Do not invent a research unit to maintain a streak
+8. Report exact PRs, commits, CI runs, accepted/rejected observations, remaining risks, and explicitly say `NO_FINDINGS`, `INCOMPLETE`, or `BLOCKED` when appropriate. Do not invent a research unit to maintain a streak
 
 ## Recurring external scheduling · independently managed
 
@@ -26,6 +26,6 @@ Jules tasks, GPT scheduled tasks or other Agent schedulers may reuse this SOP wi
 
 See [task template](TASK_TEMPLATE.md), [example handoff](example-handoff.json) and [Agent collaboration](../../docs/AGENT_COLLABORATION.md)
 
-## Task scopes · 2026-12-05
+## Task scopes
 
-Identify whether the request is source research, software development, independent replay, historical evidence audit, or supporting-infrastructure maintenance. Declare the exact allowed paths and untouched assets before proposing changes; check current component documentation and applicable independent CI. The same eight-stage method and proposal-only authority apply. An audit may end with no change; historical handoffs are not rewritten to satisfy a new template. For maintenance, repair confirmed file/document defects in their owning paths, retain real failures and missing historical evidence separately, and record the three independent review scopes in the existing PR or provenance surface. Follow [independent maintenance acceptance](../../docs/MAINTENANCE.md#independent-maintenance-acceptance).
+Identify whether the request is source research, software development, independent replay, historical evidence audit, or supporting-infrastructure maintenance. Declare the exact allowed paths and untouched assets before proposing changes; check current component documentation and applicable independent CI. The same eight-stage method and proposal-only authority apply. An audit may end with no change; historical handoffs are not rewritten to satisfy a new template. Apply the existing [maintenance acceptance](../../docs/MAINTENANCE.md#independent-maintenance-acceptance) and file/document governance: repair demonstrated nonconformance in its owning file, distinguish actual evidence gaps from document defects, and avoid duplicate evidence or report files. Record each independently scoped review and actual limitations; only native guarded acceptance writes formal research state.

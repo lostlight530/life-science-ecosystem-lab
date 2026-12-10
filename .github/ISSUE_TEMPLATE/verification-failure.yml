@@ -1,24 +1,25 @@
 name: Evidence or knowledge verification failure
-description: Report a reproducible verification or repository-contract defect using public or synthetic evidence
+description: Report a reproducible public verification or knowledge regression
 labels: ["bug"]
 body:
   - type: textarea
     id: expected
     attributes:
       label: Expected state or result
+      description: Identify the owning asset, evidence layer, applicable contract and expected observable result.
     validations:
       required: true
   - type: textarea
     id: observed
     attributes:
       label: Observed failure, commit SHA, public non-sensitive logs
-      description: Identify asset, Run/Job/Attempt if applicable and the violated contract; distinguish source, transport, parser, custody and scientific outcomes
+      description: Separate provider response, collector failure, missing evidence, software defect and document nonconformance. Include Run/Job/Attempt where applicable.
     validations:
       required: true
   - type: textarea
     id: replay
     attributes:
       label: Minimal replay command and inputs
-      description: Pin input identity and expected oracle; include a negative control, actual result and unexecuted checks where applicable
+      description: Pin input bytes or digest, positive and negative controls, actual exit status, affected paths and unresolved limits. A missing original cannot be replaced by a new run.
     validations:
       required: true
