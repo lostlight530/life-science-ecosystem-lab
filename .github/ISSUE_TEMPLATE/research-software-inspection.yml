@@ -4,6 +4,19 @@ body:
   - type: markdown
     attributes:
       value: "Report only public project links and minimized synthetic fixtures. Do not submit credentials, private research plans or personal/health data."
+  - type: dropdown
+    id: asset
+    attributes:
+      label: Owning asset or surface
+      options:
+        - Evidence Tool
+        - Knowledge Workflow
+        - Bio Tool
+        - Experimental Framework
+        - Experimental Research Workflows
+        - Shared documentation or checks
+    validations:
+      required: true
   - type: input
     id: object
     attributes:
@@ -22,6 +35,6 @@ body:
     id: actual
     attributes:
       label: Actual tool result and command
-      description: Provide only sanitized output; do not paste secrets or private internal designs
+      description: Provide the tool/method version, exact command, exit state and minimized evidence; distinguish actual execution from static inspection
     validations:
       required: true

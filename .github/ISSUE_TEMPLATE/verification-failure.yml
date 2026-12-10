@@ -1,5 +1,5 @@
 name: Evidence or knowledge verification failure
-description: Report a reproducible public verification or knowledge regression
+description: Report a reproducible verification or repository-contract defect using public or synthetic evidence
 labels: ["bug"]
 body:
   - type: textarea
@@ -12,11 +12,13 @@ body:
     id: observed
     attributes:
       label: Observed failure, commit SHA, public non-sensitive logs
+      description: Identify asset, Run/Job/Attempt if applicable and the violated contract; distinguish source, transport, parser, custody and scientific outcomes
     validations:
       required: true
   - type: textarea
     id: replay
     attributes:
       label: Minimal replay command and inputs
+      description: Pin input identity and expected oracle; include a negative control, actual result and unexecuted checks where applicable
     validations:
       required: true

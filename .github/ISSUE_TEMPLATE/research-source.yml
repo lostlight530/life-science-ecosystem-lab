@@ -1,5 +1,5 @@
 name: Research source proposal
-description: Propose an approved-public-source registry change for review, with immutable evidence
+description: Propose a public-source registry change for independent review, not automatic admission
 labels: ["enhancement"]
 body:
   - type: input
@@ -13,12 +13,13 @@ body:
     id: evidence
     attributes:
       label: Scientific relevance and authority
-      description: Which evidence does the source add, and how is its authority established?
+      description: Record immutable source revision, actual retrieval time, applicable license, necessary selected fields, evidence and limitations; discovery is not admission
     validations:
       required: true
   - type: textarea
     id: documents
     attributes:
       label: Relevant document paths and proposed approval boundaries
+      description: Identify affected source/topic profile and proposed scope; keep existing native registry and accepted data unchanged until authorized review
     validations:
       required: true

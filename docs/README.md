@@ -29,6 +29,8 @@ The last row contains dated observations and design decisions, not automatically
 
 [Institutional reference checks](../checks/institutional/README.md) · [Project custom checks](../checks/project/README.md) · [Current and historical metadata review](../metadata/standards-status.json) · [Markdown inventory](../evidence/profiles/docs.json)
 
+Contribution entrypoints: [issue forms](../.github/ISSUE_TEMPLATE/) · [PR template](../.github/pull_request_template.md) · [optional Agent task](../.github/agent-handoff/TASK_TEMPLATE.md) · [Agent SOP](../.github/agent-handoff/SOP.md).
+
 The owning guides in the primary classification define behavior, maintenance, external standards and contribution authority. Only guarded native Knowledge acceptance may persist governed data; no peer asset, experimental component or Agent proposal inherits that authority.
 
 ## Current observation and historical registers
