@@ -6,6 +6,12 @@
 
 LS is open-source research software, not an Agent runtime, biological inference service or clinical system. GitHub Actions is execution infrastructure; human and heterogeneous Agent collaborators are optional.
 
+## Start with your task | 按任务开始
+
+- **Use a tool / 使用科研工具** — [Getting Started](docs/GETTING_STARTED.md) has runnable examples; [Public Interfaces](docs/PUBLIC_INTERFACES.md) describes the inputs and outputs. Use the component table below to distinguish the three established assets from the two experiments
+- **Reproduce or review a result / 复现或复核结果** — Start with [Research Methodology](docs/RESEARCH_METHODOLOGY.md), then use [Evidence Replay](docs/EVIDENCE_REPLAY_PROTOCOL.md) and [Verification](docs/VERIFYING_RESULTS.md) to check which claim the evidence can support
+- **Contribute or integrate / 贡献或接入** — [Contributing](CONTRIBUTING.md) is the entry point for people; [Agent guidance](AGENTS.md) describes the proposal path for external Agents. A contribution or tool run does not write accepted research state; native Knowledge acceptance is separate
+
 ## Software and ownership
 
 | Component | Entry point | Owned behavior |
