@@ -83,3 +83,20 @@ The [2026-10-16 to 2026-10-30 native daily quality ledger](provenance/NATIVE_DAI
 ## 2026-12-05 scope and interpretation
 
 Project manifest presence checks include experimental Workflows and contribution surfaces; its separate CI remains independent. The mandatory three root commands and eleven check IDs are unchanged. Distinguish the execution ledger PASS from the semantic ecosystem preflight REVIEW_REQUIRED; inspect the embedded report before drawing external conclusions. Institutional probe reachability is not specification review: see the monthly/change-triggered review policy in [institutional references](../checks/institutional/README.md).
+
+
+## 2026-12-12 observed execution — separate daily receipts
+
+Reporting date: 2026-12-12 Asia/Shanghai. The following records are actual GitHub Actions executions against main commit `b20ef0da938434930dc13f9f7f9c9a4ad702df38`; the UTC run-creation timestamps fall on December 11 UTC and must not be relabelled as UTC December 12.
+
+| Execution | Run / observed UTC | Result supported by log | Retained artifact |
+|---|---|---|---|
+| Institutional defaults + project custom self-check | [48832919354](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/48832919354) · 2026-12-11 17:08 UTC | Both jobs completed. Institutional contract suite: 5 tests passed; project custom runner: 11 checks PASS, 0 failures. | [institutional-defaults](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/48832919354/artifacts/16550370461) · [project-custom](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/48832919354/artifacts/16548211098) |
+| Bio Tool independent data processing | [48844566561](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/48844566561) · 2026-12-11 18:11 UTC | Pinned-source field audit verified six samples; offline FASTA and PDB CWL paths completed successfully. This is bounded file-quality and workflow evidence, not protein prediction or biological validation. | [pinned-field](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/48844566561/artifacts/16553934937) · [offline-audit](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/48844566561/artifacts/16554643866) |
+| Accepted knowledge continuity | [48874872935](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/48874872935) · 2026-12-11 21:01 UTC | Accepted state valid; knowledge provenance and content verified; 17 entities, 9 events, 26 relations; KNOWLEDGE_QUALITY_PASS. | [accepted-knowledge-continuity](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/48874872935/artifacts/16567414839) |
+
+### Interpretation and limits
+
+These three scheduled executions cover different control surfaces and must not be collapsed into one scientific result. The institutional job is a bounded public read-only check; the project job validates repository-owned contracts; the Bio Tool run checks pinned examples and offline CWL processing; the continuity run checks the accepted local knowledge state and its provenance graph. A successful run proves only the checks and scope recorded in its own log.
+
+This entry is a documentation-level dated observation. It does not create new accepted biological data, change the accepted knowledge state, amend a scientific contract, claim external institutional acceptance, or assert uninterrupted daily scheduling. Preserve the original Actions runs and artifacts as the primary execution receipts.
