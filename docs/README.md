@@ -35,7 +35,8 @@ The owning guides in the primary classification define behavior, maintenance, ex
 
 | Evidence surface | Canonical entry |
 | --- | --- |
-| Current evidence updates — December 11 observation, identity reconciliation, and scope of separately executed checks | [Living provenance policy and evidence log](PROVENANCE.md) · [#129](https://github.com/lostlight530/life-science-ecosystem-lab/pull/129) · [#130](https://github.com/lostlight530/life-science-ecosystem-lab/pull/130) · [#131](https://github.com/lostlight530/life-science-ecosystem-lab/pull/131) |
+| Current evidence and execution receipts | [Living provenance policy and evidence log](PROVENANCE.md) · [Daily self-check and dated execution receipts](DAILY_SELF_CHECK.md#dated-longitudinal-audit-separate-from-configuration) |
+| Dated review lineage — December 11–12 | [#129](https://github.com/lostlight530/life-science-ecosystem-lab/pull/129) · [#130](https://github.com/lostlight530/life-science-ecosystem-lab/pull/130) · [#131](https://github.com/lostlight530/life-science-ecosystem-lab/pull/131) · [#133](https://github.com/lostlight530/life-science-ecosystem-lab/pull/133) · [#134](https://github.com/lostlight530/life-science-ecosystem-lab/pull/134) |
 | Provenance — dated Git, PR, Actions, Artifacts, failures and corrections | [Complete file index](provenance/INDEX.md) · [Original living ledger](provenance/README.md) |
 | Taxonomy — original IDs, classification and corrections | [Taxonomy register](taxonomy/README.md) |
 | Lessons — transferable research-software failure modes and methods | [Thematic index](lessons/README.md) |
