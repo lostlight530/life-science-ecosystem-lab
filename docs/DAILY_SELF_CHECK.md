@@ -111,3 +111,16 @@ Reporting date: 2026-12-13 Asia/Shanghai. Pinned main [`ea0e1416d85eddb9ddc965ee
 | Accepted knowledge continuity | [49018310867](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/49018310867) · 2026-12-12 19:47:52Z | 1 / 9 succeeded; [150773616876](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/49018310867/job/150773616876) | [accepted-knowledge-continuity](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/49018310867/artifacts/16635188729) |
 
 The scheduled parents and all three returned Jobs completed successfully. Artifact records were visible and unexpired at retrieval; original ZIP bytes and report contents were not independently recovered. Parent, Job and Step states do not establish individual public endpoint outcomes, institutional acceptance or new scientific results. This entry covers only Daily and Continuity, not a Bio or Knowledge collection execution, a production write, an expected-cadence denominator, or dispatch/queue timing. December 12 receipts above retain their original scope and clocks.
+
+## 2026-12-14 observed execution — Continuity and Daily cutoff
+
+Reporting date: 2026-12-14 Asia/Shanghai. Pinned [main](https://github.com/lostlight530/life-science-ecosystem-lab/commit/de96670066bbe4219855ff97ec8eb88178c519de), tree `db6f24d76d9e9dfc9735ccacc33d580a93e37e86`. Scheduled list rechecked at `2026-12-14T09:19:39.980Z` UTC; the list was filtered by each Run's creation timestamp, not by its Git commit date.
+
+| Execution | Run / creation time (UTC) | Attempt 1 Jobs and Steps | Provider Artifact metadata |
+|---|---|---|---|
+| Accepted knowledge continuity | [49151782413](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/49151782413) · 2026-12-13 19:13:14Z (12-14 03:13:14 in Shanghai) | One [verify Job](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/49151782413/job/151200081761), nine returned steps succeeded | [16692186037](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/49151782413/artifacts/16692186037), visible and unexpired |
+| Institutional/project Daily | NOT_OBSERVED_AT_CUTOFF for Shanghai 2026-12-14 | The latest visible [49125066102](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/49125066102) was created 2026-12-13 15:01:43Z (12-13 23:01:43 in Shanghai); two jobs and 16 steps succeeded | Artifact metadata belongs to the older Run, not this reporting date |
+
+The latest visible Daily is an additional late December 13 execution, not a rerun of the December 13 receipts above or evidence that the December 14 schedule failed. The visibility of the Continuity Artifact does not establish the bytes or contents of that particular ZIP.
+
+In a separate local read-only replay of the pinned main, state, knowledge, graph and Evidence Tool quality checks passed (17 entities, 9 events, 26 relations). Seven targeted documentation and chronology regression tests passed. This is a separate execution against retained files; it is not the remote Run or production acceptance. No change was made to accepted data, schedules, or scientific conclusions.
