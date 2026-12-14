@@ -55,6 +55,38 @@ class BioToolTests(unittest.TestCase):
             self.assertIn("NONSTANDARD_RESIDUE", report["warnings"])
             self.assertEqual(report["model_scope"], "first model only")
 
+    def test_pdb_residue_number_integer_identity(self):
+        # Fixed-column synthetic controls, not a biological reference.
+        def site(number, residue="ALA", insertion=" ", chain="A"):
+            line = ca(chain, residue, 1)
+            return line[:22] + f"{number:>4}" + insertion + line[27:]
+
+        with tempfile.TemporaryDirectory() as temp:
+            path = Path(temp) / "identity.pdb"
+            for label, raw, count, status in (
+                ("alias", site("1") + site("0001"), 1, "WARN"),
+                ("negative", site("-1"), 1, "PASS"),
+                ("insertion", site("1") + site("0001", insertion="A"), 2, "PASS"),
+                ("chain", site("1") + site("0001", chain="B"), 2, "PASS"),
+                ("duplicate", site("1") * 2, 1, "WARN"),
+                ("distinct", site("1") + site("2", "GLY"), 2, "PASS"),
+            ):
+                with self.subTest(label=label):
+                    path.write_text(raw, encoding="utf-8")
+                    result = analyze_pdb(path)
+                    self.assertEqual(result["observed_ca_count"], count)
+                    self.assertEqual(result["status"], status)
+                    self.assertEqual(result["warnings"], ["DUPLICATE_CA"] if status == "WARN" else [])
+            for label, raw, error in (
+                ("conflict", site("1") + site("0001", "GLY"), "contradictory"),
+                ("double-minus", site("--1"), "malformed PDB residue number"),
+                ("unicode-digit", site("\u00b2"), "malformed PDB residue number"),
+            ):
+                with self.subTest(label=label):
+                    path.write_text(raw, encoding="utf-8")
+                    with self.assertRaisesRegex(ValueError, error):
+                        analyze_pdb(path)
+
     def test_pdb_bad_ca_and_binary_fails(self):
         with tempfile.TemporaryDirectory() as temp:
             path = Path(temp) / "bad.pdb"

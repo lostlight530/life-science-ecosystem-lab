@@ -11,7 +11,7 @@ ls-bio protein-pdb --input path/to/structure.pdb --output build/protein-pdb-repo
 ### Supported inputs and bounded outputs
 
 - FASTA: actual protein sequence parsing, canonical/uncertain residue composition, distinct headers, complete input SHA-256, stable JSON report. Supports standard 20 amino acids and uncertain/rare `B/X/Z/J/U/O` codes, reports noncanonical positions. Rejects gaps, stop symbols and malformed input; this is **not** a multiple-sequence alignment reader.
-- PDB: fixed-width `ATOM` records, only C-alpha (`CA`) records from the first model, chain-level observed sequence residue counts with explicit warnings for unknown three-letter residue names and duplicate C-alpha records. It does not inspect all atoms or prove PDB chemical geometry, fold accuracy, full-chain completeness or sequence alignment.
+- PDB: fixed-width `ATOM` records, only C-alpha (`CA`) records from the first model, chain-level observed sequence residue counts keyed by integer residue number and insertion code (per chain), with explicit warnings for unknown three-letter residue names and duplicate C-alpha records. It does not inspect all atoms or prove PDB chemical geometry, fold accuracy, full-chain completeness or sequence alignment.
 - Both modes limit source input to 8 MB; reports exclude full source sequences and atomic coordinates, and retain only bounded quality counts, digest and safe source identifiers.
 
 ### Workflow integration and reproducibility
@@ -23,3 +23,5 @@ Portable CWL CommandLineTool wrappers are in `.github/bio/protein-fasta.cwl` and
 `metadata/biotools-protein-audit.draft.json` is the repository-side metadata source corresponding to the maintainer-observed record [`biotools:life-science-protein-file-audit`](https://bio.tools/life-science-protein-file-audit). It uses reviewed EDAM terms for Proteins (topic_0078), Sequence analysis (operation_2403), Protein structure analysis (operation_2406), Protein sequence (data_2976), FASTA (format_1929), PDB (format_1476) and Sequence report (data_2955). All operations map to implemented commands. The observed record and identifier do not by themselves establish independent API verification, curation approval, OpenEBench evaluation or scientific validity.
 
 Public reference: [bio.tools Curators Guide](https://biotools.readthedocs.io/en/latest/curators_guide.html), [biotoolsSchema](https://github.com/bio-tools/biotoolsSchema), [EDAM ontology](https://www.ebi.ac.uk/ols4/ontologies/edam/).
+
+See the [integer identity regression and retained reference comparison](../docs/lessons/2026-12-14-pdb-residue-identity-before-aggregation.md) for the bounded source-level correction. Repeated signs and non-ASCII residue-number digits are rejected.

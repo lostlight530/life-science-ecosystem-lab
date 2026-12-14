@@ -57,3 +57,14 @@ ledger edits. It rejects unclassified paths and non-regular Git entries. A
 different file role or component requires an explicit policy change. This is
 classification, not scientific acceptance or automatic approval. The original
 frozen ledgers are unchanged.
+
+Pinned PDB identity limitation (2026-12-14)
+------------------------------------------
+
+The fixed protein_quality.py reference predates the live Bio Tool's integer
+resSeq correction. In the older reference, textual aliases such as 1 and 0001
+can count twice, and malformed repeated minus signs or Unicode digits can pass.
+This is a source-version limitation, not a workflow acceptance claim. See
+../docs/lessons/2026-12-14-pdb-residue-identity-before-aggregation.md.
+The four original source pins are unchanged; a future reference upgrade must
+explicitly repin and replay rather than silently overwrite the old implementation.

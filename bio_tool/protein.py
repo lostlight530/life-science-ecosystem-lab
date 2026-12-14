@@ -9,6 +9,7 @@ from collections import Counter
 import hashlib
 import math
 from pathlib import Path
+import re
 from typing import Any
 
 AA20 = "ACDEFGHIKLMNPQRSTVWY"
@@ -107,7 +108,7 @@ def analyze_fasta(path: Path) -> dict[str, Any]:
 
 def analyze_pdb(path: Path) -> dict[str, Any]:
     value, digest = _read(path)
-    residues: dict[str, dict[tuple[str, str], str]] = {}
+    residues: dict[str, dict[tuple[int, str], str]] = {}
     problems: list[str] = []
     seen_models = False
     in_first_model = True
@@ -141,7 +142,7 @@ def analyze_pdb(path: Path) -> dict[str, Any]:
         residue = line[17:20].strip()
         serial = line[22:26].strip()
         insertion = line[26:27].strip()
-        if not serial or not (serial.lstrip("-").isdigit()):
+        if re.fullmatch(r"-?[0-9]+", serial) is None:
             raise ValueError("malformed PDB residue number")
         if len(residues) >= MAX_PDB_CHAINS and chain not in residues:
             raise ValueError("PDB chain count limit exceeded")
@@ -149,7 +150,7 @@ def analyze_pdb(path: Path) -> dict[str, Any]:
         if atoms > MAX_TOTAL_RESIDUES:
             raise ValueError("PDB CA record count exceeded")
         chain_residues = residues.setdefault(chain, {})
-        key = (serial, insertion)
+        key = (int(serial), insertion)
         aa = THREE.get(residue, "X")
         if residue not in THREE and "NONSTANDARD_RESIDUE" not in problems:
             problems.append("NONSTANDARD_RESIDUE")
