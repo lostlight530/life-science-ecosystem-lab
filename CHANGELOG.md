@@ -12,6 +12,8 @@
 
 This is an unreleased repository-level change summary, not a published replacement for the root 0.4.0 distribution or its frozen DOI. Component versions, prior release/tag identities and external registrations retain their existing scopes until separately reviewed. See [release preparation](docs/MAINTENANCE.md#release-preparation-and-identity-review).
 
+- 2026-12-14: normalize live Bio Tool residue sequence numbers before CA aggregation; reject malformed numeric fields; retain the fixed experimental reference unchanged and document the version-dependent limitation. No new release.
+
 ### Existing source history
 
 - 2026-12-05: reconcile current supporting-infrastructure documentation, contribution templates, project presence checks and bounded Bioschemas fields; retain frozen release identities, historical records and native data. This is not a new software release or external certification.

@@ -51,6 +51,8 @@ All dated lesson texts remain on their original paths. Categories index transfer
 - [2026-12-05-test-source-syntax-and-replay-input-contract](2026-12-05-test-source-syntax-and-replay-input-contract.md)
 
 
+- [2026-12-14-pdb-residue-identity-before-aggregation](2026-12-14-pdb-residue-identity-before-aggregation.md)
+
 ## Retrospective coverage · 2026-11-25 to 2026-12-10
 
 Reviewed all 16 Asia/Shanghai review dates against the existing dated provenance at the pinned December 10 source. New lesson dates are evidence dates, not backdated publication dates. December 10 is partial at this review cutoff. Thirteen distinct dated lessons above are warranted; three dates have no separate lesson: Nov 25 (late Continuity resolves an existing cutoff distinction), Nov 30 (period-to-cutoff and eighth acceptance; retention/closure synthesized Dec 1), Dec 9 (bounded Daily and nine-event verification repeat established rules). Keep the original Nov 15 F01–F30 atlas and all earlier lessons unchanged; no duplicate raw archive or repeated experiment is implied.
