@@ -8,7 +8,7 @@
       "source_id": "cwl-standard"
     },
     {
-      "kind": "unchanged",
+      "kind": "modified",
       "path": "README.md",
       "repository": "crs4/life_monitor",
       "source_id": "lifemonitor"
@@ -93,8 +93,8 @@
     }
   ],
   "diagnostics": [],
-  "input_digest": "2792f5b4296ac8de550531ebeae4c44794f6dba72be8808c3145967fa2bc8fc1",
-  "output_digest": "469b45ec678be458ddaed8f71d4caf51536ae1136755f72d0cac595ad1e754a6",
+  "input_digest": "936c9c987595196e539f38315399afe6cde4caa3f716d7688cde99e63e42a44b",
+  "output_digest": "24632e7e1081a09c833c06c71e83cecfb90cae5d6452d6cf36986623dcbfc2d0",
   "profile_digest": "787471b78dfe37c2e63d0bbc637a747b53150590210b4bfab61d3b74aea835a3",
   "projection_eligible": true,
   "records": [
@@ -115,25 +115,25 @@
       "trust": "primary"
     },
     {
-      "blob_sha": "19e65eb271f944a9ab45e3581fa11cea29894468",
+      "blob_sha": "ea74950d1f7587cc7832e2f799529d7daab2e09e",
       "collector_version": "0.3.0",
-      "commit": "7649406c11c5c04eebc5ca61926f5dbe30469c82",
-      "content_sha256": "4449a4880e577aca474c11a615e66c8afc6bcd2daa8eaf7f2893f7cea99321ff",
+      "commit": "6a0e43a48ad2c0f3395cf7e1c8962d9318584916",
+      "content_sha256": "0d23105c34ba3432fa71a4ec949b1c006852a8c534bf085481cc387fed9edf39",
       "path": "README.md",
-      "raw_size": 2356,
+      "raw_size": 4248,
       "ref": "master",
       "repository": "crs4/life_monitor",
       "selection_rule": "lifemonitor@1.0.0",
       "source_id": "lifemonitor",
       "source_registry": "life-science-approved-github-sources",
-      "text": "[![main workflow](https://github.com/crs4/life_monitor/actions/workflows/main.yaml/badge.svg)](https://github.com/crs4/life_monitor/actions/workflows/main.yaml)\n[![docs workflow](https://github.com/crs4/life_monitor/actions/workflows/docs.yaml/badge.svg)](https://github.com/crs4/life_monitor/actions/workflows/docs.yaml)\n\n\n<div align=\"center\" style=\"text-align: center; margin-top: 50px;\">\n<img src=\"/docs/life_monitor_logo.png\" alt=\"Life-Monitor logo\"\n     width=\"300px\" style=\"margin-top: 50px;\" align=\"center\" />\n</div>\n\n<br/>\n<br/>\n\nLifeMonitor is a testing and monitoring service for computational\nworkflows. Head over to the [LifeMonitor web\nsite](https://crs4.github.io/life_monitor) for more information and instructions.\n\n\n## Getting Started\n\nYou can easily set up your own ready-to-use LifeMonitor instance using the\ndocker-compose deployment we distribute with this repository. A `Makefile`\nprovides you with the basic actions necessary to manage the deployment.\nType `make help` to list the available options.\n\nYou can get a development / testing deployment of LifeMonitor with the\nfollowing commands:\n\n0. `docker network create life_monitor`, to create the Docker network;\n1. `make start`, to start the main LifeMonitor services;\n2. `make start-aux-services`, to start the preconfigured instances of WorkflowHub and Jenkins.\n\nTo register the WorkflowHub instance with LifeMonitor, run:\n\n```\ndocker-compose exec lm /bin/bash -c \"flask registry add seek seek ehukdECYQNmXxgJslBqNaJ2J4lPtoX_GADmLNztE8MI DuKar5qYdteOrB-eTN4F5qYSp-YrgvAJbz1yMyoVGrk https://seek:3000 --redirect-uris https://seek:3000\"\n```\n\nYou should now have the following services up and running:\n\n* **LifeMonitor** @ https://localhost:8443\n* **WorkflowHub** @ https://seek:3000\n* **Jenkins** @ http://localhost:8080\n\nFor additional information, please refer to the [LifeMonitor administration\nguide](https://crs4.github.io/life_monitor/lm_admin_guide).\n\n\n<br><br><br>\n<div align=\"center\" style=\"text-align: center;\">\n  <div><b style=\"font-size: larger\">Acknowledgements</b></div>\n  <div>\n    Life Monitor is being developed as part of the <a href=\"https://www.eosc-life.eu/\">EOSC-Life project</a>.\n  </div>\n  <img alt=\"EOSC-Life, CRS4, BBMRI-ERIC Logos\"\n       src=\"https://github.com/crs4/life_monitor/raw/master/docs/footer-logo.svg\"\n\t   width=\"350\" align=\"center\"/>\n</div>\n",
-      "tree_sha": "8bf8d130ff763b67aec86b7ef1271f700444ff14",
+      "text": "[![main workflow](https://github.com/crs4/life_monitor/actions/workflows/main.yaml/badge.svg)](https://github.com/crs4/life_monitor/actions/workflows/main.yaml)\n[![docs workflow](https://github.com/crs4/life_monitor/actions/workflows/docs.yaml/badge.svg)](https://github.com/crs4/life_monitor/actions/workflows/docs.yaml)\n\n\n<div align=\"center\" style=\"text-align: center; margin-top: 50px;\">\n<img src=\"/docs/life_monitor_logo.png\" alt=\"Life-Monitor logo\"\n     width=\"300px\" style=\"margin-top: 50px;\" align=\"center\" />\n</div>\n\n<br/>\n<br/>\n\nLifeMonitor is a testing and monitoring service for computational\nworkflows. Head over to the [LifeMonitor web\nsite](https://crs4.github.io/life_monitor) for more information and instructions.\n\n\n## Getting Started (Docker Compose)\n\nYou can set up a ready-to-use LifeMonitor instance using the Docker Compose v2 deployment distributed with this repository. A `Makefile` wraps certificate generation, image builds, and service lifecycle management. Run `make help` to list all available targets.\n\n### Quick Start\n\n1. **Start the main LifeMonitor services** (Production mode):\n   ```bash\n   make start\n   ```\n   This automatically generates TLS certificates, builds the required Docker images (pass `SKIP_BUILD=1` to reuse existing local images), sets up the Docker network and log directory, and starts all core services (PostgreSQL, Redis, backend, workers, WebSocket server, NGINX, and Prometheus).\n\n   For **Development mode**, run `make start-dev` instead.\n\n2. **Optional: start auxiliary testing services** (WorkflowHub/SEEK and Jenkins):\n   ```bash\n   make start-aux-services\n   ```\n   To register the local WorkflowHub instance with LifeMonitor, run:\n   ```bash\n   docker compose -f docker-compose.yml exec lm /bin/bash -c \"flask registry add seek seek ehukdECYQNmXxgJslBqNaJ2J4lPtoX_GADmLNztE8MI DuKar5qYdteOrB-eTN4F5qYSp-YrgvAJbz1yMyoVGrk https://seek:3000 --redirect-uris https://seek:3000\"\n   ```\n\n### Endpoints & Management\n\n* **LifeMonitor API & Account UI**: `https://localhost:8443` (also reachable via `https://<host-ip>:8443` or `https://<host-ip>.nip.io:8443`)\n* **Prometheus**: `http://localhost:9090`\n* **WorkflowHub** *(auxiliary)*: `https://seek:3000`\n* **Jenkins** *(auxiliary)*: `http://localhost:8080`\n\nCommon lifecycle commands:\n```bash\nmake ps      # show container status\nmake logs    # follow Compose service logs\nmake stop    # stop production services\nmake down    # stop and remove containers\nmake clean   # full cleanup (containers, volumes, certs, temp files)\n```\n\nFor additional information, please refer to the [LifeMonitor administration\nguide](https://crs4.github.io/life_monitor/lm_admin_guide).\n\n## Kubernetes (Helm) Deployment\n\nThe Helm chart under `k8s/` (v0.15.0) provides a self-contained, zero-configuration default deployment using official Docker Hub images for PostgreSQL (`postgres:13-alpine`) and Redis (`redis:7-alpine`), a dedicated NGINX reverse proxy, and Traefik Ingress routing:\n\n* **Default API Ingress host**: `api.lm.<node-ip>.nip.io` (auto-detected from the Kubernetes node IP via `k8s/Makefile`).\n* **Default replicas**: 1 replica for backend, workers, and auxiliary services.\n* **Persistent storage**: Configurable via `global.storageClass` (defaults to `longhorn` in `k8s/Makefile`).\n\nManage the deployment from `k8s/` with `make`:\n\n```bash\ncd k8s\nmake import-images   # optional: import local crs4/lifemonitor and nginx images into k3s\nmake deploy          # install or upgrade release lm-api in namespace lifemonitor\nmake status          # inspect pods, services, and ingress\nmake logs            # follow backend pod logs\nmake clean           # uninstall release and delete namespace\n```\n\nRun `make help` inside `k8s/` to see all available overrides (`NAMESPACE`, `RELEASE`, `IMAGE_TAG`, `INGRESS_CLASS`, `STORAGE_CLASS`).\n\n\n<br><br><br>\n<div align=\"center\" style=\"text-align: center;\">\n  <div><b style=\"font-size: larger\">Acknowledgements</b></div>\n  <div>\n    Life Monitor is being developed as part of the <a href=\"https://www.eosc-life.eu/\">EOSC-Life project</a>.\n  </div>\n  <img alt=\"EOSC-Life, CRS4, BBMRI-ERIC Logos\"\n       src=\"https://github.com/crs4/life_monitor/raw/master/docs/footer-logo.svg\"\n\t   width=\"350\" align=\"center\"/>\n</div>\n",
+      "tree_sha": "138b4bdc550c456dc4da025eaa191ab3ae576bf8",
       "trust": "primary"
     },
     {
       "blob_sha": "ffb760643ac7c96ee79e8bd42511e75e728ac0b8",
       "collector_version": "0.3.0",
-      "commit": "7649406c11c5c04eebc5ca61926f5dbe30469c82",
+      "commit": "6a0e43a48ad2c0f3395cf7e1c8962d9318584916",
       "content_sha256": "3a65eaaef45a4b4e7cbe41483f34c0600b0df55278c293d624ebb6f480acdd0e",
       "path": "docs/wfhub-setup-notes.md",
       "raw_size": 2156,
@@ -143,13 +143,13 @@
       "source_id": "lifemonitor",
       "source_registry": "life-science-approved-github-sources",
       "text": "\n# Bringing up WorkflowHub with HTTPS configuration\n\nIn this example we're going to use the same self-signed certificates generated\nby our Makefile, which we're going to mount on `/nginx/certs` on the\nWorkflowHub Docker container.\n\nApply the following modifications to the WorkflowHub `nginx.conf` file:\n\n\n```diff\n@@ -63,7 +63,10 @@ http {\n         # gzip_http_version 1.1;\n \n         server {\n-               listen 3000;\n+               listen 3000 ssl default_server;\n+               ssl_certificate /nginx/certs/lm.crt;\n+               ssl_certificate_key /nginx/certs/lm.key;\n                root /seek/public;\n                client_max_body_size 2G;\n                location / {\n@@ -72,6 +75,7 @@ http {\n                     proxy_set_header   X-Real-IP $remote_addr;\n                     proxy_set_header   X-Forwarded-For $proxy_add_x_forwarded_for;\n                     proxy_set_header   X-Forwarded-Host $server_name;\n+                    proxy_set_header   X-Forwarded-Proto $scheme;\n                }\n                 location ^~ /(assets)/  {\n                                gzip_static on;\n```\n\nYou can change `docker/nginx.conf` on the WorkflowHub git repo (currently on\nthe \"workflow\" branch of https://github.com/seek4science/seek) and rebuild the\nimage locally, or overwrite the `/etc/nginx` dir on the WorkflowHub container\nwith a bind mount. For instance, suppose you have copied the contents of\n`/etc/nginx` from the WorkflowHub container to `/tmp/etc_nginx`. Also suppose\nour certificates are on `/tmp/certs`. Finally, we're going to map `lm.org` (the\nhostname in the self-signed certificates) to the physical host's (internal) IP\naddress (you can get it with `ifconfig` on Linux): suppose this is\n`192.168.1.167`. We're going to run WorkflowHub on a single Docker container,\nand put it on a network called `seek_default`.\n\n```\ndocker network create seek_default\ndocker run -d --network seek_default -p 3000:3000 \\\n  -v /tmp/etc_nginx:/etc/nginx:ro -v /tmp/certs:/nginx/certs:ro \\\n  --add-host lm.org:192.168.1.167 --name wfhub fairdom/seek:workflow\n```\n\nAlso add a `192.168.1.167 lm.org` entry to the physical host's `/etc/hosts`.\n",
-      "tree_sha": "8bf8d130ff763b67aec86b7ef1271f700444ff14",
+      "tree_sha": "138b4bdc550c456dc4da025eaa191ab3ae576bf8",
       "trust": "primary"
     },
     {
       "blob_sha": "4e275794c59642694d77328219c673d305d19975",
       "collector_version": "0.3.0",
-      "commit": "1f344ae33d7552381d11ae3c72fc76250b62043b",
+      "commit": "7ee54c5c748155ce8c429a18beed82fb5376c1f9",
       "content_sha256": "bb450fa60c523fdbc40943e6c3a139c10aa7d580e62f30687e5a97e3df599576",
       "path": "README.md",
       "raw_size": 2905,
@@ -159,7 +159,7 @@
       "source_id": "seek",
       "source_registry": "life-science-approved-github-sources",
       "text": "[![Build Status](https://github.com/seek4science/seek/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/seek4science/seek/actions/workflows/tests.yml)\n[![DOI](https://zenodo.org/badge/20803285.svg)](https://zenodo.org/badge/latestdoi/20803285)\n\n# FAIRDOM-SEEK\n\n## License\n\nCopyright © 2009-2026, University of Manchester and HITS gGmbH\n\n[BSD 3-clause](BSD-LICENSE)\n\n## About FAIRDOM-SEEK\n\nThe FAIRDOM-SEEK platform is a web-based resource for sharing heterogeneous scientific research datasets,models or simulations, processes and research outcomes. It preserves associations between them, along with information about the people and organisations involved.\nUnderpinning SEEK is the ISA infrastructure, a standard format for describing how individual experiments are aggregated into wider studies and investigations. Within SEEK, ISA has been extended and is configurable to allow the structure to be used outside of Biology.\n\nFAIRDOM-SEEK is incorporating semantic technology allowing sophisticated queries over the data, yet without getting in the way of your users.\n\nFor an example of FAIRDOM-SEEK please visit our [Demo](http://demo.seek4science.org/).\n\nTo see FAIRDOM-SEEK being used for real science, as part of [FAIRDOM](http://fair-dom.org) please visit [FAIRDOMHub](http://fairdomhub.org). Examples include: \n\n- [FAIRDOMHub](https://fairdomhub.org/)\n- [WorkflowHub](https://workflowhub.eu/)\n- [DataHub](https://datahub.elixir-belgium.org/)\n- [IBISBAKHub](https://hub.ibisba.eu/)\n- [NextSEEK](https://fair-dom.org/fairdom-in-use/nextseek)\n\nFor more information please visit: [SEEK for Science](http://www.seek4science.org/)\n\n## FAIRDOM\n\nFAIRDOM-SEEK is being developed and funded as part of the FAIRDOM initiative.\nFor more information please visit: [FAIRDOM](http://fair-dom.org).\n\n\n## Installation\n\nWe recommend installing FAIRDOM-SEEK on Debian or Ubuntu.\n\nTo install the latest release please visit:\n[SEEK install guide](http://docs.seek4science.org/tech/install)\n\nFor details about other distributions and installing on macOS please visit:\n[Other distributions guide](http://docs.seek4science.org/tech/other-distributions)\n\nThe documentation is available in its own repository: [seek-documentation](https://github.com/seek4science/seek-documentation).\n\n## Contacting Us\n\nFor details about how to contact us, to raise bugs or offer suggestion, please visit [Contacting Us](http://docs.seek4science.org/contacting_us)\n\n## Contributing to FAIRDOM-SEEK\n\nIn general :\n\n1. Fork it ( https://github.com/seek4science/seek/fork )\n2. Create your feature branch (`git checkout -b my-new-feature`)\n3. Commit your changes (`git commit -am 'Add some feature'`)\n4. Push to the branch (`git push origin my-new-feature`)\n5. Create a new Pull Request\n\nFor more details on how and what you can contribute to SEEK please visit [Contributing](http://docs.seek4science.org/contributing)\n",
-      "tree_sha": "8c376dcf732c8e7a256d7cff16e75edf4609fb82",
+      "tree_sha": "03190dae8771dda7772b4ebb43955ecce01bc085",
       "trust": "primary"
     },
     {
@@ -339,7 +339,7 @@
       "trust": "primary"
     }
   ],
-  "run_id": "2792f5b4296ac8de-787471b78dfe37c2",
+  "run_id": "936c9c987595196e-787471b78dfe37c2",
   "schema_version": "1.0.0",
   "sources": [
     {
@@ -348,12 +348,12 @@
       "source_id": "cwl-standard"
     },
     {
-      "commit": "7649406c11c5c04eebc5ca61926f5dbe30469c82",
+      "commit": "6a0e43a48ad2c0f3395cf7e1c8962d9318584916",
       "repository": "crs4/life_monitor",
       "source_id": "lifemonitor"
     },
     {
-      "commit": "1f344ae33d7552381d11ae3c72fc76250b62043b",
+      "commit": "7ee54c5c748155ce8c429a18beed82fb5376c1f9",
       "repository": "seek4science/seek",
       "source_id": "seek"
     },
@@ -464,6 +464,7 @@
           "matched_aliases": [
             "lifemonitor",
             "monitoring",
+            "status",
             "testing"
           ],
           "path": "README.md",

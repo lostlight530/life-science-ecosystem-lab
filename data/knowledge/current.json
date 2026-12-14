@@ -1,7 +1,7 @@
 {
-  "evidence_bundle_digest": "469b45ec678be458ddaed8f71d4caf51536ae1136755f72d0cac595ad1e754a6",
+  "evidence_bundle_digest": "24632e7e1081a09c833c06c71e83cecfb90cae5d6452d6cf36986623dcbfc2d0",
   "kind": "EXTRACTIVE_WORKFLOW_KNOWLEDGE_MAP",
-  "knowledge_digest": "daef2e7a8bce736381929a38c2a3bbe77091207a9fcdbd5edfcb172885a987d0",
+  "knowledge_digest": "0c325cbdae1d65c6cc54f69bb229750850deb3eb2bf0e6da615d0e0d6c09eefb",
   "knowledge_graph": {
     "edges": [
       {
@@ -65,16 +65,16 @@
         "to": "github:workflowhub-eu/about@5caaedbd2de25c177816ef5ec60de274340f8103:docs/registering_workflows/supported-workflow-types.md"
       },
       {
-        "evidence_sha256": "4449a4880e577aca474c11a615e66c8afc6bcd2daa8eaf7f2893f7cea99321ff",
+        "evidence_sha256": "0d23105c34ba3432fa71a4ec949b1c006852a8c534bf085481cc387fed9edf39",
         "from": "topic:workflow-monitoring",
         "relation": "SOURCE_MATCH",
-        "to": "github:crs4/life_monitor@7649406c11c5c04eebc5ca61926f5dbe30469c82:README.md"
+        "to": "github:crs4/life_monitor@6a0e43a48ad2c0f3395cf7e1c8962d9318584916:README.md"
       },
       {
         "evidence_sha256": "bb450fa60c523fdbc40943e6c3a139c10aa7d580e62f30687e5a97e3df599576",
         "from": "topic:workflow-monitoring",
         "relation": "SOURCE_MATCH",
-        "to": "github:seek4science/seek@1f344ae33d7552381d11ae3c72fc76250b62043b:README.md"
+        "to": "github:seek4science/seek@7ee54c5c748155ce8c429a18beed82fb5376c1f9:README.md"
       },
       {
         "evidence_sha256": "4a4ebe83c8cb0f1d520680912a3f3099c1942f9781a8e02c5cc8dba6280ceb68",
@@ -89,16 +89,16 @@
         "to": "github:common-workflow-language/cwl-v1.2@f049263fc4e4d40f13c606ed932f10dcf2154b63:README.md"
       },
       {
-        "evidence_sha256": "4449a4880e577aca474c11a615e66c8afc6bcd2daa8eaf7f2893f7cea99321ff",
+        "evidence_sha256": "0d23105c34ba3432fa71a4ec949b1c006852a8c534bf085481cc387fed9edf39",
         "from": "topic:workflow-registration",
         "relation": "SOURCE_MATCH",
-        "to": "github:crs4/life_monitor@7649406c11c5c04eebc5ca61926f5dbe30469c82:README.md"
+        "to": "github:crs4/life_monitor@6a0e43a48ad2c0f3395cf7e1c8962d9318584916:README.md"
       },
       {
         "evidence_sha256": "3a65eaaef45a4b4e7cbe41483f34c0600b0df55278c293d624ebb6f480acdd0e",
         "from": "topic:workflow-registration",
         "relation": "SOURCE_MATCH",
-        "to": "github:crs4/life_monitor@7649406c11c5c04eebc5ca61926f5dbe30469c82:docs/wfhub-setup-notes.md"
+        "to": "github:crs4/life_monitor@6a0e43a48ad2c0f3395cf7e1c8962d9318584916:docs/wfhub-setup-notes.md"
       },
       {
         "evidence_sha256": "9e6e0a75f802dbc7649bd26c44aa1a4a60dfcd1dba932818e45b6fa4b6650da8",
@@ -169,17 +169,17 @@
         "repository": "common-workflow-language/cwl-v1.2"
       },
       {
-        "id": "github:crs4/life_monitor@7649406c11c5c04eebc5ca61926f5dbe30469c82:README.md",
+        "id": "github:crs4/life_monitor@6a0e43a48ad2c0f3395cf7e1c8962d9318584916:README.md",
         "kind": "source-document",
         "repository": "crs4/life_monitor"
       },
       {
-        "id": "github:crs4/life_monitor@7649406c11c5c04eebc5ca61926f5dbe30469c82:docs/wfhub-setup-notes.md",
+        "id": "github:crs4/life_monitor@6a0e43a48ad2c0f3395cf7e1c8962d9318584916:docs/wfhub-setup-notes.md",
         "kind": "source-document",
         "repository": "crs4/life_monitor"
       },
       {
-        "id": "github:seek4science/seek@1f344ae33d7552381d11ae3c72fc76250b62043b:README.md",
+        "id": "github:seek4science/seek@7ee54c5c748155ce8c429a18beed82fb5376c1f9:README.md",
         "kind": "source-document",
         "repository": "seek4science/seek"
       },
@@ -397,21 +397,22 @@
       "fragment_count": 3,
       "fragments": [
         {
-          "commit": "7649406c11c5c04eebc5ca61926f5dbe30469c82",
-          "content_sha256": "4449a4880e577aca474c11a615e66c8afc6bcd2daa8eaf7f2893f7cea99321ff",
+          "commit": "6a0e43a48ad2c0f3395cf7e1c8962d9318584916",
+          "content_sha256": "0d23105c34ba3432fa71a4ec949b1c006852a8c534bf085481cc387fed9edf39",
           "excerpt": "LifeMonitor is a testing and monitoring service for computational workflows.",
           "matched_aliases": [
             "lifemonitor",
             "monitoring",
+            "status",
             "testing"
           ],
           "path": "README.md",
           "repository": "crs4/life_monitor",
           "source_id": "lifemonitor",
-          "url": "https://github.com/crs4/life_monitor/blob/7649406c11c5c04eebc5ca61926f5dbe30469c82/README.md"
+          "url": "https://github.com/crs4/life_monitor/blob/6a0e43a48ad2c0f3395cf7e1c8962d9318584916/README.md"
         },
         {
-          "commit": "1f344ae33d7552381d11ae3c72fc76250b62043b",
+          "commit": "7ee54c5c748155ce8c429a18beed82fb5376c1f9",
           "content_sha256": "bb450fa60c523fdbc40943e6c3a139c10aa7d580e62f30687e5a97e3df599576",
           "excerpt": "[![Build Status](https://github.com/seek4science/seek/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/seek4science/seek/actions/workflows/tests.yml) [![DOI](https://zenodo.org/badge/20803285.svg)](https://zenodo.org/badge/latestdoi/20803285)",
           "matched_aliases": [
@@ -420,7 +421,7 @@
           "path": "README.md",
           "repository": "seek4science/seek",
           "source_id": "seek",
-          "url": "https://github.com/seek4science/seek/blob/1f344ae33d7552381d11ae3c72fc76250b62043b/README.md"
+          "url": "https://github.com/seek4science/seek/blob/7ee54c5c748155ce8c429a18beed82fb5376c1f9/README.md"
         },
         {
           "commit": "5caaedbd2de25c177816ef5ec60de274340f8103",
@@ -456,8 +457,8 @@
           "url": "https://github.com/common-workflow-language/cwl-v1.2/blob/f049263fc4e4d40f13c606ed932f10dcf2154b63/README.md"
         },
         {
-          "commit": "7649406c11c5c04eebc5ca61926f5dbe30469c82",
-          "content_sha256": "4449a4880e577aca474c11a615e66c8afc6bcd2daa8eaf7f2893f7cea99321ff",
+          "commit": "6a0e43a48ad2c0f3395cf7e1c8962d9318584916",
+          "content_sha256": "0d23105c34ba3432fa71a4ec949b1c006852a8c534bf085481cc387fed9edf39",
           "excerpt": "[![main workflow](https://github.com/crs4/life_monitor/actions/workflows/main.yaml/badge.svg)](https://github.com/crs4/life_monitor/actions/workflows/main.yaml) [![docs workflow](https://github.com/crs4/life_monitor/actions/workflows/docs.yaml/badge.svg)](https://github.com/crs4/life_monitor/actions/workflows/docs.yaml)",
           "matched_aliases": [
             "registry",
@@ -466,10 +467,10 @@
           "path": "README.md",
           "repository": "crs4/life_monitor",
           "source_id": "lifemonitor",
-          "url": "https://github.com/crs4/life_monitor/blob/7649406c11c5c04eebc5ca61926f5dbe30469c82/README.md"
+          "url": "https://github.com/crs4/life_monitor/blob/6a0e43a48ad2c0f3395cf7e1c8962d9318584916/README.md"
         },
         {
-          "commit": "7649406c11c5c04eebc5ca61926f5dbe30469c82",
+          "commit": "6a0e43a48ad2c0f3395cf7e1c8962d9318584916",
           "content_sha256": "3a65eaaef45a4b4e7cbe41483f34c0600b0df55278c293d624ebb6f480acdd0e",
           "excerpt": "You can change `docker/nginx.conf` on the WorkflowHub git repo (currently on the \"workflow\" branch of https://github.com/seek4science/seek) and rebuild the image locally, or overwrite the `/etc/nginx` dir on the WorkflowHub container with a bind mount.",
           "matched_aliases": [
@@ -478,7 +479,7 @@
           "path": "docs/wfhub-setup-notes.md",
           "repository": "crs4/life_monitor",
           "source_id": "lifemonitor",
-          "url": "https://github.com/crs4/life_monitor/blob/7649406c11c5c04eebc5ca61926f5dbe30469c82/docs/wfhub-setup-notes.md"
+          "url": "https://github.com/crs4/life_monitor/blob/6a0e43a48ad2c0f3395cf7e1c8962d9318584916/docs/wfhub-setup-notes.md"
         },
         {
           "commit": "5caaedbd2de25c177816ef5ec60de274340f8103",
