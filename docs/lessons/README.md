@@ -40,6 +40,8 @@ All dated lesson texts remain on their original paths. Categories index transfer
 - [2026-12-06-independent-execution-scope-and-reference-labels](2026-12-06-independent-execution-scope-and-reference-labels.md)
 - [2026-12-10-maintainer-run-cleanup-and-concurrent-review](2026-12-10-maintainer-run-cleanup-and-concurrent-review.md)
 
+- [2026-12-15-upstream-content-and-knowledge-propagation](2026-12-15-upstream-content-and-knowledge-propagation.md)
+
 ## Failure analysis and reusable repair methods
 
 - [2026-10-30-error-detection-and-audit](2026-10-30-error-detection-and-audit.md)
