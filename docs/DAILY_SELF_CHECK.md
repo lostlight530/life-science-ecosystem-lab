@@ -149,3 +149,68 @@ GitHub Run, attempt-1 Job and Artifact metadata read at 06:31 UTC on December 16
 | Accepted knowledge Continuity | [49684039760](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/49684039760) · 2026-12-16 00:30:38Z (12-16 08:30:38) | [Verify Job](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/49684039760/job/153040598275) succeeded | [16946993747](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/49684039760/artifacts/16946993747) |
 
 All three Artifact records were visible and unexpired; their ZIP bytes were not independently recomputed. Continuity checks existing accepted state; the latest stored [APPLIED receipt](../data/receipts/gh-49374686652-1.json) still belongs to the December 14 logical date. No December 16 production acceptance, individual institutional probe result or scheduler delay cause is inferred from these receipts
+
+### December 16 later-run readback / 12 月 16 日晚间运行回读
+
+Read separately on December 17 through `2026-12-17T05:37:07.717Z` UTC (13:37 Beijing). The earlier December 16 cutoff above is unchanged. The two later executions below were created on December 16 Shanghai time, not December 17. Both used [main `a73c6c9`](https://github.com/lostlight530/life-science-ecosystem-lab/commit/a73c6c9bb56260b0b4007e9d2292c3298a3530ab), tree `e00d895c6faad019eed598af312ca9d6b2e92784`
+
+| Scheduled execution | Creation UTC / Shanghai | Attempt 1 | Recovered ZIP |
+|---|---|---|---|
+| [Daily 49801175807](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/49801175807) | 12:53:15Z / 20:53:15 | [Institutional 153433434273](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/49801175807/job/153433434273) and [Project 153433435494](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/49801175807/job/153433435494), success | [17000998402](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/49801175807/artifacts/17000998402), [17001755242](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/49801175807/artifacts/17001755242) |
+| [Continuity 49832991689](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/49832991689) | 15:28:03Z / 23:28:03 | [Verify 153545736705](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/49832991689/job/153545736705), success | [17016571312](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/49832991689/artifacts/17016571312) |
+
+The three retrieved ZIPs matched GitHub's SHA-256 metadata. The project report binds the scheduled Run/Attempt to the tested head: 11/11 checks passed, with zero blocking or advisory execution failures. All 63 reported file digests and byte lengths recomputed against pinned Git objects. The nested ecosystem preflight separately returned `REVIEW_REQUIRED`. The institutional receipt contains LS Login 301, WorkflowHub and FAIRDOMHub 200, OpenEBench and bio.tools 206, and LifeMonitor `INCONCLUSIVE_NETWORK` (URLError, no HTTP status observed). A successful job does not establish infrastructure registration or prove an outage
+
+Accepted-state, knowledge and graph checks passed locally (17 entities, 26 relations, 10 events). Both native Knowledge Quality payloads and the local replay were byte-identical, binding the retained knowledge digest `0c325cbdae1d65c6cc54f69bb229750850deb3eb2bf0e6da615d0e0d6c09eefb`, with 26 fragments and 3 topics. Local repository, Framework and Research Workflows suites passed 354, 39 and 5 tests respectively. This is structural replay on one pinned state, not a new scientific result, an independent organization review, or evidence that every native workflow ran
+
+At the readback cutoff the schedule-filtered list for creation since December 17 00:00 Shanghai (December 16 16:00 UTC) was empty. This means `NOT_OBSERVED` in that window, not failed, skipped, or never executed. No new native Knowledge acceptance was observed; the latest stored APPLIED receipt remains [gh-49374686652-1](../data/receipts/gh-49374686652-1.json), logical date December 14. The late executions are additional run receipts, not additional logical-day acceptances. No workflow was dispatched and no production data, registry or scheduler was modified
+
+### December 17 — repository-lifetime schedule census and cause boundary / 建仓至今调度对账与归因边界
+
+The repository was created on October 16 at 10:35:54 UTC (18:35:54 Shanghai); the [initial commit](https://github.com/lostlight530/life-science-ecosystem-lab/commit/00009a38bc136a7c245270770b005e4e102a870d) followed two seconds later. The table separates the first cron-bearing revision on main from the earliest GitHub-visible scheduled Run. All dates and times in this table are Asia/Shanghai
+
+| Workflow | Earliest cron-bearing revision | First visible scheduled Run | Visible scheduled successes |
+|---|---|---|---:|
+| Knowledge | Oct 17 01:23:25 · [4da98fac](https://github.com/lostlight530/life-science-ecosystem-lab/commit/4da98face909e7218c42ff6f5ef35782a4165e15) | Oct 19 17:03:15 · [39227185707](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/39227185707) | 9 |
+| Continuity | Oct 17 11:35:43 · [2a028cff](https://github.com/lostlight530/life-science-ecosystem-lab/commit/2a028cff4409a5a43f0ce1b00e5388be3ae833c1) | Oct 17 16:38:07 · [39018100269](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/39018100269) | 60 |
+| Daily Self-check | Oct 17 13:46:01 · [ba1bb10a](https://github.com/lostlight530/life-science-ecosystem-lab/commit/ba1bb10a56626d0d9318925311a2183b9053dbc7) | Oct 18 14:36:06 · [39104619997](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/39104619997) | 59 |
+| Bio QA | Oct 17 11:59:12 · [38ce35f9](https://github.com/lostlight530/life-science-ecosystem-lab/commit/38ce35f97431f6de78212a3440e7fee7d2d216f5) | Oct 23 15:33:21 · [39918537642](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/39918537642) | 8 |
+
+The GitHub API scheduled-run census ([page 1](https://api.github.com/repos/lostlight530/life-science-ecosystem-lab/actions/runs?event=schedule&per_page=100&page=1), [page 2](https://api.github.com/repos/lostlight530/life-science-ecosystem-lab/actions/runs?event=schedule&per_page=100&page=2)) returned 100 + 36 visible Run IDs and 136 successful conclusions. Grouping by Shanghai creation date since each first visible Run, through Dec 17: Daily has no visible Run on Dec 1, 11, 14 or 17 and two on Dec 13 and 16; Continuity has no visible Run on Dec 1, 9 or 17 and two on Dec 16. These are creation-date buckets, not intended cron slots, retry counts or production acceptances. Before the schedule was defined the corresponding cadence is not applicable
+
+**Dec 17 cutoff:** At approximately 05:42:17 UTC (13:42 Beijing), Daily and Continuity were active. Their configured points were 01:41Z and 04:17Z (09:41 and 12:17 Beijing). The visible scheduled-run query since 16:00Z on Dec 16 (midnight Shanghai) was empty. This is `NOT_OBSERVED` as of the cutoff, not a measured queue delay or a failed Job. The late Dec 16 receipts remain successful observations in their original buckets
+
+**Provider-side hypothesis — UNRESOLVED:** With both workflows still active and their definitions unchanged across the latest inspected documentation-only delta, a provider-side schedule or run-list delay is plausible. This is not a measured probability. [GitHub's schedule documentation](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule) describes schedule delay or dropped queued jobs under high load in general; it does not identify this repository or date. The nearest relevant [GitHub Status incident](https://www.githubstatus.com/incidents/d3qyz0m9fr1n) concerned Docker downloads on Actions runners from Dec 16 21:05 to 21:48 UTC (Dec 17 05:05–05:48 Beijing). Its published window ended before both configured points and does not establish a matching scheduler outage. Historical retention or incomplete visibility cannot be ruled out; there is no evidence of a repository job failure for a Run that has not been seen
+
+Evidence needed to advance attribution: a GitHub receipt or support confirmation tying the exact workflow and expected occurrence to a Run, or a matching incident with scheduler scope and comparable uncoupled controls. If a Run appears later, append its actual creation time, event, attempt and conclusion without overwriting this cutoff. A late record alone does not establish which configured occurrence generated it
+
+中文：先记录工作流何时入仓、何时首次出现回执，再把配置点与实际创建时刻分别登记；12 月 17 日截至 13:42 两个日任务未见新回执，平台侧延后或可见性问题是候选解释，不是已证实根因；官方 Docker 事件的时段和故障环节与本次待核项不匹配；保留原观察、失败边界与生产接受日期，不补跑、不改调度或正式数据
+
+### December 17 — inferred historical slot alignment / 历史计划时点推定配对
+
+Separate inference, not a revision of the creation-date census above. Re-read the two scheduled-run pages on December 17 around 05:45 UTC; 136 visible rows, unchanged in size. Reviewed the cron-bearing revisions on main: the Daily and Continuity definitions retain 01:41 UTC and 04:17 UTC respectively. The start date is the first nominal slot after the corresponding initial definition (Daily Oct 18, Continuity Oct 17); stop after the Dec 16 nominal slot. Dec 17 remains a separate open observation window
+
+**Rule:** For each visible Run of the same workflow, assign it provisionally to the most recent configured slot no later than `created_at`; equivalently, subtract the configured UTC minutes after midnight, floor to a UTC day, and add the minutes back. This assumes the Run is from a slot in the previous 24 hours. It does not assert that the scheduler intended that occurrence. Keep original UTC timestamps, convert creation and slot separately to Shanghai time, report collisions as ambiguous, and never assign a Run from another workflow. Elapsed differences below are conditional on that pairing, not measured queue latency
+
+| Workflow | Nominal Shanghai slots through Dec 16 | Visible Runs | Distinct inferred slots | Collisions | No inferred counterpart under this rule |
+|---|---:|---:|---:|---:|---|
+| Daily | 60 | 59 | 59 | 0 | Dec 3 |
+| Continuity | 61 | 60 | 60 | 0 | Dec 3 |
+
+Examples cover every historical creation-day gap reported above, plus the Dec 16 duplicate-bucket check. All times below are Shanghai time
+
+| Workflow | Candidate configured slot | Actual visible Run and creation | Difference if paired |
+|---|---|---|---:|
+| Daily | 12-01 09:41 | [46710652933](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/46710652933) · 12-02 02:05:19 | 16:24:19 |
+| Continuity | 12-01 12:17 | [46763562484](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/46763562484) · 12-02 06:48:23 | 18:31:23 |
+| Continuity | 12-09 12:17 | [48368467605](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/48368467605) · 12-10 02:00:03 | 13:43:03 |
+| Daily | 12-11 09:41 | [48832919354](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/48832919354) · 12-12 01:08:40 | 15:27:40 |
+| Daily | 12-14 09:41 | [49333817694](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/49333817694) · 12-15 00:22:13 | 14:41:13 |
+| Daily | 12-15 09:41 | [49644860804](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/49644860804) · 12-16 04:53:30 | 19:12:30 |
+| Continuity | 12-15 12:17 | [49684039760](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/49684039760) · 12-16 08:30:38 | 20:13:38 |
+
+The later Dec 16 Runs remain candidates for Dec 16 at 09:41 and 12:17, while the two earlier Dec 16 Runs fall before the same-day slots and are candidates for Dec 15. This explains the apparent double creation-date buckets under the rule; it does not add or erase any GitHub Run
+
+**Sensitivity and provider evidence:** if a Run were over 24 hours late, the same observations allow other pairings. The first Dec 4 Daily and Continuity Runs could instead follow Dec 3's nominal slots by 24:51:26 and 25:03:14, respectively, leaving different later slots unmatched. We did not impute those alternatives. [GitHub's Dec 2 incident](https://www.githubstatus.com/incidents/121bhnw0ptrb) reports Actions startup delay or loss from roughly Dec 2 16:00 to 19:42 UTC (Dec 3 00:00–03:42 Beijing); it precedes both Dec 3 nominal slots, and no affected-run or scheduler receipt connects this repository to it. Platform delay remains plausible; membership, actual queue latency and the historical cause remain **UNRESOLVED**
+
+中文：按创建日空缺和按配置时点推定的空缺是两张账。最邻近时点模型下，Daily 与 Continuity 都有 12 月 3 日候选残差；如果允许超过 24 小时，缺口可能移到别的日期。因此不把它写成「12 月 3 日漏跑」，也不把官方事件当成单仓根因
