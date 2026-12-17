@@ -17,3 +17,13 @@ Parent process success, embedded semantic verdict, outer archive digest, member 
 Retain exact artifact and member identities and the digest contract, recompute from recovered bytes and mutate a temporary copy. Read the inner advisory status separately. Candidate binding and biological validity are separate from structural PASS; do not count identical reports as new findings.
 
 **Disposition:** evidence-backed engineering lesson; no new scientific claim, native acceptance, external certification, release or production permission. Public source IDs and bounded diagnostics only.
+
+## December 16 follow-up — compare untouched members before normalizing
+
+**Evidence date:** December 16 evening Asia/Shanghai; read back December 17 at the pinned source revision, as recorded in the [Daily and Continuity follow-up](https://github.com/lostlight530/life-science-ecosystem-lab/blob/04d4991052ef4f31c8b4616385a9c0c5a72ce671/docs/DAILY_SELF_CHECK.md#december-16-later-run-readback--12-月-16-日晚间运行回读). The Daily project Artifact [17001755242](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/49801175807/artifacts/17001755242) and Continuity Artifact [17016571312](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/49832991689/artifacts/17016571312) have different archive digests but share identical untouched `knowledge-quality.json` bytes. The local replay at the pinned input produced those same member bytes
+
+**Reusable rule:** distinguish archive identity, raw member identity and parsed meaning. Compare raw bytes before normalization; identical members across jobs support continuity of a specific output, not independent source acquisition or overall job equivalence. Keep the nested ecosystem `REVIEW_REQUIRED` separate from the green parent job
+
+**Negative control:** sorting JSON keys and compacting one recovered member in memory preserved its parsed values but changed its SHA-256. Semantic equality does not pass a raw-byte custody check; the reformatted copy was not uploaded or counted as native output
+
+中文：先核 ZIP 和未改动成员，再比较解析结果；反例中重排 JSON 后字段和值相同，原始摘要却不同；跨作业输出一致支持连续性，不增加独立证据数

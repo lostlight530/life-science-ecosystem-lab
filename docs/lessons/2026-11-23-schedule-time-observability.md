@@ -23,3 +23,13 @@ GitHub [official troubleshooting documentation](https://docs.github.com/en/actio
 - GitHub protections, approval policy, external platforms, source registries, active Workflow schedules and formally accepted `data/` remain unchanged.
 
 **Disposition:** `CLOCK_DRIFT_OBSERVED / SCHEDULER_CAUSE_UNKNOWN / NATIVE_JOBS_SUCCESS / ACCEPTED_DATA_UNCHANGED / MONITORING_REPLAYABLE / NOT_SCIENTIFIC_ACCEPTANCE`. This lesson introduces no new native task, provider commitment, scheduling SLA, approval or external certification.
+
+## December 17 follow-up — a missing slot can move when assumptions change
+
+**Evidence date:** December 17 Asia/Shanghai; see the [repository-lifetime census and inferred alignment](https://github.com/lostlight530/life-science-ecosystem-lab/blob/04d4991052ef4f31c8b4616385a9c0c5a72ce671/docs/DAILY_SELF_CHECK.md#december-17--inferred-historical-slot-alignment--历史计划时点推定配对). The original same-UTC-day clock statistic remains a historical measurement rule; this follow-up uses the observed creation timestamps to test possible slot assignments
+
+**Replay:** For each workflow, order the visible Runs and configured slots from the first applicable nominal date through December 16. In turn, omit one slot, pair the remaining slots with Runs in order without reuse, and reject any pairing with a negative difference or one reaching the assumed upper bound. With an exclusive 24-hour bound, both workflows admit only December 3 as the unmatched slot. With a 30-hour bound, December 3 and 4 are each feasible for both. This tests sensitivity, not a measured distribution of scheduler latency
+
+**Reusable rule:** preserve raw Run timestamps. Report the pairing rule, admissible alternatives and causal limits separately. If a plausible alternative shifts the gap, report one unmatched slot under the model, not a proven missed date. Incident timing and scope are separate evidence; a nearby incident does not establish scheduler attribution
+
+中文：同一批回执把上界由 24 小时放宽到 30 小时，缺口从仅 12 月 3 日变成 3 日或 4 日均可能；保存原始时间与假设，不把模型敏感的日期写成历史事实
