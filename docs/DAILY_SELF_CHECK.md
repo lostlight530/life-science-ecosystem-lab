@@ -185,3 +185,32 @@ The GitHub API scheduled-run census ([page 1](https://api.github.com/repos/lostl
 Evidence needed to advance attribution: a GitHub receipt or support confirmation tying the exact workflow and expected occurrence to a Run, or a matching incident with scheduler scope and comparable uncoupled controls. If a Run appears later, append its actual creation time, event, attempt and conclusion without overwriting this cutoff. A late record alone does not establish which configured occurrence generated it
 
 中文：先记录工作流何时入仓、何时首次出现回执，再把配置点与实际创建时刻分别登记；12 月 17 日截至 13:42 两个日任务未见新回执，平台侧延后或可见性问题是候选解释，不是已证实根因；官方 Docker 事件的时段和故障环节与本次待核项不匹配；保留原观察、失败边界与生产接受日期，不补跑、不改调度或正式数据
+
+### December 17 — inferred historical slot alignment / 历史计划时点推定配对
+
+Separate inference, not a revision of the creation-date census above. Re-read the two scheduled-run pages on December 17 around 05:45 UTC; 136 visible rows, unchanged in size. Reviewed the cron-bearing revisions on main: the Daily and Continuity definitions retain 01:41 UTC and 04:17 UTC respectively. The start date is the first nominal slot after the corresponding initial definition (Daily Oct 18, Continuity Oct 17); stop after the Dec 16 nominal slot. Dec 17 remains a separate open observation window
+
+**Rule:** For each visible Run of the same workflow, assign it provisionally to the most recent configured slot no later than `created_at`; equivalently, subtract the configured UTC minutes after midnight, floor to a UTC day, and add the minutes back. This assumes the Run is from a slot in the previous 24 hours. It does not assert that the scheduler intended that occurrence. Keep original UTC timestamps, convert creation and slot separately to Shanghai time, report collisions as ambiguous, and never assign a Run from another workflow. Elapsed differences below are conditional on that pairing, not measured queue latency
+
+| Workflow | Nominal Shanghai slots through Dec 16 | Visible Runs | Distinct inferred slots | Collisions | No inferred counterpart under this rule |
+|---|---:|---:|---:|---:|---|
+| Daily | 60 | 59 | 59 | 0 | Dec 3 |
+| Continuity | 61 | 60 | 60 | 0 | Dec 3 |
+
+Examples cover every historical creation-day gap reported above, plus the Dec 16 duplicate-bucket check. All times below are Shanghai time
+
+| Workflow | Candidate configured slot | Actual visible Run and creation | Difference if paired |
+|---|---|---|---:|
+| Daily | 12-01 09:41 | [46710652933](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/46710652933) · 12-02 02:05:19 | 16:24:19 |
+| Continuity | 12-01 12:17 | [46763562484](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/46763562484) · 12-02 06:48:23 | 18:31:23 |
+| Continuity | 12-09 12:17 | [48368467605](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/48368467605) · 12-10 02:00:03 | 13:43:03 |
+| Daily | 12-11 09:41 | [48832919354](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/48832919354) · 12-12 01:08:40 | 15:27:40 |
+| Daily | 12-14 09:41 | [49333817694](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/49333817694) · 12-15 00:22:13 | 14:41:13 |
+| Daily | 12-15 09:41 | [49644860804](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/49644860804) · 12-16 04:53:30 | 19:12:30 |
+| Continuity | 12-15 12:17 | [49684039760](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/49684039760) · 12-16 08:30:38 | 20:13:38 |
+
+The later Dec 16 Runs remain candidates for Dec 16 at 09:41 and 12:17, while the two earlier Dec 16 Runs fall before the same-day slots and are candidates for Dec 15. This explains the apparent double creation-date buckets under the rule; it does not add or erase any GitHub Run
+
+**Sensitivity and provider evidence:** if a Run were over 24 hours late, the same observations allow other pairings. The first Dec 4 Daily and Continuity Runs could instead follow Dec 3's nominal slots by 24:51:26 and 25:03:14, respectively, leaving different later slots unmatched. We did not impute those alternatives. [GitHub's Dec 2 incident](https://www.githubstatus.com/incidents/121bhnw0ptrb) reports Actions startup delay or loss from roughly Dec 2 16:00 to 19:42 UTC (Dec 3 00:00–03:42 Beijing); it precedes both Dec 3 nominal slots, and no affected-run or scheduler receipt connects this repository to it. Platform delay remains plausible; membership, actual queue latency and the historical cause remain **UNRESOLVED**
+
+中文：按创建日空缺和按配置时点推定的空缺是两张账。最邻近时点模型下，Daily 与 Continuity 都有 12 月 3 日候选残差；如果允许超过 24 小时，缺口可能移到别的日期。因此不把它写成「12 月 3 日漏跑」，也不把官方事件当成单仓根因
