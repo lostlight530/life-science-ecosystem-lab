@@ -238,3 +238,17 @@ At `2026-12-18T03:20:42.470Z` UTC (11:20:42 Shanghai), the [visible scheduled Ac
 | Knowledge | Mon Dec 21 11:23 | `NOT_DUE` |
 
 只做调度回执观测；未见回执不意味着漏跑或运行失败。未触发任务、复验产物或更改生产数据；迟到、列表可见性及平台丢弃仍需分别举证
+
+### December 18 — scheduled receipts observed after the morning checkpoint
+
+A separate [scheduled Actions census](https://api.github.com/repos/lostlight530/life-science-ecosystem-lab/actions/runs?event=schedule&per_page=100&page=1) read at approximately `2026-12-18T11:30Z` (19:30 Shanghai) returned 141 distinct Run IDs across two pages, all with a successful conclusion: 61 Daily, 62 Continuity, 9 Bio QA and 9 Knowledge. This is three additional visible receipts compared with the morning checkpoint, which is retained as observed at its original cutoff
+
+All three later receipts report event `schedule`, attempt 1 and the same [main commit](https://github.com/lostlight530/life-science-ecosystem-lab/commit/ade5bedb4911927e18986cf863cc620d605531de), tree `bb37c142cb212a3800b7e3c7bc45b1907f7b3bce`
+
+| Workflow | Run | Run creation, UTC / Shanghai | Successful Jobs | Listed Artifact metadata |
+| --- | --- | --- | --- | --- |
+| Daily Self-check | [50246225199](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/50246225199) | 07:12:45Z / 15:12:45 | [154970419059](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/50246225199/job/154970419059), [154970419302](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/50246225199/job/154970419302) | [17203959195](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/50246225199/artifacts/17203959195), [17204278488](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/50246225199/artifacts/17204278488) |
+| Bio QA | [50255270808](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/50255270808) | 08:16:33Z / 16:16:33 | [155000150469](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/50255270808/job/155000150469), [155000150895](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/50255270808/job/155000150895) | [17208242480](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/50255270808/artifacts/17208242480), [17208675922](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/50255270808/artifacts/17208675922) |
+| Continuity | [50277822445](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/50277822445) | 10:38:08Z / 18:38:08 | [155076143748](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/50277822445/job/155076143748) | [17218870238](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/50277822445/artifacts/17218870238) |
+
+The five Jobs and their 43 listed steps concluded successfully. Artifact presence and expiry status were read from provider metadata; ZIP bytes and payload digests were not independently checked. The latest Knowledge run remained [49374686652](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/49374686652). The later receipts are observations, not a new production acceptance, a scheduler delay attribution or evidence of the cause of prior gaps
