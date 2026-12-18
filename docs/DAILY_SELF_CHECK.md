@@ -214,3 +214,13 @@ The later Dec 16 Runs remain candidates for Dec 16 at 09:41 and 12:17, while the
 **Sensitivity and provider evidence:** if a Run were over 24 hours late, the same observations allow other pairings. The first Dec 4 Daily and Continuity Runs could instead follow Dec 3's nominal slots by 24:51:26 and 25:03:14, respectively, leaving different later slots unmatched. We did not impute those alternatives. [GitHub's Dec 2 incident](https://www.githubstatus.com/incidents/121bhnw0ptrb) reports Actions startup delay or loss from roughly Dec 2 16:00 to 19:42 UTC (Dec 3 00:00–03:42 Beijing); it precedes both Dec 3 nominal slots, and no affected-run or scheduler receipt connects this repository to it. Platform delay remains plausible; membership, actual queue latency and the historical cause remain **UNRESOLVED**
 
 中文：按创建日空缺和按配置时点推定的空缺是两张账。最邻近时点模型下，Daily 与 Continuity 都有 12 月 3 日候选残差；如果允许超过 24 小时，缺口可能移到别的日期。因此不把它写成「12 月 3 日漏跑」，也不把官方事件当成单仓根因
+
+
+### December 17 — scheduled receipts found after the original cutoff
+
+The original Dec 17 13:42 Shanghai `NOT_OBSERVED` snapshot above remains unchanged. A Dec 18 readback found two later visible successful scheduled runs on main `59a8d1e01a037f720c91bbba24fa0cb745e38713`; all timestamps below are UTC
+
+- Daily [run 50003649030](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/50003649030), attempt 1, created `2026-12-17T07:46:02Z`, GitHub run start `2026-12-17T07:46:02Z`; successful Jobs `154135709489`, `154135709770`; artifact metadata `17093205003` (`2026-12-17T07:46:27Z`), `17092511466` (`2026-12-17T07:46:34Z`)
+- Continuity [run 50037713737](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/50037713737), attempt 1, created `2026-12-17T11:02:37Z`, GitHub run start `2026-12-17T11:02:37Z`; successful Jobs `154251540561`; artifact metadata `17106258676` (`2026-12-17T11:02:49Z`)
+
+These receipts establish workflow, Job and artifact metadata—not which nominal slot produced a run, queue latency, artifact-byte replay, or production acceptance. No schedule or production asset was changed
