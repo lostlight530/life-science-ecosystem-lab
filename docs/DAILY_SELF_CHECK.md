@@ -224,3 +224,17 @@ The original Dec 17 13:42 Shanghai `NOT_OBSERVED` snapshot above remains unchang
 - Continuity [run 50037713737](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/50037713737), attempt 1, created `2026-12-17T11:02:37Z`, GitHub run start `2026-12-17T11:02:37Z`; successful Jobs `154251540561`; artifact metadata `17106258676` (`2026-12-17T11:02:49Z`)
 
 These receipts establish workflow, Job and artifact metadata—not which nominal slot produced a run, queue latency, artifact-byte replay, or production acceptance. No schedule or production asset was changed
+
+
+### December 18 — scheduled receipt checkpoint / 12 月 18 日计划回执截面
+
+At `2026-12-18T03:20:42.470Z` UTC (11:20:42 Shanghai), the [visible scheduled Actions API](https://api.github.com/repos/lostlight530/life-science-ecosystem-lab/actions/runs?event=schedule&per_page=100&page=1) reported 138 runs. The newest 100 visible rows contained no Dec 18 creation. Latest overall [run 50037713737](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/50037713737), `2026-12-17T11:02:37Z`, `success`; latest Bio QA in this page [run 48844566561](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/48844566561), `2026-12-11T18:11:34Z`, `success`; latest Knowledge in this page [run 49374686652](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/49374686652), `2026-12-14T19:36:52Z`, `success`
+
+| Workflow | Nominal Shanghai slot | State at this readback |
+| --- | --- | --- |
+| Daily | Fri Dec 18 09:41 | Due, `NOT_OBSERVED` |
+| Bio QA | Fri Dec 18 10:19 | Due, `NOT_OBSERVED` |
+| Continuity | Fri Dec 18 12:17 | `NOT_DUE` |
+| Knowledge | Mon Dec 21 11:23 | `NOT_DUE` |
+
+只做调度回执观测；未见回执不意味着漏跑或运行失败。未触发任务、复验产物或更改生产数据；迟到、列表可见性及平台丢弃仍需分别举证
