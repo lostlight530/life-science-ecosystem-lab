@@ -55,6 +55,35 @@ All dated lesson texts remain on their original paths. Categories index transfer
 
 - [2026-12-14-pdb-residue-identity-before-aggregation](2026-12-14-pdb-residue-identity-before-aggregation.md)
 
+## Runtime and acceptance triage · December 17–20 / 运行与接收判读
+
+Ask which layer the evidence answers before opening an incident or asking for a new receipt
+
+| Situation / 情形 | Next check / 下一步 | Do not infer / 不推出 |
+| --- | --- | --- |
+| Configured slot is past, but no Run is visible / 已到配置时点，列表尚无 Run | Keep `NOT_OBSERVED` at the original cutoff; log a later visible Run separately, with its actual creation time and attempt / 保留原截点，迟见的 Run 另记实际创建时间和尝试 | Missed schedule, failure or measured queue delay / 漏跑、失败或已测得排队时间 |
+| Run passed; artifact or nested verdict matters / Run 成功，仍需核对产物或内层结果 | Verify artifact bytes if recoverable; read the scoped nested verdict separately, including `REVIEW_REQUIRED` / 能取到原始产物就核对字节，并独立读内层结论 | Every check passed, or external acceptance / 每一项通过、外部机构认可 |
+| Continuity passed or guarded apply returns `NO_MEANINGFUL_DELTA` / 连续性通过或已明确无实质变化 | Read back the retained accepted state; for an explicit no-delta outcome, do not look for a new per-run receipt / 回读已接受状态；明确无变化时不要求新回执 | A new acceptance, or failure just because no new receipt exists / 新接收，或仅因没有新回执判失败 |
+| Guarded apply returns `APPLIED` / 明确已应用 | Require the matching Run and Attempt receipt plus the accepted commit and state on remote `main` / 核对同一 Run 和尝试的回执、接受提交和远端状态 | Scientific validity or tool-independent verification / 科学有效性或独立验收 |
+
+Checked against the [December 17–19 scheduled receipt record](../DAILY_SELF_CHECK.md), the December 19 Daily and Continuity readbacks [50457148682](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/50457148682) and [50474506969](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/50474506969), and the runbook distinction corrected in [PR #146](https://github.com/lostlight530/life-science-ecosystem-lab/pull/146). Here `NO_MEANINGFUL_DELTA` is a source- and regression-backed rule, not a claim that these scheduled runs executed that branch. The [production runbook](../PRODUCTION_OPERATIONS.md) remains the operating authority
+
+中文：保留原始截点和回执，不补写历史。12 月 19 日的连续性核验是复查既有接受状态，12 月 20 日手册修正的是无变化时的判定规则，不是新生产接收
+
+### Worked cases / 对应案例
+
+1. **Dec 17 — a late-visible Daily Run, not a failed morning job / 晚看到回执，不是上午任务失败**
+   At 13:42 Shanghai the scheduled-run listing had no applicable Daily or Continuity Run. A later read found Daily [50003649030](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/50003649030), created 07:46:02 UTC (15:46:02 Shanghai), and Continuity [50037713737](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/50037713737), created 11:02:37 UTC (19:02:37 Shanghai), both successful. Keep the original `NOT_OBSERVED` and add the later receipt. Do not report the creation-to-slot difference as measured queue time
+   中文：13:42 未见回执与后来两项成功可以同时为真；只记录看到什么、何时看到，不补写原截点
+
+2. **Dec 19 — a green workflow did not remove a nested review / 外层通过，内层仍需复核**
+   The [Daily project artifact](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/50457148682/artifacts/17297297583) was recovered and byte-checked in the dated audit. It records 11/11 project checks, while the nested ecosystem preflight remains `REVIEW_REQUIRED`. The separate [Continuity run](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/50474506969) verified the existing accepted state; its equal Knowledge Quality report digest is not a new acceptance receipt
+   中文：父 Run、产物完整性和内层判定分列；连续性通过只证明已有状态复核通过
+
+3. **Dec 20 — the runbook asked for a receipt the no-delta branch does not write / 手册要求了无变化分支不会生成的回执**
+   [PR #146](https://github.com/lostlight530/life-science-ecosystem-lab/pull/146) corrected the handling of two routes. The [pinned lifecycle implementation](https://github.com/lostlight530/life-science-ecosystem-lab/blob/bd7a1b0e3572615093cd16a063d230c57a97988a/.github/runtime/life_science_ecosystem_lab/lifecycle/orchestrator.py#L77-L100) returns `NO_MEANINGFUL_DELTA` before the new receipt path is allocated; the [acceptance causality regression](https://github.com/lostlight530/life-science-ecosystem-lab/blob/bd7a1b0e3572615093cd16a063d230c57a97988a/tests/test_native_acceptance_causality.py) checks the stable repeat without new events or receipt. The contrast is `APPLIED`, where a new accepted commit and matching Run plus Attempt receipt must be read back. This is an implementation and regression contrast, not a new production invocation
+   中文：明确无变化时回查已有接受状态；实际 `APPLIED` 才要求本轮新回执。本案例是手册修正和测试对照，不记作本日新接收
+
 ## Retrospective coverage · 2026-11-25 to 2026-12-10
 
 Reviewed all 16 Asia/Shanghai review dates against the existing dated provenance at the pinned December 10 source. New lesson dates are evidence dates, not backdated publication dates. December 10 is partial at this review cutoff. Thirteen distinct dated lessons above are warranted; three dates have no separate lesson: Nov 25 (late Continuity resolves an existing cutoff distinction), Nov 30 (period-to-cutoff and eighth acceptance; retention/closure synthesized Dec 1), Dec 9 (bounded Daily and nine-event verification repeat established rules). Keep the original Nov 15 F01–F30 atlas and all earlier lessons unchanged; no duplicate raw archive or repeated experiment is implied.
