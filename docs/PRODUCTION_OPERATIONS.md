@@ -10,9 +10,9 @@ This runbook describes the **actual production entrypoint**. Unlike the [real-wo
 4. Examine `build/workflow-profile.json`, source diagnostics and the resulting `life-science-verified-knowledge` Artifact before authorizing persistence
 5. To accept a production candidate, start a new run from `main` with **profile `native` and `persist=true`**. The scheduled Monday maintenance always resolves `native` and remains eligible for guarded persistence
 6. In the native persistence run, verify **both** job conclusions: `validate` succeeded; `apply` succeeded (it must not say `skipped`)
-7. Confirm the `Persist guarded state` step created or consciously skipped a `data/` commit. The `Verify remote accepted state matches local commit` step must succeed
-8. Read the actual remote `main` commit and inspect `data/inputs/current/candidate.json`, `data/knowledge/current.json`, `data/knowledge/events.jsonl`, `data/memories/current.json` and `data/receipts/gh-<RUN_ID>-<RUN_ATTEMPT>.json`
-9. From the accepted revision, run:
+7. Read the outcome of `Guarded lifecycle apply` separately from the staged-diff message in `Persist guarded state`. Require `Verify remote accepted state matches local commit` to succeed and read back remote `main`
+8. For `APPLIED`, verify the accepted `data/` commit and read back `data/inputs/current/candidate.json`, `data/knowledge/current.json`, `data/knowledge/events.jsonl`, `data/memories/current.json`, and the matching `data/receipts/gh-<RUN_ID>-<RUN_ATTEMPT>.json`. For a lifecycle outcome of `NO_MEANINGFUL_DELTA`, no new `data/` commit or per-run acceptance receipt is expected; verify the retained accepted state and its existing receipt instead. Other no-apply outcomes and an empty staged diff alone do not establish a no-delta decision or production acceptance
+9. From the read-back revision, run the checks below. Record the native `logical_date` (computed in UTC in the apply step) separately from the GitHub Run creation time and the Asia/Shanghai reporting date:
 
 ```sh
 python -m life_science_ecosystem_lab state verify --repository-root . --require-accepted
