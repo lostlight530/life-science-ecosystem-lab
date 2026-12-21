@@ -20,7 +20,9 @@ Portable CWL CommandLineTool wrappers are in `.github/bio/protein-fasta.cwl` and
 
 ### bio.tools / ELIXIR registration
 
-`metadata/biotools-protein-audit.draft.json` is the repository-side metadata source corresponding to the maintainer-observed record [`biotools:life-science-protein-file-audit`](https://bio.tools/life-science-protein-file-audit). It uses reviewed EDAM terms for Proteins (topic_0078), Sequence analysis (operation_2403), Protein structure analysis (operation_2406), Protein sequence (data_2976), FASTA (format_1929), PDB (format_1476) and Sequence report (data_2955). All operations map to implemented commands. The observed record and identifier do not by themselves establish independent API verification, curation approval, OpenEBench evaluation or scientific validity.
+`metadata/biotools-protein-audit.draft.json` is the repository-side descriptor for [`biotools:life-science-protein-file-audit`](https://bio.tools/life-science-protein-file-audit). Both implemented modes use the published EDAM input annotations: Protein sequence (`data_2976`) / FASTA (`format_1929`) for Sequence analysis (`operation_2403`), and Protein structure (`data_1460`) / PDB (`format_1476`) for Protein structure analysis (`operation_2406`). The Proteins topic (`topic_0078`) describes the scope.
+
+On 2026-12-21, [public API readback](https://bio.tools/api/tool/life-science-protein-file-audit?format=json) after the metadata-only update confirmed **Quality control report** (`data_3914`) in **JSON** (`format_3464`) for both outputs of version `0.4.0`. This readback verifies the published fields, not curation approval, OpenEBench evaluation or scientific validity. It does not change the software version or the frozen release.
 
 Public reference: [bio.tools Curators Guide](https://biotools.readthedocs.io/en/latest/curators_guide.html), [biotoolsSchema](https://github.com/bio-tools/biotoolsSchema), [EDAM ontology](https://www.ebi.ac.uk/ols4/ontologies/edam/).
 
