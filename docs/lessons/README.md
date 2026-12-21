@@ -84,6 +84,19 @@ Checked against the [December 17–19 scheduled receipt record](../DAILY_SELF_CH
    [PR #146](https://github.com/lostlight530/life-science-ecosystem-lab/pull/146) corrected the handling of two routes. The [pinned lifecycle implementation](https://github.com/lostlight530/life-science-ecosystem-lab/blob/bd7a1b0e3572615093cd16a063d230c57a97988a/.github/runtime/life_science_ecosystem_lab/lifecycle/orchestrator.py#L77-L100) returns `NO_MEANINGFUL_DELTA` before the new receipt path is allocated; the [acceptance causality regression](https://github.com/lostlight530/life-science-ecosystem-lab/blob/bd7a1b0e3572615093cd16a063d230c57a97988a/tests/test_native_acceptance_causality.py) checks the stable repeat without new events or receipt. The contrast is `APPLIED`, where a new accepted commit and matching Run plus Attempt receipt must be read back. This is an implementation and regression contrast, not a new production invocation
    中文：明确无变化时回查已有接受状态；实际 `APPLIED` 才要求本轮新回执。本案例是手册修正和测试对照，不记作本日新接收
 
+## December 21 · Equal Git trees do not imply equal job coverage / 同一源码树不等于同一执行范围
+
+[PR #149](https://github.com/lostlight530/life-science-ecosystem-lab/pull/149) provides a fixed-source comparison for the earlier [conditional-job lesson](2026-11-04-cron-offset-observation-and-conditional-jobs.md). The PR head `fa0845f93e9e7215867cac3eab681cbeaff979db` and its merge commit `55f57ab4e3bf26a4e639c6e8b69284db7f322d23` reference the identical Git tree `886f2bbe9a3df269bd1050e0daa544fb2de31ddf`. Both Bio workflow parents reported success, but the actual job scopes differed:
+
+| Run (attempt 1) | Event | Offline | Pinned field |
+| --- | --- | --- | --- |
+| [50722899171](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/50722899171) | `pull_request` | [success](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/50722899171/job/156519027542) | [success](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/50722899171/job/156519027303) |
+| [50724647805](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/50724647805) | push to `main` | [success](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/50724647805/job/156524560961) | [skipped](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/50724647805/job/156524562549) |
+
+As a negative control, classifying both field jobs as executed from the green parent plus tree equality misclassifies the push case. The [pinned job guard](https://github.com/lostlight530/life-science-ecosystem-lab/blob/55f57ab4e3bf26a4e639c6e8b69284db7f322d23/.github/workflows/life-science-bio.yml#L80-L81) excludes push, matching the observed job verdicts. In an audit join, keep source-tree identity separate from trigger and Run/Attempt/Job identity; a PR field pass does not become a main-push field execution
+
+中文：相同源码树可以确认被比较的内容未变，不能确认两个事件执行了同一套 Job；反例是这次主干 push 的字段检查被条件跳过，而不是发生回归。只复核 Git 对象和 GitHub 元数据，未解包产物、未复跑字段检查，不据此判断科学有效、生产接收或外部登记
+
 ## Retrospective coverage · 2026-11-25 to 2026-12-10
 
 Reviewed all 16 Asia/Shanghai review dates against the existing dated provenance at the pinned December 10 source. New lesson dates are evidence dates, not backdated publication dates. December 10 is partial at this review cutoff. Thirteen distinct dated lessons above are warranted; three dates have no separate lesson: Nov 25 (late Continuity resolves an existing cutoff distinction), Nov 30 (period-to-cutoff and eighth acceptance; retention/closure synthesized Dec 1), Dec 9 (bounded Daily and nine-event verification repeat established rules). Keep the original Nov 15 F01–F30 atlas and all earlier lessons unchanged; no duplicate raw archive or repeated experiment is implied.
