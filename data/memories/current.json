@@ -1,10 +1,10 @@
 {
-  "change_kind": "DOCUMENT_CONTENT_OR_SELECTION_CHANGE",
-  "current_knowledge_digest": "0c325cbdae1d65c6cc54f69bb229750850deb3eb2bf0e6da615d0e0d6c09eefb",
-  "previous_knowledge_digest": "daef2e7a8bce736381929a38c2a3bbe77091207a9fcdbd5edfcb172885a987d0",
+  "change_kind": "DOCUMENT_TEXT_UNCHANGED",
+  "current_knowledge_digest": "005d9efce8ed47e9cf8c018fdb2ab754ab25db7c7cf312d34496614a0ac25208",
+  "previous_knowledge_digest": "0c325cbdae1d65c6cc54f69bb229750850deb3eb2bf0e6da615d0e0d6c09eefb",
   "record_count": 15,
   "schema_version": "1.0.0",
-  "source_bundle": "24632e7e1081a09c833c06c71e83cecfb90cae5d6452d6cf36986623dcbfc2d0",
+  "source_bundle": "75575aaabd720f5a20c390c0c22ed7c2a4a78a3a5870ee0e6ff582d55a8de969",
   "topic_count": 3,
   "topic_transitions": [
     {
@@ -22,7 +22,7 @@
     {
       "current_coverage": "MULTI_SOURCE",
       "previous_coverage": "MULTI_SOURCE",
-      "state": "UPDATED",
+      "state": "UNCHANGED",
       "topic_id": "workflow-registration"
     }
   ],

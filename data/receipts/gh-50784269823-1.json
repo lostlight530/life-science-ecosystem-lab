@@ -1,0 +1,23 @@
+{
+  "change_kind": "DOCUMENT_TEXT_UNCHANGED",
+  "changed_paths": [
+    "data/inputs/current/candidate.json",
+    "data/knowledge/current.json",
+    "data/memories/current.json",
+    "data/receipts/gh-50784269823-1.json",
+    "data/knowledge/entities.jsonl",
+    "data/knowledge/relations.jsonl",
+    "data/knowledge/graph-manifest.json",
+    "data/knowledge/events.jsonl"
+  ],
+  "current_head": "1fb894c62e62b068b2e5339631a152a12a688f5f",
+  "execution_id": "gh-50784269823-1",
+  "input_digest": "2db8a862df4ea5bfb92ab67da835df35625b3d7514460ce5dc2d091e8253071a",
+  "logical_date": "2026-12-21",
+  "outcome": "APPLIED",
+  "output_digest": "75575aaabd720f5a20c390c0c22ed7c2a4a78a3a5870ee0e6ff582d55a8de969",
+  "run_id": "2db8a862df4ea5bf-787471b78dfe37c2",
+  "schema_version": "1.0.0",
+  "snapshot_id": "2db8a862df4ea5bf-787471b78dfe37c2",
+  "validated_head": "1fb894c62e62b068b2e5339631a152a12a688f5f"
+}

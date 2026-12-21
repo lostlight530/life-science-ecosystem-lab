@@ -1,8 +1,8 @@
 {
-  "entities_sha256": "8fde06f294b4c97b8f1be159ab8c80f05edbe314ebe2c3e7f028537791214d53",
+  "entities_sha256": "e75fdc77748791d3c7e69202f47b0ab9359eee7ebda82c25630de12e4e788867",
   "entity_count": 17,
-  "knowledge_digest": "0c325cbdae1d65c6cc54f69bb229750850deb3eb2bf0e6da615d0e0d6c09eefb",
+  "knowledge_digest": "005d9efce8ed47e9cf8c018fdb2ab754ab25db7c7cf312d34496614a0ac25208",
   "relation_count": 26,
-  "relations_sha256": "06cfd8839450c1aab368853c0c632f505d6df71cb0e74be3a71b4947944e31a5",
+  "relations_sha256": "832f8150fcb8f670946bfdbfbc5907d2fa0ec6b43319f58828552930116a96de",
   "schema_version": "1.0.0"
 }

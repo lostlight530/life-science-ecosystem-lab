@@ -1,7 +1,7 @@
 {
-  "evidence_bundle_digest": "24632e7e1081a09c833c06c71e83cecfb90cae5d6452d6cf36986623dcbfc2d0",
+  "evidence_bundle_digest": "75575aaabd720f5a20c390c0c22ed7c2a4a78a3a5870ee0e6ff582d55a8de969",
   "kind": "EXTRACTIVE_WORKFLOW_KNOWLEDGE_MAP",
-  "knowledge_digest": "0c325cbdae1d65c6cc54f69bb229750850deb3eb2bf0e6da615d0e0d6c09eefb",
+  "knowledge_digest": "005d9efce8ed47e9cf8c018fdb2ab754ab25db7c7cf312d34496614a0ac25208",
   "knowledge_graph": {
     "edges": [
       {
@@ -74,7 +74,7 @@
         "evidence_sha256": "bb450fa60c523fdbc40943e6c3a139c10aa7d580e62f30687e5a97e3df599576",
         "from": "topic:workflow-monitoring",
         "relation": "SOURCE_MATCH",
-        "to": "github:seek4science/seek@7ee54c5c748155ce8c429a18beed82fb5376c1f9:README.md"
+        "to": "github:seek4science/seek@b1145778deb16101499edee8d5745a576519bf04:README.md"
       },
       {
         "evidence_sha256": "4a4ebe83c8cb0f1d520680912a3f3099c1942f9781a8e02c5cc8dba6280ceb68",
@@ -179,7 +179,7 @@
         "repository": "crs4/life_monitor"
       },
       {
-        "id": "github:seek4science/seek@7ee54c5c748155ce8c429a18beed82fb5376c1f9:README.md",
+        "id": "github:seek4science/seek@b1145778deb16101499edee8d5745a576519bf04:README.md",
         "kind": "source-document",
         "repository": "seek4science/seek"
       },
@@ -412,7 +412,7 @@
           "url": "https://github.com/crs4/life_monitor/blob/6a0e43a48ad2c0f3395cf7e1c8962d9318584916/README.md"
         },
         {
-          "commit": "7ee54c5c748155ce8c429a18beed82fb5376c1f9",
+          "commit": "b1145778deb16101499edee8d5745a576519bf04",
           "content_sha256": "bb450fa60c523fdbc40943e6c3a139c10aa7d580e62f30687e5a97e3df599576",
           "excerpt": "[![Build Status](https://github.com/seek4science/seek/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/seek4science/seek/actions/workflows/tests.yml) [![DOI](https://zenodo.org/badge/20803285.svg)](https://zenodo.org/badge/latestdoi/20803285)",
           "matched_aliases": [
@@ -421,7 +421,7 @@
           "path": "README.md",
           "repository": "seek4science/seek",
           "source_id": "seek",
-          "url": "https://github.com/seek4science/seek/blob/7ee54c5c748155ce8c429a18beed82fb5376c1f9/README.md"
+          "url": "https://github.com/seek4science/seek/blob/b1145778deb16101499edee8d5745a576519bf04/README.md"
         },
         {
           "commit": "5caaedbd2de25c177816ef5ec60de274340f8103",
