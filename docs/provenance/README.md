@@ -790,3 +790,16 @@ A dash means no visible scheduled Run created in that bucket, not failure or a m
 The cancelled Run's Attempt 1 still reports successful Evidence Tool, Repository contracts and Knowledge Workflow jobs; Portable package and the aggregate `validate` were cancelled. Do not infer a cancellation cause or replace the parent outcome with a constituent job verdict. The original 17 scheduled successes and ten accepted receipt files are unchanged; this follow-up neither adds a production acceptance nor closes December.
 
 中文：同一周窗分页核对了 117 个唯一 Run，其中一条 PR Run 取消，但三个子任务已成功；原定时运行和生产回执不变，不推定取消原因，也不回填不可见历史
+
+
+### December 22 review · December 21 native acceptance and continuity
+
+**PIN / QUALIFY.** Reviewed on December 22 Asia/Shanghai against accepted commit [`f8f61178b101a7f667974762d736a4e0d2daff1e`](https://github.com/lostlight530/life-science-ecosystem-lab/commit/f8f61178b101a7f667974762d736a4e0d2daff1e). Retained the previously closed December 14–20 W51 window; this is a subsequent observation, not a historical replay.
+
+**EXECUTE / EVALUATE.** The native [Knowledge schedule Run 50784269823](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/50784269823), attempt 1, validated `1fb894c62e62b068b2e5339631a152a12a688f5f`. Its [validate](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/50784269823/job/156718234430) and [apply](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/50784269823/job/156718472698) jobs succeeded. The [accepted receipt](https://github.com/lostlight530/life-science-ecosystem-lab/blob/f8f61178b101a7f667974762d736a4e0d2daff1e/data/receipts/gh-50784269823-1.json) and the 11th [accepted event](https://github.com/lostlight530/life-science-ecosystem-lab/blob/f8f61178b101a7f667974762d736a4e0d2daff1e/data/knowledge/events.jsonl) agree on execution identity `gh-50784269823-1`, logical date `2026-12-21`, snapshot `2db8a862df4ea5bf-787471b78dfe37c2`, output/evidence digest and `APPLIED` with `DOCUMENT_TEXT_UNCHANGED`. The event’s previous digest points to the December 14 acceptance. `APPLIED` here does not establish a document text change. The native commit was recorded at `2026-12-21T10:51:44Z`.
+
+**AUDIT / REVIEW.** The [Daily run 50755197542](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/50755197542) succeeded in both institutional and project jobs. The subsequent [Continuity run 50795461552](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/50795461552/job/156756085353) succeeded against the accepted commit, including the bounded quality-audit step. Its continuity artifact and the earlier Knowledge archive were observed as provider metadata only; ZIP bytes were not independently replayed. Continuity is not a second acceptance.
+
+**REPLAY boundary.** A separate receipt/event field and predecessor-link join passed; replacing the execution attempt or output digest in memory failed the join. This verifies the retained record relationship, not a new native invocation, an artifact replay or scientific validation.
+
+**中文对账：**12 月 22 日审阅了 12 月 21 日原生接收；第 11 条事件和对应回执一致，文档正文未变不等于没有接收。同日 Daily 与随后 Continuity 的执行各自记录，后者不算第 12 次接收；本轮未重跑生产或修改既有周窗
