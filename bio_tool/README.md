@@ -11,7 +11,7 @@ ls-bio protein-pdb --input path/to/structure.pdb --output build/protein-pdb-repo
 ### Supported inputs and bounded outputs
 
 - FASTA: actual protein sequence parsing, canonical/uncertain residue composition, distinct headers, complete input SHA-256, stable JSON report. Supports standard 20 amino acids and uncertain/rare `B/X/Z/J/U/O` codes, reports noncanonical positions. Rejects gaps, stop symbols and malformed input; this is **not** a multiple-sequence alignment reader.
-- PDB: fixed-width `ATOM` records, only C-alpha (`CA`) records from the first model, chain-level observed sequence residue counts keyed by integer residue number and insertion code (per chain), with explicit warnings for unknown three-letter residue names and duplicate C-alpha records. It does not inspect all atoms or prove PDB chemical geometry, fold accuracy, full-chain completeness or sequence alignment.
+- PDB: fixed-width `ATOM` records, only C-alpha (`CA`) records from the first model, chain-level observed sequence residue counts keyed by integer residue number and insertion code (per chain), with explicit warnings for unknown three-letter residue names and duplicate C-alpha records. Rejects an ambiguous first model boundary (unmatched ENDMDL, a second MODEL before closure, missing ENDMDL, or coordinate records before an explicit MODEL); valid implicit single-model files remain supported, and subsequent models are not examined. It does not inspect all atoms or prove PDB chemical geometry, fold accuracy, full-chain completeness or sequence alignment.
 - Both modes limit source input to 8 MB; reports exclude full source sequences and atomic coordinates, and retain only bounded quality counts, digest and safe source identifiers.
 
 ### Workflow integration and reproducibility

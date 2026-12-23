@@ -111,19 +111,24 @@ def analyze_pdb(path: Path) -> dict[str, Any]:
     residues: dict[str, dict[tuple[int, str], str]] = {}
     problems: list[str] = []
     seen_models = False
-    in_first_model = True
+    closed_first_model = False
+    unframed_coordinates = False
     atoms = 0
     for line in value.splitlines():
         record = line[:6].strip()
         if record == "MODEL":
-            if seen_models:
-                break
+            if seen_models or unframed_coordinates:
+                raise ValueError("invalid PDB model framing: unexpected MODEL")
             seen_models = True
-            in_first_model = True
             continue
-        if record == "ENDMDL" and seen_models:
+        if record == "ENDMDL":
+            if not seen_models:
+                raise ValueError("invalid PDB model framing: unmatched ENDMDL")
+            closed_first_model = True
             break
-        if not in_first_model or record != "ATOM":
+        if not seen_models and record in {"ATOM", "HETATM", "ANISOU", "TER"}:
+            unframed_coordinates = True
+        if record != "ATOM":
             continue
         if len(line) < 54:
             raise ValueError("malformed PDB ATOM record")
@@ -161,6 +166,8 @@ def analyze_pdb(path: Path) -> dict[str, Any]:
                 problems.append("DUPLICATE_CA")
         else:
             chain_residues[key] = aa
+    if seen_models and not closed_first_model:
+        raise ValueError("invalid PDB model framing: missing ENDMDL")
     if not residues or not any(residues.values()):
         raise ValueError("PDB contains no parsable first-model protein CA records")
     rows = []

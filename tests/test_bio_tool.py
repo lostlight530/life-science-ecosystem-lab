@@ -87,6 +87,34 @@ class BioToolTests(unittest.TestCase):
                     with self.assertRaisesRegex(ValueError, error):
                         analyze_pdb(path)
 
+    def test_pdb_first_model_framing_rejects_ambiguous_coordinate_population(self):
+        model = "MODEL        1\n"
+        second = "MODEL        2\n"
+        end = "ENDMDL\n"
+        first_atom = ca("A", "ALA", 1)
+        other_atom = ca("A", "GLY", 2)
+        with tempfile.TemporaryDirectory() as temp:
+            path = Path(temp) / "framing.pdb"
+            # Implicit single-model files and a framed first model remain valid.
+            for value in (first_atom, model + first_atom + end + second + other_atom + end):
+                path.write_text(value)
+                result = analyze_pdb(path)
+                self.assertEqual(result["observed_ca_count"], 1)
+                self.assertEqual(result["status"], "PASS")
+            for name, value in (
+                ("missing end", model + first_atom),
+                ("nested model", model + first_atom + second + other_atom + end),
+                ("unmatched end", first_atom + end),
+                ("implicit before explicit", first_atom + model + other_atom + end),
+            ):
+                with self.subTest(name=name):
+                    path.write_text(value)
+                    with self.assertRaisesRegex(ValueError, "PDB model framing"):
+                        analyze_pdb(path)
+                    target = Path(temp) / "rejected.json"
+                    self.assertEqual(main(["protein-pdb", "--input", str(path), "--output", str(target)]), 2)
+                    self.assertFalse(target.exists())
+
     def test_pdb_bad_ca_and_binary_fails(self):
         with tempfile.TemporaryDirectory() as temp:
             path = Path(temp) / "bad.pdb"

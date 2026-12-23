@@ -97,6 +97,23 @@ As a negative control, classifying both field jobs as executed from the green pa
 
 中文：相同源码树可以确认被比较的内容未变，不能确认两个事件执行了同一套 Job；反例是这次主干 push 的字段检查被条件跳过，而不是发生回归。只复核 Git 对象和 GitHub 元数据，未解包产物、未复跑字段检查，不据此判断科学有效、生产接收或外部登记
 
+## December 23 — population framing precedes residue aggregation / 先验证模型边界，再聚合残基
+
+At the pinned [baseline `d45716f`](https://github.com/lostlight530/life-science-ecosystem-lab/commit/d45716f5f0e8c57c0dbd931f6ed002d1bdf74d19), the independent Bio Tool described its scope as the first model. The [wwPDB coordinate format](https://www.wwpdb.org/documentation/file-format-content/format33/sect9.html) specifies paired MODEL and ENDMDL records for multi-model structures. An offline bounded experiment on December 23 (Asia/Shanghai) tested six synthetic fixed-column PDB inputs: two valid controls, four contradictory or incomplete first-model boundaries. The old code reported PASS for all six, including a pre-MODEL atom and an explicit first-model atom aggregated together (two observed residues instead of an unambiguous first-model population). The new regression test executed against the old parser failed all four rejection assertions before the guard was added.
+
+| Input condition | Old parser | Required bounded interpretation |
+| --- | --- | --- |
+| Implicit model, one valid CA | PASS / 1 | PASS / 1 |
+| Explicit first MODEL + ENDMDL, subsequent model | PASS / 1 | PASS / 1 |
+| Explicit model at EOF without ENDMDL | PASS / 1 | reject |
+| Next MODEL before first ENDMDL | PASS / 1 | reject |
+| ENDMDL without an explicit MODEL | PASS / 1 | reject |
+| Unframed CA before explicit model, then another CA | PASS / 2 | reject |
+
+The minimal correction checks framing only up to the first explicit ENDMDL, or accepts an implicit single model without a boundary record. It does not validate subsequent models, serial numbering across the ensemble, geometry, full sequence coverage, biological identity or accuracy. The updated [regression test](../../tests/test_bio_tool.py) binds the four negative controls to both the parser exception and a CLI failure without an output file. This generalizes the previous integer residue-identity lesson: a correct deduplication rule cannot make an ambiguous population valid. Inputs are constructed fixed-column controls, not real biological specimens or a scientific benchmark; no historical accepted data or native schedule is altered.
+
+中文：模型边界先于残基身份和聚合；格式错误不能靠返回一个看似合理的计数掩盖，合法的隐式单模型和首个显式模型仍保持原行为。本次只验证首个模型的范围与 CLI 失败边界，不声称完整 PDB 校验、后续模型或生物学有效性
+
 ## Retrospective coverage · 2026-11-25 to 2026-12-10
 
 Reviewed all 16 Asia/Shanghai review dates against the existing dated provenance at the pinned December 10 source. New lesson dates are evidence dates, not backdated publication dates. December 10 is partial at this review cutoff. Thirteen distinct dated lessons above are warranted; three dates have no separate lesson: Nov 25 (late Continuity resolves an existing cutoff distinction), Nov 30 (period-to-cutoff and eighth acceptance; retention/closure synthesized Dec 1), Dec 9 (bounded Daily and nine-event verification repeat established rules). Keep the original Nov 15 F01–F30 atlas and all earlier lessons unchanged; no duplicate raw archive or repeated experiment is implied.
