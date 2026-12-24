@@ -119,24 +119,32 @@ def _inspect(value: Any) -> dict[str, Any]:
                 candidates.append({"topic_id": topic_id, "repository": repo, "path": path,
                                    "reason": "SINGLE_MATCHED_ALIAS_NOT_SEMANTIC_VALIDATION"})
         expected = "UNOBSERVED" if not rows else "SINGLE_SOURCE" if len(sources) == 1 else "MULTI_SOURCE"
-        if (topic.get("fragment_count") != len(rows) or topic.get("source_count") != len(sources)
+        if (type(topic.get("fragment_count")) is not int
+                or type(topic.get("source_count")) is not int
+                or topic["fragment_count"] != len(rows) or topic["source_count"] != len(sources)
                 or topic.get("coverage") != expected):
             _fail("COVERAGE_COUNT_MISMATCH", topic_id, issues)
     graph = value.get("knowledge_graph")
     if not isinstance(graph, dict) or not isinstance(graph.get("nodes"), list) or not isinstance(graph.get("edges"), list):
         _fail("MISSING_GRAPH", "knowledge_graph requires nodes and edges", issues)
     else:
-        actual_nodes = [x.get("id") for x in graph["nodes"] if isinstance(x, dict)]
-        actual_edges = [(x.get("from"), x.get("to"), x.get("evidence_sha256")) for x in graph["edges"]
-                        if isinstance(x, dict) and x.get("relation") == "SOURCE_MATCH"]
+        # Exclude malformed identities before set operations: invalid JSON
+        # field types must produce a controlled report rather than TypeError.
+        actual_nodes = [x["id"] for x in graph["nodes"]
+                        if isinstance(x, dict) and isinstance(x.get("id"), str)]
+        actual_edges = [(x["from"], x["to"], x["evidence_sha256"]) for x in graph["edges"]
+                        if isinstance(x, dict) and x.get("relation") == "SOURCE_MATCH"
+                        and all(isinstance(x.get(k), str) for k in ("from", "to", "evidence_sha256"))]
         if (set(actual_nodes) != graph_nodes or len(actual_nodes) != len(set(actual_nodes))
                 or len(actual_nodes) != len(graph["nodes"])):
             _fail("GRAPH_NODE_MISMATCH", "graph nodes disagree with fragment projection", issues)
         if (set(actual_edges) != graph_edges or len(actual_edges) != len(graph["edges"])
                 or len(actual_edges) != len(set(actual_edges))):
             _fail("GRAPH_EDGE_MISMATCH", "only exact evidenced SOURCE_MATCH edges are allowed", issues)
-    if value.get("record_count", 0) < 0 or value.get("source_count", 0) < 0:
-        _fail("INVALID_COUNTER", "negative record/source count", issues)
+    for key in ("record_count", "source_count"):
+        count = value.get(key)
+        if type(count) is not int or count < 0:
+            _fail("INVALID_COUNTER", key + " must be a non-negative integer", issues)
     return {"issues": issues, "fragments": fragments, "topics": topics,
             "review_candidates": sorted(candidates, key=lambda x: (x["topic_id"], x["repository"], x["path"]))}
 

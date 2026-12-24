@@ -67,6 +67,40 @@ class QualityAuditTests(unittest.TestCase):
         self.assertIn("COVERAGE_COUNT_MISMATCH",
                       {i["code"] for i in audit_knowledge(other)["structural_findings"]})
 
+    def test_malformed_graph_identity_and_counts_are_controlled_failures(self):
+        value, records, topics = _knowledge()
+        candidate = aggregate_evidence(records, topics)
+        controls = (
+            ("node id array", lambda x: x["knowledge_graph"]["nodes"][0].update(id=[]),
+             "GRAPH_NODE_MISMATCH"),
+            ("edge from object", lambda x: x["knowledge_graph"]["edges"][0].update({"from": {}}),
+             "GRAPH_EDGE_MISMATCH"),
+            ("edge evidence array", lambda x: x["knowledge_graph"]["edges"][0].update(evidence_sha256=[]),
+             "GRAPH_EDGE_MISMATCH"),
+            ("record count text", lambda x: x.update(record_count="15"), "INVALID_COUNTER"),
+            ("source count null", lambda x: x.update(source_count=None), "INVALID_COUNTER"),
+            ("record count absent", lambda x: x.pop("record_count"), "INVALID_COUNTER"),
+            ("source count boolean", lambda x: x.update(source_count=False), "INVALID_COUNTER"),
+            ("fragment count float", lambda x: x["topics"][0].update(
+                fragment_count=float(x["topics"][0]["fragment_count"])), "COVERAGE_COUNT_MISMATCH"),
+            ("source count float", lambda x: x["topics"][0].update(
+                source_count=float(x["topics"][0]["source_count"])), "COVERAGE_COUNT_MISMATCH"),
+        )
+        for name, mutate, code in controls:
+            with self.subTest(case=name):
+                bad = copy.deepcopy(value)
+                mutate(bad)
+                _seal(bad)
+                report = audit_knowledge(bad, previous=value, candidate=candidate, registry=topics)
+                self.assertEqual(report["status"], "FAIL")
+                self.assertIn(code, {i["code"] for i in report["structural_findings"]})
+                self.assertIsNone(report["comparison"])
+                self.assertEqual(report["source_binding"]["status"], "NOT_EVALUATED")
+                baseline = audit_knowledge(value, previous=bad)
+                self.assertEqual(baseline["status"], "FAIL")
+                self.assertIn("BASELINE_" + code, {i["code"] for i in baseline["structural_findings"]})
+                self.assertIsNone(baseline["comparison"])
+
     def test_revision_only_does_not_claim_scientific_novelty(self):
         old, records, topics = _knowledge()
         records[0]["commit"] = "a" * 40
