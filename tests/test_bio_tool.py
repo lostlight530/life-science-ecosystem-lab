@@ -87,6 +87,25 @@ class BioToolTests(unittest.TestCase):
                     with self.assertRaisesRegex(ValueError, error):
                         analyze_pdb(path)
 
+    def test_pdb_raw_residue_name_conflict_before_unknown_mapping(self):
+        with tempfile.TemporaryDirectory() as temp:
+            path = Path(temp) / "raw-name.pdb"
+            for raw, count, warnings in (
+                (ca("A", "MSE", 1) * 2, 1, ["NONSTANDARD_RESIDUE", "DUPLICATE_CA"]),
+                (ca("A", "MSE", 1) + ca("A", "SEC", 2), 2, ["NONSTANDARD_RESIDUE"]),
+            ):
+                path.write_text(raw)
+                report = analyze_pdb(path)
+                self.assertEqual(report["observed_ca_count"], count)
+                self.assertEqual(report["warnings"], warnings)
+                self.assertEqual(report["chains"][0]["residue_codes"], {"X": count})
+            path.write_text(ca("A", "MSE", 1) + ca("A", "SEC", 1))
+            with self.assertRaisesRegex(ValueError, "contradictory CA residue records"):
+                analyze_pdb(path)
+            target = Path(temp) / "rejected.json"
+            self.assertEqual(main(["protein-pdb", "--input", str(path), "--output", str(target)]), 2)
+            self.assertFalse(target.exists())
+
     def test_pdb_first_model_framing_rejects_ambiguous_coordinate_population(self):
         model = "MODEL        1\n"
         second = "MODEL        2\n"
