@@ -156,23 +156,22 @@ def analyze_pdb(path: Path) -> dict[str, Any]:
             raise ValueError("PDB CA record count exceeded")
         chain_residues = residues.setdefault(chain, {})
         key = (int(serial), insertion)
-        aa = THREE.get(residue, "X")
         if residue not in THREE and "NONSTANDARD_RESIDUE" not in problems:
             problems.append("NONSTANDARD_RESIDUE")
         if key in chain_residues:
-            if chain_residues[key] != aa:
+            if chain_residues[key] != residue:
                 raise ValueError("contradictory CA residue records")
             if "DUPLICATE_CA" not in problems:
                 problems.append("DUPLICATE_CA")
         else:
-            chain_residues[key] = aa
+            chain_residues[key] = residue
     if seen_models and not closed_first_model:
         raise ValueError("invalid PDB model framing: missing ENDMDL")
     if not residues or not any(residues.values()):
         raise ValueError("PDB contains no parsable first-model protein CA records")
     rows = []
     for chain in sorted(residues):
-        aa = "".join(residues[chain].values())
+        aa = "".join(THREE.get(name, "X") for name in residues[chain].values())
         rows.append({
             "chain": chain,
             "observed_ca_residues": len(aa),

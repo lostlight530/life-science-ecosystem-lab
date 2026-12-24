@@ -114,6 +114,14 @@ The minimal correction checks framing only up to the first explicit ENDMDL, or a
 
 中文：模型边界先于残基身份和聚合；格式错误不能靠返回一个看似合理的计数掩盖，合法的隐式单模型和首个显式模型仍保持原行为。本次只验证首个模型的范围与 CLI 失败边界，不声称完整 PDB 校验、后续模型或生物学有效性
 
+## December 24 — compare source identities before lossy projection / 有损投影前比较原始身份
+
+At [main `ab25c60`](https://github.com/lostlight530/life-science-ecosystem-lab/commit/ab25c60aec3d0cdfd43c26cc43ea99e154a61512), the selected C-alpha residue comparison happened after mapping any unrecognized three-letter residue name to `X`. Synthetic fixed-column controls on December 24 showed that MSE + SEC at the same chain, residue number and insertion code was reported as one duplicate, whereas ALA + GLY at the same key was rejected. The control with repeated MSE at one key correctly produced WARN / 1, and MSE + SEC at separate keys produced WARN / 2. Before the correction, the new targeted regression failed because the contradictory unknown-name case did not raise ValueError.
+
+The minimal change retains raw selected residue names for duplicate consistency checking and defers `X` projection to the sequence summary. The [regression](../../tests/test_bio_tool.py) binds the collision rejection to the parser exception and CLI failure without output; distinct positions and identical unknown-name duplicates preserve their previous behavior. This is a software-contract counterexample to using a many-to-one projection as an identity test, not a biological assessment of modified amino acids, conformation or a full PDB validator.
+
+中文：不同原始残基名称不能因为均投影为 X 就判作重复；先按已选 CA 记录及其链、位置与插入码核验原始名称一致性，再生成有损的观测序列。不扩大模型、构象、化学或科学验证范围
+
 ## Retrospective coverage · 2026-11-25 to 2026-12-10
 
 Reviewed all 16 Asia/Shanghai review dates against the existing dated provenance at the pinned December 10 source. New lesson dates are evidence dates, not backdated publication dates. December 10 is partial at this review cutoff. Thirteen distinct dated lessons above are warranted; three dates have no separate lesson: Nov 25 (late Continuity resolves an existing cutoff distinction), Nov 30 (period-to-cutoff and eighth acceptance; retention/closure synthesized Dec 1), Dec 9 (bounded Daily and nine-event verification repeat established rules). Keep the original Nov 15 F01–F30 atlas and all earlier lessons unchanged; no duplicate raw archive or repeated experiment is implied.
