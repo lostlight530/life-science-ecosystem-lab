@@ -17,3 +17,9 @@ Rejection, expected exit status, stable diagnostic and preservation of valid out
 Use the recorded original input, exact patched source and positive/negative replay. A counterexample must fail under the old diagnostic contract and pass the corrected one without relaxing rejection. No accepted data changed or scientific impact was established.
 
 **Disposition:** evidence-backed engineering lesson; no new scientific claim, native acceptance, external certification, release or production permission. Public source IDs and bounded diagnostics only.
+
+## Separately dated transfer check — 2026-12-24
+
+The same distinction was independently tested at a different interface, the Evidence Tool's `audit-knowledge` command, against main [84c159d3](https://github.com/lostlight530/life-science-ecosystem-lab/commit/84c159d3ebebb350c9152198228f69f59dbf8dfa). Use the accepted map as a read-only positive control; mutate only a temporary copy and recompute its map digest so the comparison isolates structural validation rather than digest mismatch. Nine controls: array node ID, object edge source, array edge evidence digest, string record count, null source count, missing record count, boolean source count, floating-point topic fragment count and floating-point topic source count. The original structural-only API raised TypeError for five cases and returned PASS for four; the repaired CLI returned exit 1 with a digested FAIL report for all nine. A current-map structural failure abstains from source binding, and malformed historical baselines prevent comparison.
+
+The bound positive control (three topics, 26 fragments, no human labels) returned the identical report SHA-256 before and after correction: `e5dc7742aceff6b2c108a08a9b21145bb9dd9adc032d44a2bde87c64b1e5b323`. The checks transfer the diagnostic principle, not the original Graph CLI evidence or a scientific conclusion; no governed bytes, accepted state or human labels were modified.
