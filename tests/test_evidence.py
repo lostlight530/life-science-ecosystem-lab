@@ -95,6 +95,64 @@ class EvidenceTests(unittest.TestCase):
 
 
 class CandidateIdentityContractTests(unittest.TestCase):
+    def test_resealed_candidate_rejects_numeric_identifiers_and_boolean_size(self):
+        import copy
+        from evidence.aggregation import canonical_bytes
+        from evidence.normalization import sha256_bytes
+        from evidence.validation import validate_candidate_bundle
+        root = Path(__file__).resolve().parents[1]
+        records = json.loads((root / "evidence/examples/evidence-records.json").read_text(encoding="utf-8"))
+        topics = json.loads((root / "evidence/profiles/topics.json").read_text(encoding="utf-8"))
+        # All-digit hexadecimal strings are legitimate; their JSON number forms are not.
+        records[0].update(commit="1" * 40, tree_sha="2" * 40, blob_sha="3" * 40)
+        base = aggregate_evidence(records, topics)
+        self.assertTrue(validate_candidate_bundle(base).valid)
+        controls = (
+            ("raw_size", True),
+            ("commit", int("1" * 40)),
+            ("tree_sha", int("2" * 40)),
+            ("blob_sha", int("3" * 40)),
+        )
+        for field, replacement in controls:
+            with self.subTest(field=field):
+                candidate = copy.deepcopy(base)
+                candidate["records"][0][field] = replacement
+                candidate["input_digest"] = sha256_bytes(canonical_bytes(candidate["records"]))
+                candidate["run_id"] = candidate["input_digest"][:16] + "-" + candidate["profile_digest"][:16]
+                candidate["sources"] = [
+                    {"source_id": a, "repository": b, "commit": c}
+                    for a, b, c in sorted({
+                        (str(r["source_id"]), str(r["repository"]), str(r["commit"]))
+                        for r in candidate["records"]
+                    })
+                ]
+                candidate.pop("output_digest")
+                candidate["output_digest"] = sha256_bytes(canonical_bytes(candidate))
+                result = validate_candidate_bundle(candidate)
+                self.assertFalse(result.valid)
+                self.assertTrue(any("." + field + " " in issue for issue in result.errors), result.errors)
+        metadata_records = copy.deepcopy(records)
+        metadata_records[0].pop("text")
+        metadata_records[0]["content_sha256"] = int("5" * 64)
+        result = validate_candidate_bundle(aggregate_evidence(metadata_records, topics))
+        self.assertFalse(result.valid)
+        self.assertTrue(any(".content_sha256 " in issue for issue in result.errors), result.errors)
+        candidate = copy.deepcopy(base)
+        candidate.update(profile_digest=int("4" * 64), run_id="invalid-id")
+        candidate.pop("output_digest")
+        candidate["output_digest"] = sha256_bytes(canonical_bytes(candidate))
+        result = validate_candidate_bundle(candidate)
+        self.assertFalse(result.valid)
+        self.assertTrue(any("profile_digest" in issue for issue in result.errors), result.errors)
+
+    def test_non_object_candidate_returns_controlled_verdict(self):
+        from evidence.validation import validate_candidate_bundle
+        for value in ([], None, "map"):
+            with self.subTest(value=value):
+                result = validate_candidate_bundle(value)
+                self.assertFalse(result.valid)
+                self.assertIn("candidate must be an object", result.errors)
+
     def test_forged_snapshot_id_rejected_even_with_recalculated_digest(self):
         from evidence.aggregation import canonical_bytes
         from evidence.normalization import sha256_bytes
