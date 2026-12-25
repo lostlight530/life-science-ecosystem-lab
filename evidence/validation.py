@@ -24,7 +24,9 @@ class BundleValidation:
     errors: tuple[str, ...]
 
 
-def validate_candidate_bundle(value: Mapping[str, Any]) -> BundleValidation:
+def validate_candidate_bundle(value: Any) -> BundleValidation:
+    if not isinstance(value, Mapping):
+        return BundleValidation(False, ("candidate must be an object",))
     errors: list[str] = []
     missing = sorted(REQUIRED - value.keys())
     if missing:
@@ -32,7 +34,7 @@ def validate_candidate_bundle(value: Mapping[str, Any]) -> BundleValidation:
     if value.get("schema_version") != "1.0.0":
         errors.append("schema_version must be 1.0.0")
     for field in ("profile_digest", "input_digest", "output_digest"):
-        if not SHA256.fullmatch(str(value.get(field, ""))):
+        if not isinstance(value.get(field), str) or not SHA256.fullmatch(value[field]):
             errors.append(f"{field} must be a lowercase SHA-256 digest")
     # The published candidate run_id is a content identity, never an arbitrary
     # filesystem component. Rehashing a forged envelope cannot authorize it.
@@ -68,13 +70,13 @@ def validate_candidate_bundle(value: Mapping[str, Any]) -> BundleValidation:
             except ValueError:
                 errors.append(f"records[{index}].path is unsafe")
             for key in ("commit", "tree_sha", "blob_sha"):
-                if not SHA40.fullmatch(str(r.get(key, ""))):
+                if not isinstance(r.get(key), str) or not SHA40.fullmatch(r[key]):
                     errors.append(f"records[{index}].{key} must be a Git SHA")
-            if not SHA256.fullmatch(str(r.get("content_sha256", ""))):
+            if not isinstance(r.get("content_sha256"), str) or not SHA256.fullmatch(r["content_sha256"]):
                 errors.append(f"records[{index}].content_sha256 must be a SHA-256 digest")
             elif "text" in r and (not isinstance(r["text"], str) or sha256_bytes(canonical_text_bytes(r["text"])) != r["content_sha256"]):
                 errors.append(f"records[{index}] text digest mismatch")
-            if not isinstance(r.get("raw_size"), int) or r["raw_size"] < 0:
+            if type(r.get("raw_size")) is not int or r["raw_size"] < 0:
                 errors.append(f"records[{index}].raw_size must be a non-negative integer")
         if not errors and value.get("input_digest") != sha256_bytes(canonical_bytes(ordered)):
             errors.append("input_digest does not match canonical records")
