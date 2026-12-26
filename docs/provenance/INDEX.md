@@ -37,6 +37,8 @@ This is the living directory index, not a new observation ledger. The [original 
 
 ## Machine-readable witnesses
 
+- [2026-12-26-native-and-visible-run-census.json](2026-12-26-native-and-visible-run-census.json) — current visible parent population and exact December 5 delta, all visible scheduled latest-attempt Job/Step and Artifact metadata
+
 - [2026-12-05-docs-evidence-source-history.json](2026-12-05-docs-evidence-source-history.json)
 - [2026-12-05-docs-evidence-visible-runs.json](2026-12-05-docs-evidence-visible-runs.json)
 - [2026-11-monthly-native-quality-observation.json](2026-11-monthly-native-quality-observation.json)
