@@ -1,4 +1,4 @@
-"""Reviewed namespace contract for independent workflow development.
+"""Reviewed namespace contract for independent workflow and lipid-domain development.
 
 This classifies paths, not scientific claims or source admission. The eleven
 bootstrap files and the separate CI definition remain required. The grammar is
@@ -31,7 +31,17 @@ _DOC = re.compile(r"workflows/docs/[a-z][a-z0-9_-]*\.rst")
 _SCHEMA = re.compile(r"workflows/schemas/[a-z][a-z0-9_.-]*\.json")
 
 
+_LIPID_PATHS = frozenset({
+    "lipid/README.rst", "lipid/pyproject.toml",
+    "lipid/fixtures/reference-examples.json", "lipid/fixtures/reference-examples.license.json",
+})
+_LIPID_SOURCE = re.compile(r"lipid/src/ls_lipid/(?:[a-z][a-z0-9_]*|__init__)\.py")
+_LIPID_TEST = re.compile(r"lipid/tests/test_[a-z][a-z0-9_]*\.py")
+
+
 def research_workflow_role(path: str) -> str | None:
+    if path in _LIPID_PATHS or _LIPID_SOURCE.fullmatch(path) or _LIPID_TEST.fullmatch(path):
+        return "INDEPENDENT_LIPID_DOMAIN"
     if path == RESEARCH_WORKFLOW_CI:
         return "INDEPENDENT_RESEARCH_AUTOMATION"
     if path in {"workflows/README.rst", "workflows/pyproject.toml"} or any(

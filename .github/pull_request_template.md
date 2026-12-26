@@ -9,6 +9,7 @@ State the observable problem, falsifier, affected scope and expected result.
 - [ ] Established Bio Tool
 - [ ] Experimental RSE Framework
 - [ ] Experimental Research Workflows
+- [ ] Experimental Lipid domain
 - [ ] Execution infrastructure / checks / tests
 - [ ] Current documentation / metadata / contribution contracts
 - [ ] Historical evidence (additive only)
