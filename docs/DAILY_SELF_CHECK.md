@@ -356,3 +356,29 @@ Project execution `51752434201-1` binds the scheduled Run and tested SHA, with 1
 The recovered Knowledge Quality member is 2,806 bytes, SHA-256 `6eabab18e5837a014d2ec7903e7c475892663b865c49f95321ce873f8a43c6b4`, byte-identical in digest to the December 24 member above. Canonical compact sorted UTF-8 JSON excluding `report_sha256` independently recomputes `9ffdc16ffa136b012f65a8d0eafcf66e63d3e06d293f8ca49ca433a320fabf51`; incrementing the fragment count rejects the stored digest. The report is structural PASS with 26 fragments, three topics, nine review candidates, no structural findings and `NO_HUMAN_LABELS` (null precision/recall). All 34 tracked `data/` Blob identities agree with the December 21 native acceptance revision [`f8f61178b101a7f667974762d736a4e0d2daff1e`](https://github.com/lostlight530/life-science-ecosystem-lab/commit/f8f61178b101a7f667974762d736a4e0d2daff1e). The later observation supplies a real new scheduled execution, not a newly accepted state or scientific conclusion.
 
 中文：25 日下午补获原生 Daily 一次成功运行，两个原始 ZIP 摘要与 CRC 复核一致，项目 11 项检查通过但保留嵌套外部复核状态，机构 HTTP 响应仅为实际时点观测；Bio QA 与 Continuity 截点仍不可见，不改写早间证据、不推断漏跑、不新增生产接受
+
+
+## December 26 · Retrospective December 25 Bio QA and Continuity receipt reconciliation
+
+Observation and replay are separate from the native executions. The earlier December 25 cutoff above remains unchanged. Read-only replay was performed on December 26 at approximately 07:30–07:33 Asia/Shanghai (December 25 23:30–23:33 UTC); native Run metadata, Job arrays, artifact metadata and accepted-tree identity were re-read at December 26 01:19 UTC (09:19 Asia/Shanghai). The basis is [main 04596c3](https://github.com/lostlight530/life-science-ecosystem-lab/commit/04596c33d49ff2bbc2f3118e560d2430a60a25e5), recursive Tree `2e2e2c55dd81ea5cc8f0a267806acb6efbdecf6d`. All 34 tracked accepted `data/` Blob identities match the December 21 native acceptance revision above. Neither observation launches a workflow or writes native accepted state.
+
+| Native scheduled Run, attempt 1 | Actual UTC creation → completion | Jobs and outcome |
+| --- | --- | --- |
+| [Bio QA 51759483070](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/51759483070) | 2026-12-25 09:00:57 → 09:01:50 UTC | pinned-field 160011061800 (8 steps) and offline 160011062208 (10 steps), success |
+| [Continuity 51779035387](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/51779035387) | 2026-12-25 11:37:48 → 11:38:04 UTC | verify 160073876559 (9 steps), success |
+
+Both Runs used the fixed main above. All 27 steps succeeded in the earlier replay. Artifact bytes were independently recovered during the 07:30–07:33 read-only review, with ZIP CRC and SHA-256 matching the upload receipts; the following metadata was separately re-read at 09:19. No raw ZIP or session details are committed.
+
+| Artifact ID and name | Archive bytes | SHA-256 |
+| --- | ---: | --- |
+| 17838246951 / life-science-bio-offline-audit | 1298 | `edb21a746e5e474fd575aee3f5c8d60424dcf125e0914facb3156189906246f3` |
+| 17837572976 / life-science-bio-pinned-field | 1356 | `642bb80e2486cb5ca4fa91add0d50a813729a5a65eaf1206f5c408a5ec577d48` |
+| 17846041562 / accepted-knowledge-continuity | 965 | `61602694926e6be3569dec9da4638a0f905f2e9900e7e5f54613d899ab9be849` |
+
+Bio native execution reported 359 tests and six successful pinned sources: CASP15 pair 117/117 Cα, OpenFold FASTA/PDB 191/191, ProteinGym FASTA/PDB 161/161. Offline CWL FASTA contained two records, 24 residues and two uncertain residues (WARN); offline PDB contained one chain and two Cα (PASS). In the separate December 26 morning replay, six fixed source byte streams (551,564 bytes) matched Git Blob identity, manifest length and report SHA-256; six independently calculated counts and three pairwise sequence digests agreed, and six first-byte mutation controls were rejected. These are file-level checks, not protein fold or biological accuracy judgements.
+
+Continuity retained the 2,806-byte Knowledge Quality member with SHA-256 `6eabab18e5837a014d2ec7903e7c475892663b865c49f95321ce873f8a43c6b4`, canonical report digest `9ffdc16ffa136b012f65a8d0eafcf66e63d3e06d293f8ca49ca433a320fabf51`, 26 fragments, three topics, nine review candidates and NO_HUMAN_LABELS (precision/recall null). The earlier independent replay checked canonical report digest, 17 entities, 26 relationships and the 11-event chain, with rejected fragment-count, missing graph row and changed event-date controls. Raw JSONL bytes and canonical array digests are distinct comparators; an initial comparator mismatch in the replay was corrected and was not evidence of a native failure. No new accepted state or scientific conclusion is inferred.
+
+The 09:19 Asia/Shanghai native schedule observation precedes the daily 09:41 and continuity 12:17 nominal cron times for December 26; no December 26 scheduled runs were visible at this cutoff. This is NOT_DUE, not a missed run determination. December 25 has three distinct visible scheduled runs (Daily plus these Bio QA and Continuity executions), not three additional runs beyond the previous Daily observation. No source admission, production mutation, release, institutional certification or external adoption is implied.
+
+中文：26 日回放补齐 25 日原生 Bio QA 与 Continuity 迟到回执；原截止点、原始失败与未知记录保持不动，三份 ZIP 独立保管核验与后来元数据复读分开，六项固定输入和六项扰动检查只验证文件级证据，未知科研结论仍保留；26 日两项日度调度在本次截点尚未到预定时间，不额外启动，不改变生产状态
