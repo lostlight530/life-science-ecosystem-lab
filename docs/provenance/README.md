@@ -897,3 +897,37 @@ dated in [living provenance](../PROVENANCE.md).
 | [51898318942](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/51898318942) | push | 160455595908 | 17892189739 |
 
 A dash records no currently visible Artifact metadata in that Run-level endpoint, not proof of noncreation. The 33 Run IDs relate to today's #164, #165 and #166 delivery, not independent scientific observations. No end-of-week, month or year closure is inferred.
+
+
+## December 27 · cold-start continuation of December 26 baseline
+
+The December 27 Asia/Shanghai read-only cold start (December 26 16:12–16:16 UTC) observes [main `1a61cb5be67bee61d04b3379225f3d07d309f4c5`](https://github.com/lostlight530/life-science-ecosystem-lab/commit/1a61cb5be67bee61d04b3379225f3d07d309f4c5), Tree `23a58e8f91069f708424276bfe8c1bbf9d6c7a83`, 445 tracked blobs, 168 PRs (164 merged, four closed-unmerged #29/#32/#67/#78, zero open), four visible release tags, and public `main.protected=false` / Rulesets `[]`. Exact [comparison](https://github.com/lostlight530/life-science-ecosystem-lab/compare/f5c15407f824e7840473da988674769212533632...1a61cb5be67bee61d04b3379225f3d07d309f4c5) to the previous `f5c1540` main is ahead two, behind zero; parent lineage is retained. Accepted `data/` has 34 identical Blob identities relative to both the previous main and December 25 comparison; no newly accepted state follows. Public protection metadata does not substitute for actual merge authorization and required engineering checks.
+
+The [visible Actions Run collection](https://api.github.com/repos/lostlight530/life-science-ecosystem-lab/actions/runs?per_page=100&page=1) was read over pages 1–16; each full page returned 100 rows and reported total 1600. All 1600 parent Run IDs are distinct: 1547 success, 53 cancelled; 806 push, 631 pull_request, 159 schedule, four workflow_dispatch; each visible latest attempt is 1. Exact set join retains all 1547 IDs in the frozen [December 26 census](2026-12-26-native-and-visible-run-census.json) and adds 53 (28 push, 23 pull_request, two schedule, all success), removing none. Relative to the previous same-day 1580-ID follow-up, 20 additional visible IDs (ten push, eight pull_request, two schedule, all successful attempt 1) were observed. All 20 Run-level Job and Artifact lists were retrieved: 49 Jobs (48 success, one conditional Bio pinned-field skip), 439 successful listed Steps, 36 distinct Artifact metadata objects across 18 Runs, all with provider digests and none marked expired. A dash below indicates no currently visible Run-level Artifact metadata, not noncreation or a verified historical deletion. Job logs for the two actual late scheduled Runs were independently retrieved; no new archive ZIP bytes recovered.
+
+| Run ID | Event | Job IDs (success except indicated skip) | Artifact IDs |
+| --- | --- | --- | --- |
+| [51938556521](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/51938556521) | schedule | 160583608845 | 17908600656 |
+| [51917711032](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/51917711032) | schedule | 160517406984, 160517407153 | 17900441524, 17900276908 |
+| [51913526246](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/51913526246) | push | 160504059528, 160504059797, 160504059812, 160504059869, 160504282132 | 17899005972, 17898572947, 17898562322, 17898492582 |
+| [51913526095](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/51913526095) | push | 160504058383 | 17898785723 |
+| [51913432174](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/51913432174) | pull_request | 160503755402, 160503755717, 160503755790, 160503755816, 160503927058 | 17898581989, 17898473111, 17898283166, 17897984140 |
+| [51913432101](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/51913432101) | pull_request | 160503754934 | 17898027696 |
+| [51913409744](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/51913409744) | push | 160503682195 | 17898970923 |
+| [51912619463](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/51912619463) | push | 160501176097 | 17898351774 |
+| [51912619416](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/51912619416) | push | 160501175601, 160501175864 | 17898690582, 17898565974 |
+| [51912619413](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/51912619413) | push | 160501176055, 160501178116 (skip) | 17898397025 |
+| [51912619376](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/51912619376) | push | 160501175741, 160501175939, 160501176007, 160501176107, 160501379073 | 17898650830, 17898142540, 17898128122, 17897963789 |
+| [51912619356](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/51912619356) | push | 160501175779, 160501175967 | 17898377060, 17897498457 |
+| [51912619315](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/51912619315) | push | 160501175329, 160501175633, 160501175652, 160501175766 | — |
+| [51912482586](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/51912482586) | pull_request | 160500759236, 160500759420 | 17898320907, 17897967916 |
+| [51912482527](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/51912482527) | pull_request | 160500759212, 160500759377, 160500759417, 160500759469, 160500927239 | 17898446448, 17898366558, 17898281754, 17897134303 |
+| [51912482526](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/51912482526) | pull_request | 160500759107, 160500759531 | 17898745000, 17897802542 |
+| [51912482507](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/51912482507) | pull_request | 160500758889 | 17897844495 |
+| [51912482494](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/51912482494) | pull_request | 160500758779, 160500759144, 160500759166, 160500759170 | — |
+| [51912482478](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/51912482478) | pull_request | 160500759101, 160500759326 | 17898306708, 17898073049 |
+| [51912480763](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/51912480763) | push | 160500753176 | 17898297131 |
+
+December creation-date bucket (Asia/Shanghai): 534 visible Runs (532 success, two cancelled), 57 scheduled (Daily 25, Continuity 25, Knowledge 3, Bio 4); W52 through this cutoff: 164 visible Runs, all success, 14 scheduled (Daily 6, Continuity 6, Knowledge 1, Bio 1). Both periods remain OPEN. The December 27 creation bucket contains no visible Run at this cutoff and the Sunday daily schedules are not yet due. See [Daily late-receipt reconciliation](../DAILY_SELF_CHECK.md#december-27--retrospective-december-26-late-scheduled-receipts) for source-pinned native Job logs, Artifact IDs, digests and temporal boundaries. No replacement native Run, source admission, release or new scientific outcome is inferred; no frozen census is rewritten.
+
+中文：固定原历史快照和前次观测，补入 26 日真实晚回执及二十条可见增量；运行元数据、Job 日志、Artifact 列表及 ZIP 原始字节的证据层级分开，不提前结周、月、年，不扩大科研结论，不修改生产状态
