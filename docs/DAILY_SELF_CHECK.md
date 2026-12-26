@@ -399,3 +399,25 @@ Run 51752434201 and 51779035387 respectively. All 33 added visible Runs since
 the earlier December 26 census were push or PR events. This is a bounded
 NOT_OBSERVED_AT_CUTOFF, not a missed-schedule or failure claim, and no duplicate
 dispatch was made. See the [dated follow-up](provenance/README.md#december-26--protein-and-lipid-development-and-governance-alignment).
+
+
+### December 27 · retrospective December 26 late scheduled receipts
+
+At the December 27 Asia/Shanghai cold start (December 26 16:12–16:16 UTC), the preceding December 26 14:57 `NOT_OBSERVED_AT_CUTOFF` observation remains valid at its own cutoff. The [observed main](https://github.com/lostlight530/life-science-ecosystem-lab/commit/1a61cb5be67bee61d04b3379225f3d07d309f4c5) has Tree `23a58e8f91069f708424276bfe8c1bbf9d6c7a83`. All 34 accepted `data/` Blob identities are unchanged against both the previously observed `f5c1540` and the December 25 accepted-tree comparison `2e2e2c55dd81ea5cc8f0a267806acb6efbdecf6d`.
+
+| Native Run (attempt 1; schedule) | Created UTC / Shanghai | Observed Job and Step receipts |
+| --- | --- | --- |
+| [Daily 51917711032](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/51917711032) | 2026-12-26 07:49:09Z / 15:49:09 | [Institutional defaults Job 160517406984](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/51917711032/job/160517406984) and [Project custom Job 160517407153](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/51917711032/job/160517407153), both success; all 16 listed Steps success |
+| [Continuity 51938556521](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/51938556521) | 2026-12-26 11:04:10Z / 19:04:10 | [verify Job 160583608845](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/51938556521/job/160583608845), all 9 listed Steps success |
+
+The actual Daily logs report five institutional unit tests and `PUBLIC_HTTP_READ_ONLY`; all eleven bounded custom checks return `PASS 0`. Continuity logs record 17 entities, 26 relations and 11 events, with knowledge provenance and content verified and `KNOWLEDGE_QUALITY_PASS`. Both native Runs tested the exact observed main. The read-only observation does not imply an official institution approval, new scientific finding or new production acceptance.
+
+| Visible Artifact | Provider ZIP size | Provider ZIP digest |
+| --- | ---: | --- |
+| institutional-defaults 17900441524 | 910 bytes | `sha256:7b8b8434adeb88f8ee8c46f5f40080deae3b84040520f03480c3fff760295418` |
+| project-custom 17900276908 | 17824 bytes | `sha256:05b43c7a69e90d7b9584384ba0bcda549f29ff738e4456cfb4b2abaacfb87adc` |
+| accepted-knowledge-continuity 17908600656 | 965 bytes | `sha256:d61469813e4471e5bdc1f2dc12ded0d60dd8d7f773d3b136219e765f0a7e114f` |
+
+These are independently read provider-reported Artifact metadata and Job logs, **not** newly downloaded or independently replayed ZIP bytes. Preserve prior archive byte evidence separately. December 27 Daily and Continuity nominal times (09:41 and 12:17 Shanghai) have not yet arrived, Knowledge (Monday) and Bio QA (Friday) are not scheduled for Sunday. December 27 is `NOT_DUE`, not a missed run or a claim of whole-day closure. No substitute dispatch or production write.
+
+中文：27 日凌晨补记 26 日两个迟到原生定时回执，保留前次截止点；实际 Job、Step 和日志通过，ZIP 字节未独立恢复；27 日本日尚未到调度时间，不额外启动，无新生产接受；机构公共只读观测不是审批或认证
