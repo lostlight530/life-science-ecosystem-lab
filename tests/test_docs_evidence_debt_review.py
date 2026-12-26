@@ -45,6 +45,42 @@ class DocumentationEvidenceDebtReview(unittest.TestCase):
             with self.subTest(index=index):
                 self.assertFalse((expected - {index}) - linked_paths(index))
 
+    def test_dec26_visible_and_scheduled_census(self):
+        d = load("docs/provenance/2026-12-26-native-and-visible-run-census.json")
+        prior = load(d["prior_archive"])
+        previous = prior["current_visible_run_ids"]
+        current = d["current_visible_run_ids"]
+        added, removed = exact_delta(previous, current)
+        self.assertEqual((len(previous), len(current), len(added)), (1165, 1547, 382))
+        self.assertEqual(removed, set(d["prior_ids_missing"]))
+        self.assertEqual(added, {r["id"] for r in d["new_visible_rows"]})
+        self.assertEqual(sum(d["visible_pages"]), len(current))
+        self.assertEqual(Counter(prior["conclusions"]) + Counter(r["conclusion"] for r in d["new_visible_rows"]),
+                         Counter(d["counts"]["conclusions"]))
+        scheduled = d["scheduled_rows"]
+        self.assertEqual(len(scheduled), 157)
+        self.assertEqual(len({r["id"] for r in scheduled}), len(scheduled))
+        self.assertTrue({r["id"] for r in scheduled} <= set(current))
+        jobs = [j for r in scheduled for j in r["jobs"]]
+        self.assertEqual(len(jobs), 245)
+        self.assertEqual(len({j["id"] for j in jobs}), len(jobs))
+        self.assertEqual(Counter(j["conclusion"] for j in jobs), {"success": 245})
+        steps = Counter()
+        for j in jobs:
+            self.assertEqual(sum(j["step_conclusions"].values()), j["step_count"])
+            steps.update(j["step_conclusions"])
+        self.assertEqual(steps, {"success": 2200, "skipped": 10})
+        self.assertEqual(Counter(s["name"] for j in jobs for s in j["nonsuccess_steps"]),
+                         {"Preserve bounded diagnostics on validation failure": 10})
+        artifacts = [a for r in scheduled for a in r["artifacts"]]
+        self.assertEqual(sum(bool(r["artifacts"]) for r in scheduled), 47)
+        self.assertEqual(len(artifacts), 78)
+        self.assertEqual(len({a["id"] for a in artifacts}), len(artifacts))
+        self.assertTrue(all(re.fullmatch(r"sha256:[0-9a-f]{64}", a["digest"]) for a in artifacts))
+        self.assertTrue(set(d["historical_negative_ids_not_visible"]).isdisjoint(current))
+        with self.assertRaises(ValueError):
+            exact_delta(previous, current + [current[0]])
+
     def test_frozen_source_history_delta(self):
         d = load("docs/provenance/2026-12-05-docs-evidence-source-history.json")
         old = load(d["prior_frozen_archive"])

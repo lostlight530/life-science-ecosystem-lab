@@ -382,3 +382,10 @@ Continuity retained the 2,806-byte Knowledge Quality member with SHA-256 `6eabab
 The 09:19 Asia/Shanghai native schedule observation precedes the daily 09:41 and continuity 12:17 nominal cron times for December 26; no December 26 scheduled runs were visible at this cutoff. This is NOT_DUE, not a missed run determination. December 25 has three distinct visible scheduled runs (Daily plus these Bio QA and Continuity executions), not three additional runs beyond the previous Daily observation. No source admission, production mutation, release, institutional certification or external adoption is implied.
 
 中文：26 日回放补齐 25 日原生 Bio QA 与 Continuity 迟到回执；原截止点、原始失败与未知记录保持不动，三份 ZIP 独立保管核验与后来元数据复读分开，六项固定输入和六项扰动检查只验证文件级证据，未知科研结论仍保留；26 日两项日度调度在本次截点尚未到预定时间，不额外启动，不改变生产状态
+
+
+### December 26 · later scheduled-run visibility checkpoint
+
+The December 26 read-only [visible Run census](provenance/README.md#december-26--year-end-github-governance-baseline-open-december-and-w52) re-read the current main and the entire currently visible parent population. Both 09:41 Daily and 12:17 Continuity nominal Asia/Shanghai times had passed; no December 26 scheduled Daily or Continuity was visible at this later cutoff. Status is `NOT_OBSERVED_AT_CUTOFF`, not a proved missed schedule. The earlier 09:19 observation remains `NOT_DUE` at its own cutoff. The December 26 push-triggered self-check is distinct from a schedule event. No substitute dispatch or production write.
+
+中文：本次后续回读不覆盖上午的未到期状态，当前定时 Run 未观测不表示失败或平台故障；保留实际调度、观察截点和未来纠正关系

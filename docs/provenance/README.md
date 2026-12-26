@@ -803,3 +803,28 @@ The cancelled Run's Attempt 1 still reports successful Evidence Tool, Repository
 **REPLAY boundary.** A separate receipt/event field and predecessor-link join passed; replacing the execution attempt or output digest in memory failed the join. This verifies the retained record relationship, not a new native invocation, an artifact replay or scientific validation.
 
 **中文对账：**12 月 22 日审阅了 12 月 21 日原生接收；第 11 条事件和对应回执一致，文档正文未变不等于没有接收。同日 Daily 与随后 Continuity 的执行各自记录，后者不算第 12 次接收；本轮未重跑生产或修改既有周窗
+
+
+## December 26 · year-end GitHub governance baseline (open December and W52)
+
+[Machine-readable current visible Run census and scheduled witness ledger](2026-12-26-native-and-visible-run-census.json) · [offline replay](../../tests/test_docs_evidence_debt_review.py). The collection on December 26 UTC / Asia-Shanghai is an external Agent read-only maintenance review, not the end of a calendar year or a new native execution.
+
+**DEFINE / PIN / QUALIFY:** pinned source main `12a8428dd3172be79d06a60a4b802c44e98779e3`, tree `8e284e805b120e9043af439e93b46346fa42aad2`: 454 reachable commits, one root (`00009a38bc136a7c245270770b005e4e102a870d`, October 16), 429 tracked blobs (34 formal data files), 163 PRs (159 merged, four closed-unmerged #29/#32/#67/#78, no open PRs), all 159 merge SHAs reachable, four release tags and ten current workflow definitions. GitHub repository origin is distinct from the attributed February predecessor. The three established assets and two independent experimental components retain their own execution, publication and acceptance identities. Repository release V1.0 is a governance/provenance milestone, not a new root-distribution version: v0.4.0 and both independent 0.1.0 component identities remain distinct.
+
+**EXECUTE / EVALUATE:** paginated all visible parent Runs (15 full pages plus 47 rows, 1547 distinct IDs): 1494 success, 53 cancelled; 778 push, 608 pull-request, 157 schedule, four workflow_dispatch; every visible latest attempt is 1. Exact set join to the frozen [December 5 census](2026-12-05-docs-evidence-visible-runs.json) retains all 1165 earlier IDs, adds 382 (380 success, two cancelled), and removes none from that particular visible population. Twelve separately recorded earlier failure IDs are absent from the current list; the original failed outcomes and [maintainer-reported cleanup attribution](../lessons/2026-12-10-maintainer-run-cleanup-and-concurrent-review.md) remain separate from an independently authenticated deletion audit. Zero currently visible failed parent Runs does not mean no historical failures occurred.
+
+**Scheduled latest-attempt Job / Step metadata:** 157 original visible scheduled Runs, 245 successful Jobs; 2200 successful steps and ten conditionally skipped failure-diagnostics steps (one per scheduled Knowledge validation), no new execution. The display names and Run identities are retained in the machine record rather than retroactively normalized to one workflow name.
+
+| Native schedule | Visible Runs | Jobs | Successful steps | Skipped steps | Runs with visible Artifact metadata | Visible Artifact objects |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Daily self-check | 68 | 136 | 1090 | 0 | 29 | 58 |
+| Continuity | 69 | 69 | 621 | 0 | 14 | 14 |
+| Knowledge | 10 | 20 | 309 | 10 | 2 | 2 |
+| Bio QA | 10 | 20 | 180 | 0 | 2 | 4 |
+| Total | 157 | 245 | 2200 | 10 | 47 | 78 |
+
+**AUDIT:** all 157 scheduled Run-level Job-list and Artifact-list retrievals succeeded as connector reads. Forty-seven scheduled Runs return 78 distinct current Artifact metadata records, all with provider digests and none marked expired; 110 return no visible Artifact metadata. This is metadata visibility, not historical noncreation, deletion or an independent archive-byte check. Preserve earlier ZIP byte replays separately. Creation-date buckets (Asia/Shanghai) retain current December 481 visible Runs (479 success, two cancelled), 55 scheduled (Daily 24, Continuity 24, Knowledge 3, Bio 4); W52 through this cutoff has 111 visible Runs, 12 scheduled (Daily 5, Continuity 5, Knowledge 1, Bio 1). Both periods are OPEN. See [Daily cutoff](../DAILY_SELF_CHECK.md); nominal 09:41 and 12:17 local times have passed but December 26 scheduled Daily/Continuity were not visible during this readback, not proof of missing delivery.
+
+**REVIEW / REPLAY:** local Python 3.12.16 executed 359 root, 39 Framework and five independent Workflows tests; 403/403 passed before this documentation candidate. Accepted state verification, metadata preflight and publication-boundary preflight passed. The candidate replay adds one offline census regression (360 root + 39 Framework + 5 independent Workflows tests = 404). The current tree retains 11 accepted event/Receipt pairs, ten archived Candidates, 15 selected documents, 17 entities and 26 relations. Latest native receipt gh-50784269823-1 was APPLIED / DOCUMENT_TEXT_UNCHANGED; no new production acceptance or scientific result is inferred. Root/Framework/Workflows local tests are separate from hosted cross-platform CWL tests; cwltool was not installed in this local review. Full historical unscheduled Job/Attempt/ZIP bytes, external registrations, and scientific validity remain outside the current newly executed scope.
+
+中文：本次重点整理 GitHub 自身的身份与治理关系，固定父 Run、最新 Attempt、定时 Job、步骤、Artifact 元数据以及原生接收回执，157 次定时执行不等于 157 次科研发现。当前不可见的失败和产物保留历史身份，不按当前计数覆盖过去，不关闭尚未结束的自然周、月或年度。独立资产、实验组件、生产数据、原生调度、归档版本及外部平台均不改动
