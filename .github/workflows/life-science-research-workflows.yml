@@ -4,14 +4,32 @@ on:
   pull_request:
     paths:
       - "workflows/**"
-      - "lipid/**"
+      - "bio_tool/lipid*.py"
+      - "bio_tool/fixtures/lipid/**"
+      - "framework/src/ls_framework/lipid.py"
+      - "framework/src/ls_framework/protein.py"
+      - "framework/src/ls_framework/cli.py"
+      - "framework/tests/test_lipid_domain.py"
+      - "framework/tests/test_protein_domain.py"
+      - "tests/test_lipid*.py"
+      - "bio_tool/cli.py"
+      - "pyproject.toml"
       - ".github/workflows/life-science-research-workflows.yml"
       - ".gitattributes"
   push:
     branches: [main]
     paths:
       - "workflows/**"
-      - "lipid/**"
+      - "bio_tool/lipid*.py"
+      - "bio_tool/fixtures/lipid/**"
+      - "framework/src/ls_framework/lipid.py"
+      - "framework/src/ls_framework/protein.py"
+      - "framework/src/ls_framework/cli.py"
+      - "framework/tests/test_lipid_domain.py"
+      - "framework/tests/test_protein_domain.py"
+      - "tests/test_lipid*.py"
+      - "bio_tool/cli.py"
+      - "pyproject.toml"
       - ".github/workflows/life-science-research-workflows.yml"
       - ".gitattributes"
   workflow_dispatch:
@@ -63,15 +81,17 @@ jobs:
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
         with:
           python-version: ${{ matrix.python }}
-      - name: Install independent lipid domain
-        run: python -m pip install --no-deps ./lipid
-      - name: Verify machine and human entrypoints
+      - name: Install the existing Bio Tool, RSE and Research Workflows packages
+        run: python -m pip install --no-deps . ./framework ./workflows
+      - name: Verify independently callable domain components
         run: |
-          ls-lipid --help
-          ls-lipid-contract --help
-          ls-lipid-workflow --help
-          python -m unittest discover -s lipid/tests -v
-      - name: Install unchanged shared RSE package separately
-        run: python -m pip install --no-deps ./framework
-      - name: Verify optional general RSE compatibility and replay
-        run: python lipid/tests/test_rse_reference.py
+          ls-bio lipid-audit --help
+          ls-bio lipid-tui --help
+          ls-framework assess-lipid --help
+          ls-framework assess-protein --help
+          ls-research-workflow lipid-annotation-quality --help
+          python -m unittest discover -s tests -p "test_lipid*.py" -v
+          python -m unittest discover -s framework/tests -p "test_*_domain.py" -v
+          python -m unittest discover -s workflows/tests -p test_lipid_domain_workflow.py -v
+      - name: Verify complete offline lipid workflow and shared RSE contract
+        run: python workflows/tests/test_lipid_reference.py

@@ -24,7 +24,7 @@ The last row contains dated observations and design decisions, not automatically
 | Bio Tool | [Bio CLI / CWL](../bio_tool/README.md) |
 | Experimental RSE Framework | [Independent package](../framework/README.md) · [Assurance](../framework/docs/ASSURANCE.md) · [Contract Challenge](../framework/docs/CONTRACT_CHALLENGE.md) |
 | Experimental Research Workflows | [Independent package](../workflows/README.rst) · [Independent CI](../.github/workflows/life-science-research-workflows.yml) |
-| Experimental Lipid domain | [Independent Tool, contract, workflow and TUI](../lipid/README.rst) |
+| Experimental Lipid domain | [Domain navigation across existing Tool, Framework and Workflows](../lipid/README.rst) |
 
 ## Operations, governance and external interoperability
 

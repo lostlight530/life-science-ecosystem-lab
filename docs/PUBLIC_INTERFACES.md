@@ -93,4 +93,12 @@ The domain-neutral `ls-evidence validate-research-case` validates a fixed eight-
 
 ## Experimental Lipid domain (2026-12-26)
 
-The separate [Lipid domain package](../lipid/README.rst) exposes `ls-lipid audit/tui`, `ls-lipid-contract` and `ls-lipid-workflow run/rse-bundle`. Offline inputs are bounded local JSON and the workflow requires a caller-supplied exact SHA-256; output is stdout only. The optional RSE envelope is checked by the existing general Framework with no runtime imports between packages. Neither a domain contract PASS, workflow success nor TUI review authorizes production knowledge or scientific identification.
+The [domain guide](../lipid/README.rst) describes `ls-bio lipid-audit/lipid-tui/lipid-method`,
+`ls-framework assess-lipid` and `ls-research-workflow lipid-annotation-quality/lipid-rse-bundle`.
+The sibling Protein domain contract `ls-framework assess-protein --input INPUT --report AUDIT` checks source binding and residue report invariants, with uncertainty retained as INDETERMINATE.
+The existing three distributions own these interfaces; no `ls-lipid` package is needed.
+Inputs are bounded local JSON. The Lipid workflow explicitly composes the two local
+peer CLI commands with expected input and Tool-method SHA-256, and output is stdout
+only. Original Protein commands and pinned reference workflow stay unchanged.
+Domain contract, software receipt, general RSE assessment and scientific acceptance
+are separate, and do not create production authority.

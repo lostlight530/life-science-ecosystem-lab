@@ -27,3 +27,17 @@ On 2026-12-21, [public API readback](https://bio.tools/api/tool/life-science-pro
 Public reference: [bio.tools Curators Guide](https://biotools.readthedocs.io/en/latest/curators_guide.html), [biotoolsSchema](https://github.com/bio-tools/biotoolsSchema), [EDAM ontology](https://www.ebi.ac.uk/ols4/ontologies/edam/).
 
 See the [integer identity regression and retained reference comparison](../docs/lessons/2026-12-14-pdb-residue-identity-before-aggregation.md) for the bounded source-level correction. Repeated signs and non-ASCII residue-number digits are rejected.
+
+## Lipid computational domain (experimental current source)
+
+The Bio Tool is the general category; this Protein File Audit page and its
+existing bio.tools link continue to identify the original protein object.
+Protein report contract review is independently available as `ls-framework assess-protein` without changing the Bio Tool calculations or registered scope. Lipid is a new internally independent computational domain, with bounded
+FA/TG annotation semantics in [lipid.py](lipid.py) and the same result through
+`ls-bio lipid-audit` and `ls-bio lipid-tui`. `ls-bio lipid-method` reports
+the method-byte identity used by the research workflow. No other package,
+model, external platform or online request is required for this Tool.
+The local reference fixture and its distinct [CC BY 4.0 notice](fixtures/lipid/reference-examples.license.json)
+are not experimental measurements or part of the registered Protein object.
+See [domain guide](../lipid/README.rst). The legacy FASTA/PDB commands and
+published object scope remain unchanged.

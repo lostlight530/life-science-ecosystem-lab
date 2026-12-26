@@ -89,3 +89,19 @@ The CLI by default exits 0 after either `PASS` or `INDETERMINATE`, since a well-
 Both `ls-framework assess` and `python -m ls_framework.challenge` use one shared `--output` guard and same-directory temporary-file replacement when writing report JSON. Replacing an existing report after a fully flushed write reduces the risk of leaving a truncated prior report when an ordinary write or replacement fails; it is **not** a guarantee against power loss, concurrent writers, or hostile filesystem races. It discovers Git checkout roots by walking ancestors of the working directory, input root, bundle and destination, so `data/` and `.git/` are protected when commands run from a checkout subdirectory or use external inputs. Non-finite and excessively nested JSON fail with structured diagnostics, and output-write failures return a nonzero result instead of an uncaught traceback. This is a refusal guard, not a general filesystem sandbox; arbitrary output paths and concurrent filesystem races are not fully controlled. Use ignored `build/` or isolated scratch. None of these commands attest method execution or biological truth.
 
 The [independent Framework assurance matrix](docs/ASSURANCE.md) complements the existing [synthetic contract challenge](docs/CONTRACT_CHALLENGE.md).
+
+## General and separate domain contracts
+
+The general `ls-framework assess` engine and reviewed domains remain
+unchanged. The separately callable `ls-framework assess-lipid --input INPUT
+--report AUDIT --require-pass` consumes the Bio Tool's input and report bytes
+and independently checks their identity, declared levels, chain totals,
+typed results and authority boundary. It imports no Bio Tool algorithm;
+a contract PASS is not proof of a molecular identity. A claim exceeding
+the supported notation fails, unknown/unsupported cases abstain, and a
+scientific conclusion is not accepted. The corresponding `ls-framework assess-protein --input INPUT --report AUDIT
+--require-pass` independently checks source binding, FASTA/PDB report
+inventories, counts and uncertainty flags; existing Protein Tool and pinned
+reference Workflow remain unchanged. This report contract does not reproduce
+sequence parsing or molecular geometry.
+See [Lipid domain guide](../lipid/README.rst) for the two parallel domains.

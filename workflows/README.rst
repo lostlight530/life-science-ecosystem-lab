@@ -68,3 +68,22 @@ This is a source-version limitation, not a workflow acceptance claim. See
 ../docs/lessons/2026-12-14-pdb-residue-identity-before-aggregation.md.
 The four original source pins are unchanged; a future reference upgrade must
 explicitly repin and replay rather than silently overwrite the old implementation.
+
+Second domain: lipid annotation quality (offline)
+-------------------------------------------------
+
+The Research Workflows distribution remains a general collection. Preserve
+the original protein-file-quality implementation and its four reference
+pins without modification. The new lipid-annotation-quality command composes
+the existing Bio Tool and Framework domain-contract CLI explicitly in the
+same local Python environment, verifies an expected input SHA-256 and
+expected Tool-method digest, executes on temporary input bytes, records the
+actual output and contract state, and optionally emits a general RSE
+bundle through lipid-rse-bundle. A rejected domain contract is distinct from
+failed execution. The domain computation and contract are owned by their
+respective general software categories, with no fourth package, live Python
+imports between peers, native data writes, external service or new schedule.
+
+See ../lipid/README.rst for fixed reference inputs and executable commands;
+the historical standalone prototype is retained at the old exact commit
+from PR #165. No external registry or prior release is expanded.

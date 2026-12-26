@@ -3,6 +3,7 @@ import hashlib
 import json
 import re
 from collections import Counter
+from pathlib import Path
 
 MAX_BYTES = 2_000_000
 MAX_RECORDS = 1000
@@ -147,5 +148,24 @@ def audit_document(raw):
     return {"kind": "LS_LIPID_ANNOTATION_AUDIT", "schema_version": "0.1.0",
             "dataset_id": data["dataset_id"], "source_kind": data["source_kind"],
             "input_sha256": hashlib.sha256(raw).hexdigest(),
-            "record_count": len(results), "counts": {x: counts[x] for x in STATUSES},
+            "method": method_identity(), "record_count": len(results), "counts": {x: counts[x] for x in STATUSES},
             "results": results, "scientific_acceptance": "NOT_ASSESSED", "production_authority": "NONE"}
+
+
+
+def method_identity():
+    """Hash the implementation and its terminal adapter, not a model or run ID."""
+    digest=hashlib.sha256()
+    root=Path(__file__).parent
+    for name in ("lipid.py","lipid_cli.py"):
+        raw=(root/name).read_bytes()
+        digest.update(name.encode()+b"\0"+str(len(raw)).encode()+b"\0"+raw)
+    return {"id":"lipid-identity-audit","version":"0.1.0","sha256":digest.hexdigest()}
+
+
+def read_bounded(path):
+    with Path(path).open("rb") as stream:
+        raw=stream.read(MAX_BYTES+1)
+    if len(raw)>MAX_BYTES:
+        raise InputError("file exceeds size limit")
+    return raw

@@ -3,13 +3,21 @@ from __future__ import annotations
 
 import argparse
 import json
+import sys
 from pathlib import Path
 from .engine import assess
 from .paths import resolve_report_target, write_report_atomically
 
 
 def main(argv: list[str] | None = None) -> int:
-    parser = argparse.ArgumentParser(description="Cross-domain life-sciences software contract audit")
+    argv = sys.argv[1:] if argv is None else argv
+    if argv and argv[0] == "assess-protein":
+        from .protein import main as assess_protein_main
+        return assess_protein_main(argv[1:])
+    if argv and argv[0] == "assess-lipid":
+        from .lipid import main as assess_lipid_main
+        return assess_lipid_main(argv[1:])
+    parser = argparse.ArgumentParser(epilog="Domain commands: assess-protein --help, assess-lipid --help", description="Cross-domain life-sciences software contract audit")
     parser.add_argument("command", choices=["assess"])
     parser.add_argument("--bundle", type=Path, required=True)
     parser.add_argument("--root", type=Path)
