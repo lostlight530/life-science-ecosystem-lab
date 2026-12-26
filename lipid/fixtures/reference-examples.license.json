@@ -1,0 +1,20 @@
+{
+  "fixture": "reference-examples.json",
+  "fixture_sha256": "fcb7491956f83fc06d18ada6dc5eb99f2a734e66abf418127e98997e04a9299d",
+  "source": "LIPID MAPS Structure Database (LMSD)",
+  "attribution": "LIPID MAPS Consortium",
+  "license": "CC-BY-4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "provider_terms": "https://www.lipidmaps.org/terms-of-use",
+  "citation_guidance": "https://lipidmaps.org/how-to-link",
+  "references": ["https://doi.org/10.1093/nar/gkl838", "https://doi.org/10.1093/nar/gkad896"],
+  "review_date": "2026-12-26",
+  "changes": "Selected Sum Composition and Abbrev Chains fields transcribed into a bounded original JSON envelope; local identifiers and declared notation levels added by LS. No structure images, original pages, personal data, laboratory samples or study-level data redistributed.",
+  "source_records": [
+    "https://lipidmaps.org/databases/lmsd/LMGL03010113",
+    "https://lipidmaps.org/databases/lmsd/LMGL03010115",
+    "https://lipidmaps.org/databases/lmsd/LMGL03014353",
+    "https://lipidmaps.org/databases/lmsd/LMFA01030120"
+  ],
+  "scope": "Fixture data only; independent software source remains MIT; no implied endorsement, live integration or scientific acceptance."
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": "0.1.0",
+  "dataset_id": "lmsd-selected-reference-examples-2026-12-26",
+  "source_kind": "REFERENCE_EXAMPLES",
+  "records": [
+    {"id":"LMGL03010113-sum","annotation":"TG 52:2","claimed_level":"SUM_COMPOSITION","source_ref":"https://lipidmaps.org/databases/lmsd/LMGL03010113"},
+    {"id":"LMGL03010113-chains","annotation":"TG 16:1_16:1_20:0","claimed_level":"MOLECULAR_SPECIES","source_ref":"https://lipidmaps.org/databases/lmsd/LMGL03010113"},
+    {"id":"LMGL03010115-sum","annotation":"TG 52:2","claimed_level":"SUM_COMPOSITION","source_ref":"https://lipidmaps.org/databases/lmsd/LMGL03010115"},
+    {"id":"LMGL03010115-chains","annotation":"TG 16:0_16:0_20:2","claimed_level":"MOLECULAR_SPECIES","source_ref":"https://lipidmaps.org/databases/lmsd/LMGL03010115"},
+    {"id":"LMGL03014353-sum","annotation":"TG 52:5","claimed_level":"SUM_COMPOSITION","source_ref":"https://lipidmaps.org/databases/lmsd/LMGL03014353"},
+    {"id":"LMGL03014353-chains","annotation":"TG 14:0_18:0_20:5","claimed_level":"MOLECULAR_SPECIES","source_ref":"https://lipidmaps.org/databases/lmsd/LMGL03014353"},
+    {"id":"LMFA01030120-sum","annotation":"FA 18:2","claimed_level":"SUM_COMPOSITION","source_ref":"https://lipidmaps.org/databases/lmsd/LMFA01030120"}
+  ]
+}

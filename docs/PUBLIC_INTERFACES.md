@@ -90,3 +90,7 @@ External researchers and Agents may use human- or machine-readable outputs indep
 ## Common methodological contract across research examples
 
 The domain-neutral `ls-evidence validate-research-case` validates a fixed eight-stage research proposal contract before any case-specific evaluation. It is intentionally not a biological prediction algorithm, scientific ground-truth benchmark or automatic acceptance gate. Current `ls-bio` FASTA/PDB operations are replaceable case adapters; the methodology survives their replacement. See [Research Methodology](RESEARCH_METHODOLOGY.md).
+
+## Experimental Lipid domain (2026-12-26)
+
+The separate [Lipid domain package](../lipid/README.rst) exposes `ls-lipid audit/tui`, `ls-lipid-contract` and `ls-lipid-workflow run/rse-bundle`. Offline inputs are bounded local JSON and the workflow requires a caller-supplied exact SHA-256; output is stdout only. The optional RSE envelope is checked by the existing general Framework with no runtime imports between packages. Neither a domain contract PASS, workflow success nor TUI review authorizes production knowledge or scientific identification.

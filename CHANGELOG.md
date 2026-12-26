@@ -2,6 +2,8 @@
 
 ## Unreleased source changes · root package metadata 0.4.0 (independent GitHub Release clocks)
 
+- Add an experimental standalone Lipid domain package with separate tool, scientific-domain contract, pinned offline workflow and optional TUI. Preserve existing Protein assets, general RSE code, native production and published identities; optional local RSE envelope uses the unchanged reviewed metabolomics domain. No external integration or release.
+
 ### Material repository delta since v0.5.1 (unreleased)
 
 - #88: add candidate-relative knowledge source binding and real-artifact transfer checks using fixed upstream fixtures; distinguish source binding from upstream authenticity and scientific validity.

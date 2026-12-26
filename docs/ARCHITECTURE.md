@@ -1,6 +1,6 @@
 # Life Science Lab · Canonical Architecture
 
-## Three established peer assets and two experimental components
+## Established peer assets and experimental domain systems
 
 1. **Knowledge Workflow** — `.github/` is the canonical lifecycle and knowledge runtime. The GitHub Actions workflow controls scheduling, source ingestion, knowledge transformation, state recovery, conditional persistence and receipts; a CWL computational sub-workflow offers portable replay
 2. **Evidence Tool** — `evidence/` is an independent Python package and CLI for source identification, immutable provenance, diff/replay, scientific-software documentation checks and independent verdicts
@@ -9,9 +9,11 @@
 
 5. **Research Workflows (experimental)** — `workflows/` is a separate computational workflow distribution using byte-pinned reference implementations. It has its own read-only CI and no native production authority.
 
+6. **Lipid domain (experimental)** — [`lipid/`](../lipid/README.rst) independently packages a bounded FA/TG Tool, domain contract, Workflow, and terminal review. The former two-component baseline remains historically accurate; the new domain is additive, not an established asset.
+
 Each established asset has an independently callable entry point. **No software entity's identity is defined by that call graph**. The root distribution packages the three established assets; native Knowledge imports shared Evidence helpers. Framework and Research Workflows install separately; the latter uses pinned reference copies, not live legacy imports.
 
-The frozen `v0.4.0` release and Zenodo DOI cover the three established assets. Framework 0.1.0 appears in later repository archives, but is not a separately registered release. Research Workflows 0.1.0 entered main on 2026-12-02 after v0.5.1. CodeMeta inventories five current source components without expanding earlier DOI or registry scopes.
+The frozen `v0.4.0` release and Zenodo DOI cover the three established assets. Framework 0.1.0 appears in later repository archives, but is not a separately registered release. Research Workflows 0.1.0 entered main on 2026-12-02 after v0.5.1. CodeMeta inventories six current source components without expanding earlier DOI or registry scopes.
 
 ## 中文架构身份与责任分界 / Bilingual architecture and responsibility boundary
 
@@ -25,7 +27,15 @@ The frozen `v0.4.0` release and Zenodo DOI cover the three established assets. F
 
 The experimental [research workflow collection](../workflows/README.rst) is a separate distribution, `ls-research-workflows`, with CLI `ls-research-workflow`. It is not a replacement for the native Knowledge Workflow or a new established asset. Its original four copied modules are commit- and blob-pinned reference implementations; only the new collection owns their update policy. No old package import, native acceptance or external registration is required. The original three-asset and Framework packaging and publication clocks remain distinct.
 
-The original nine Actions definitions remain unchanged by #104; the repository now contains ten. The [new read-only verification definition](../.github/workflows/life-science-research-workflows.yml) owns only the experimental package installation and tests. It does not join the original four-domain aggregate verdict, schedule a production task or inherit production permissions. Historical registers retain their nine-definition cutoffs; current governance separately classifies the added automation definition and the narrowly scoped research-workflow source, tests, documentation and schema paths. Path classification is not code approval or scientific acceptance.
+The original nine Actions definitions remain unchanged by #104; the repository now contains ten. The [new read-only verification definition](../.github/workflows/life-science-research-workflows.yml) owns the experimental package installation and tests. Its original protein job is retained; a separate Lipid job verifies the new domain and optional shared-framework compatibility. It does not join the original four-domain aggregate verdict, schedule a production task or inherit production permissions. Historical registers retain their nine-definition cutoffs; current governance separately classifies the added automation definition and the narrowly scoped research-workflow source, tests, documentation and schema paths. Path classification is not code approval or scientific acceptance.
+
+## General/domain architecture — 2026-12-26
+
+The [architecture discussion](https://github.com/lostlight530/life-science-ecosystem-lab/pull/164#issuecomment-8085046569) establishes one shared LS RSE layer and parallel Protein and Lipid scientific domains. General RSE owns method, identity, evidence structure and replay mechanisms; domains own applicable scientific semantics, computations, reference cases and acceptance criteria. The domain computation must remain independently callable. The CLI is the machine interface; TUI is an optional human review surface over the same result. Only guarded native Knowledge can accept production data.
+
+Protein logically groups existing Bio Tool and protein Research Workflow without moving their files, versions, pinned reference code or registry identities. Lipid has its own paths and package. It produces an optional RSE bundle using the existing reviewed metabolomics category; the independent general Framework remains unchanged and no external platform is integrated. Neither domain needs the other or the general framework to run a calculation. The first compatibility test is actual offline lipid replay and optional general contract assessment with Protein regression unchanged. Scientific acceptance remains separate. Nucleic acids and carbohydrates remain possible future domains, not implemented capabilities.
+
+中文：总框架与两套学科组件逻辑独立，不改变正式资产与外部身份；总框架规定怎样验证，Protein、Lipid 独立规定什么结果满足领域合同；正式数据接受仍由原生 Knowledge 负责
 
 ## Native lifecycle
 

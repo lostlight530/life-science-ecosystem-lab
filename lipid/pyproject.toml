@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ls-lipid"
+version = "0.1.0"
+description = "Independent bounded lipid annotation audit and reproducible research workflow"
+readme = "README.rst"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+dependencies = []
+
+[project.scripts]
+ls-lipid = "ls_lipid.cli:tool_main"
+ls-lipid-contract = "ls_lipid.cli:contract_main"
+ls-lipid-workflow = "ls_lipid.cli:workflow_main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

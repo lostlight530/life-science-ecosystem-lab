@@ -27,6 +27,8 @@
 
 - Independent experimental computational workflows on bounded public or non-sensitive inputs; separate execution and reports, with no automatic production acceptance
 
+- Independent experimental Lipid annotation contracts and pinned offline workflow, scoped to unmodified FA/TG notation. No external platform runtime or scientific identity/human acceptance claim. See [Lipid domain](../lipid/README.rst).
+
 ## Out of scope
 
 - Biological interpretation or efficacy claims
