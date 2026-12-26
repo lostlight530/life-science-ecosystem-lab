@@ -36,6 +36,48 @@ def _strict_int(x):
     return type(x) is int and x>=0
 
 
+_LITERAL_CHAIN = re.compile(r"([1-9][0-9]{0,2}):([0-9]{1,3})(?:\(([1-9][0-9]{0,2}[EZ](?:,[1-9][0-9]{0,2}[EZ])*)\))?", re.ASCII)
+
+
+def _literal_projection(annotation):
+    """Independent bounded notation-to-report oracle, not chemical identification."""
+    cls, separator, body = annotation.partition(" ")
+    if not separator or cls not in {"FA", "TG"} or not body or ("_" in body and "/" in body):
+        raise ValueError("literal annotation outside supported FA/TG subset")
+    sep = "/" if "/" in body else "_" if "_" in body else None
+    parts = body.split(sep) if sep else [body]
+    if sep and (cls != "TG" or len(parts) != 3):
+        raise ValueError("literal chain count")
+    chains = []
+    for part in parts:
+        match = _LITERAL_CHAIN.fullmatch(part)
+        if match is None:
+            raise ValueError("literal chain syntax not supported")
+        carbon, double_bonds = int(match.group(1)), int(match.group(2))
+        if carbon < 2 or double_bonds >= carbon - 1:
+            raise ValueError("literal count range")
+        details = [] if not match.group(3) else [
+            {"position": int(x[:-1]), "geometry": x[-1]} for x in match.group(3).split(",")]
+        positions = [x["position"] for x in details]
+        if positions and (len(positions) != double_bonds or positions != sorted(set(positions))
+                          or any(p < 2 or p >= carbon for p in positions)):
+            raise ValueError("literal double-bond detail")
+        chains.append({"carbon_count": carbon, "double_bond_count": double_bonds, "double_bonds": details})
+    carbon = sum(c["carbon_count"] for c in chains)
+    double_bonds = sum(c["double_bond_count"] for c in chains)
+    if cls == "TG" and not sep:
+        if carbon < 6 or double_bonds > carbon - 6 or chains[0]["double_bonds"]:
+            raise ValueError("literal TG sum range")
+        chains = []
+        complete = None
+    else:
+        complete = all(len(c["double_bonds"]) == c["double_bond_count"] for c in chains)
+    return {"lipid_class": cls,
+            "notation_level": "SN_POSITION" if sep == "/" else "MOLECULAR_SPECIES" if sep else "SUM_COMPOSITION",
+            "carbon_count": carbon, "double_bond_count": double_bonds, "chains": chains,
+            "positions_declared": sep == "/", "double_bond_details_complete": complete}
+
+
 def assess_lipid(input_bytes,report_bytes):
     """Independently inspect identity, typed result claims and declared acceptance limits."""
     result={"kind":"LS_LIPID_DOMAIN_CONTRACT","schema_version":"0.1.0","status":"FAIL",
@@ -88,6 +130,10 @@ def assess_lipid(input_bytes,report_bytes):
                 raise ValueError("unresolved/consistent report missing notation")
             if status=="CONSISTENT" and (claim not in _LEVEL or _LEVEL[claim]>_LEVEL[level]):
                 raise ValueError("unsupported claim promoted")
+            if status in {"CONSISTENT","UNRESOLVED"}:
+                expected = _literal_projection(original["annotation"])
+                if any(row[key] != value for key, value in expected.items()):
+                    raise ValueError("literal annotation projection mismatch")
             if status=="CONSISTENT" or level is not None:
                 if not _strict_int(row["carbon_count"]) or not _strict_int(row["double_bond_count"]) or row["carbon_count"]<2:
                     raise ValueError("invalid totals")

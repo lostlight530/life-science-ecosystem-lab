@@ -41,3 +41,13 @@ The local reference fixture and its distinct [CC BY 4.0 notice](fixtures/lipid/r
 are not experimental measurements or part of the registered Protein object.
 See [domain guide](../lipid/README.rst). The legacy FASTA/PDB commands and
 published object scope remain unchanged.
+
+### Domain calculation and contract separation
+
+The software distribution and original Protein registration remain distinct
+from current experimental Lipid source additions. Bio Tool computes the
+bounded report, while the separate Framework contract can independently
+check literal Lipid annotation-to-report projection; it does not certify
+molecular identification. The Tool's method pin covers its calculation and
+terminal adapter; a Framework-only contract change does not replace that pin.
+Use the [domain guide](../lipid/README.rst) for fixture provenance and replay.

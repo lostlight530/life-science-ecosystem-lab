@@ -105,3 +105,13 @@ ls-evidence audit-ecosystem --root . --output build/interop.json
 ## Optional Agent research attribution
 
 `EXTERNAL_AGENT_RESEARCH_HANDOFF` and `RESEARCH_CASE_PROPOSAL` may include the optional, deliberately untrusted `proposer` object with exact fields `agent_label`, `execution_surface` and `assertion: "SELF_DECLARED"`. Absence is backward compatible. Passing validation never authenticates the originating model/runtime or certifies a research claim. The shared policy is implemented in `evidence/agent_identity.py`, with negative tests in both scientific proposal validators. See [cross-agent field study](../docs/AGENT_CLUSTER_RESEARCH_CASE.md).
+
+## General/domain boundary
+
+Evidence remains the source/provenance and static research-software Tool; do
+not move molecular algorithms into it. Protein and Lipid computation is owned
+by [Bio Tool](../bio_tool/README.md), domain report contracts by
+[Framework](../framework/README.md), and local replay by
+[Research Workflows](../workflows/README.rst). This is distinct from native
+approved-source collection; a new experimental domain sample or public
+reference does not automatically extend the native source registry.

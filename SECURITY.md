@@ -5,7 +5,7 @@
 **English scope note:** Use GitHub's private security-advisory channel for sensitive disclosures; never include credentials, private links, person-level health/clinical data or unpatched exploit details in public artifacts. Passing CI, repository publication and DOI metadata do not imply clinical, privacy or security certification
 
 
-This is a public research-software repository. Only public interfaces, documented input/output formats, examples using synthetic non-sensitive data, tests and reproducibility metadata are published
+This is a public research-software repository. Only public interfaces, documented input/output formats, synthetic non-sensitive examples, separately reviewed minimal public reference data with explicit reusable licensing, tests and reproducibility metadata are published. Protein/Lipid inputs may contain sensitive research material: use authorized non-sensitive local copies, do not upload input or reports to public Issues/Artifacts without review, and retain distinct code/data licenses. The included Lipid fixture is a small molecular-reference projection, not patient-level or experimental measurement data
 
 Do **not** put tokens, private URLs, credentials, personally identifying research records, unpublished source documents, internal research plans, private decision records or access-controlled information in issues, pull requests, workflow inputs or CI artifacts
 

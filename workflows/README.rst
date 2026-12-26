@@ -87,3 +87,15 @@ imports between peers, native data writes, external service or new schedule.
 See ../lipid/README.rst for fixed reference inputs and executable commands;
 the historical standalone prototype is retained at the old exact commit
 from PR #165. No external registry or prior release is expanded.
+
+Current acceptance note
+~~~~~~~~~~~~~~~~~~~~~~~
+
+A Lipid workflow's Tool method SHA-256 identifies the calculation and
+terminal adapter in Bio Tool. Framework domain assessment is separately
+executed and its result binds the exact report bytes; a Framework-only
+contract correction must not silently repin the unchanged Tool. The
+independent test validates the two domains' actual local execution,
+preserving wrong-method pin, tampered report, overclaimed domain and
+uncertainty states. The original Protein workflow still uses its pinned
+reference implementation and does not require the other two LS packages.

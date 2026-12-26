@@ -127,3 +127,14 @@ The minimal change retains raw selected residue names for duplicate consistency 
 Reviewed all 16 Asia/Shanghai review dates against the existing dated provenance at the pinned December 10 source. New lesson dates are evidence dates, not backdated publication dates. December 10 is partial at this review cutoff. Thirteen distinct dated lessons above are warranted; three dates have no separate lesson: Nov 25 (late Continuity resolves an existing cutoff distinction), Nov 30 (period-to-cutoff and eighth acceptance; retention/closure synthesized Dec 1), Dec 9 (bounded Daily and nine-event verification repeat established rules). Keep the original Nov 15 F01–F30 atlas and all earlier lessons unchanged; no duplicate raw archive or repeated experiment is implied.
 
 Return to the [documentation map](../README.md) or [provenance index](../provenance/INDEX.md).
+
+### 2026-12-26 · Literal identity versus internally consistent aggregate
+
+[Domain alignment correction](../PROVENANCE.md#december-26--domain-alignment-current-contract-audit)
+retains a new reproducible failure pattern: equal totals can conceal substituted
+chain composition, and a valid report digest does not prove that its derived
+fields still match the stated annotation. The independent bounded literal oracle
+rejects a changed sum count, same-total substituted chains and changed explicit
+geometry while matching controls pass. The correction belongs to the Lipid
+domain contract; the general engineering digest checker and scientific identity
+claims remain distinct. This links the owning dated evidence rather than creating a duplicate lesson artifact.

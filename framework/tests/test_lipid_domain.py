@@ -38,3 +38,41 @@ class DomainContract(unittest.TestCase):
         r["results"][0]["status"]="UNRESOLVED"
         r["counts"]["CONSISTENT"]=0;r["counts"]["UNRESOLVED"]=1
         self.assertEqual(assess_lipid(raw,json.dumps(r).encode())["status"],"INDETERMINATE")
+
+    def test_rehashed_literal_sum_mismatch_is_rejected(self):
+        raw,r=inputs()
+        r["results"][0]["carbon_count"]=53
+        self.assertEqual(assess_lipid(raw,json.dumps(r).encode())["status"],"FAIL")
+
+    def test_same_total_different_chain_composition_is_rejected(self):
+        raw,r=inputs("MOLECULAR_SPECIES")
+        d=json.loads(raw)
+        name="TG 16:1_16:1_20:0"
+        d["records"][0]["annotation"]=name
+        raw=json.dumps(d).encode()
+        r["input_sha256"]=hashlib.sha256(raw).hexdigest()
+        row=r["results"][0]
+        row.update(annotation=name,notation_level="MOLECULAR_SPECIES",double_bond_details_complete=False,
+                   chains=[{"carbon_count":16,"double_bond_count":0,"double_bonds":[]},
+                           {"carbon_count":16,"double_bond_count":0,"double_bonds":[]},
+                           {"carbon_count":20,"double_bond_count":2,"double_bonds":[]}])
+        self.assertEqual(assess_lipid(raw,json.dumps(r).encode())["status"],"FAIL")
+        row["chains"]=[{"carbon_count":16,"double_bond_count":1,"double_bonds":[]},
+                       {"carbon_count":16,"double_bond_count":1,"double_bonds":[]},
+                       {"carbon_count":20,"double_bond_count":0,"double_bonds":[]}]
+        self.assertEqual(assess_lipid(raw,json.dumps(r).encode())["status"],"PASS")
+
+    def test_geometry_projection_mismatch_is_rejected(self):
+        raw,r=inputs("SUM_COMPOSITION")
+        d=json.loads(raw)
+        name="FA 18:1(9Z)"
+        d["records"][0]["annotation"]=name
+        raw=json.dumps(d).encode()
+        r["input_sha256"]=hashlib.sha256(raw).hexdigest()
+        row=r["results"][0]
+        row.update(annotation=name,lipid_class="FA",carbon_count=18,double_bond_count=1,
+                   chains=[{"carbon_count":18,"double_bond_count":1,"double_bonds":[{"position":9,"geometry":"E"}]}],
+                   double_bond_details_complete=True)
+        self.assertEqual(assess_lipid(raw,json.dumps(r).encode())["status"],"FAIL")
+        row["chains"][0]["double_bonds"][0]["geometry"]="Z"
+        self.assertEqual(assess_lipid(raw,json.dumps(r).encode())["status"],"PASS")

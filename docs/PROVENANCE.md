@@ -388,3 +388,38 @@ At 13:13:49.147Z–13:13:51.756Z, six pinned main history pages (100/100/100/100
 Downloaded six actual Artifact ZIPs: 16781800253, 16781130458, 16800762652, 16809567909, 16754886901 and 16754568533; all six local SHA-256 values match provider metadata. Five file Blob identities recovered from verified Knowledge Artifact 16800762652 match pinned main (candidate, knowledge, graph entities, relations and manifest). Recovered all 39 Python source files for the three established assets from portable crate 16754886901 and matched their Git Blob identities against pinned main. Local Python 3.13.5 ran nine fresh positive CLI invocations (Evidence validation, Knowledge build/verify, Graph project/verify, candidate-bound and structural-only quality, Bio FASTA/PDB); all exited 0. Rebuilt knowledge and three graph files exactly match native bytes, and both Bio reports match Artifact 16754568533 byte-for-byte. Three subprocess negative controls (zero bundle digest, FASTA stop symbol, altered graph entity) exited 2. Local structural quality output equals both Knowledge and Continuity report bytes (digest `446f09e16c584d3610ad573feb5b008834ab809c066d1080d9395c253f551293`); candidate-bound report independently passes with distinct digest `de6f303fefc8fe8c9815cf5f8f90bac3f2ed7e40b231a57896c0b8eb02414c78`. These scopes are not interchangeable.
 
 **REVIEW — boundaries.** The exact #137 main-head push runs 49296046683 (four-domain validate aggregate), 49296046646 (Bio offline; pinned field Job skipped), 49296046616 (Evidence), and 49296046487 (Research Workflows Ubuntu/Windows) report success. Framework sources are unchanged in the two-commit delta; the observed Framework run 47513830028 has two successful platform Jobs, not a new local Framework execution. New complete local Framework/Research Workflows suites, standalone CWL execution, a full local repository checkout and exhaustive historical log/Attempt/Artifact recovery were not performed. Local Git DNS was unavailable. See [Daily Self-Check](DAILY_SELF_CHECK.md) for the two-plane reports, including one inconclusive institutional probe despite the successful parent. No source registry, production data, release, taxonomy, schedule, method contract or scientific claim changed by this external review. Existing lessons already cover retention, clock and binding distinctions; no additional lesson file is needed for this observation. **Subsequent December 15 lesson review:** that initial no-new-lesson decision is narrowed after comparing the two fixed graph manifests and topic counts; the distinct stable-cardinality versus changed-content contrast warrants [one transferable lesson](lessons/2026-12-15-upstream-content-and-knowledge-propagation.md), not a second raw evidence archive. Branch metadata reports protected=false, rulesets list empty; CI does not establish server-enforced protection. Candidate PR and human merge authority remain separate. `NATIVE_TENTH_ACCEPTANCE_OBSERVED / UPSTREAM_TEXT_CHANGE_BOUND / SIX_ARTIFACT_BYTES_MATCH / THREE_ASSET_LOCAL_REPLAY_PASS / NO_NEW_SCIENTIFIC_CLAIM / FULL_FIVE_COMPONENT_REPLAY_PARTIAL`.
+
+## December 26 · domain alignment current contract audit
+
+Base [f5c15407](https://github.com/lostlight530/life-science-ecosystem-lab/commit/f5c15407f824e7840473da988674769212533632),
+tree `84bc332016de80327c0103a63e85d7c560bc5b81`: 444 tracked blobs.
+The architecture and previous delivery are recorded in the
+[dated provenance ledger](provenance/README.md#december-26--protein-and-lipid-development-and-governance-alignment).
+This is a new local audit and correction candidate, not a repeat of
+historical native execution.
+
+DEFINE: a typed Lipid report must preserve the literal meaning of its
+supported supplied annotation. PIN: existing domain contract and synthetic
+inputs at the above base. QUALIFY: the tests deliberately forge internally
+consistent software reports; they are not experimental lipidomics data.
+EXECUTE/EVALUATE: three focused negative regression cases initially returned
+PASS on the old Framework (changed literal sum count, equal total with
+different chain composition, and altered declared E/Z geometry). The
+independent literal-projection check was added to the separate Lipid domain
+contract. The same three cases now return FAIL and matching controls pass.
+AUDIT: the Tool implementation/method pin, original source fixture/rights,
+general Framework engine, Protein computation and native data/authority
+remain unchanged. REVIEW/REPLAY: at the current local candidate, 444 tracked paths were read;
+119 JSON, three JSON-LD, three JSONL and three TOML files parsed, and 25
+YAML/CWL/CFF documents parsed as syntax (not schema certification). Local
+Python executed 372 root, 49 Framework and seven Research Workflows tests
+(428 total), plus separate Protein/Lipid actual replay, report tamper and
+method-pin refusal. The existing Project Custom runner's ten mandatory
+checks and one advisory invocation completed PASS; the embedded ecosystem
+preflight substantive result remains REVIEW_REQUIRED (native main is not
+the portable executable; external statuses NOT_VERIFIED), not a failed
+software test or new external registration. Its 81-file presence/digest
+manifest and three established root commands remain a local contract only.
+Exact-head hosted CI and remote readback are separate. Scientific identity
+and biological validity remain NOT_ASSESSED. This is a reproducible engineering false-acceptance
+correction, not a revision of earlier actual execution records.

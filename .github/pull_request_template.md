@@ -9,7 +9,7 @@ State the observable problem, falsifier, affected scope and expected result.
 - [ ] Established Bio Tool
 - [ ] Experimental RSE Framework
 - [ ] Experimental Research Workflows
-- [ ] Experimental Lipid domain
+- [ ] Scientific domain change (Protein, Lipid or other explicitly scoped domain; identify owning Tool, Framework or Research Workflows surface)
 - [ ] Execution infrastructure / checks / tests
 - [ ] Current documentation / metadata / contribution contracts
 - [ ] Historical evidence (additive only)
@@ -42,3 +42,10 @@ Identify the previous tag and immutable candidate SHA, material changes, reposit
 ## Non-claims and limitations
 
 Report unexecuted checks, unknowns, failures and review responsibility. A checked box is not execution evidence. Distinguish applicable checks from path-filtered or conditional skips, independent local execution from hosted CI, and branch/ruleset observations from enforced protection. Preserve original evidence and report post-merge main separately.
+
+For a scientific-domain change, record exact input and method pins,
+source/license boundary, positive/negative/uncertainty outcomes, separate
+domain contract and execution/replay status, preserved existing domain paths
+and whether any external identity is affected. Follow the
+[domain expansion SOP](../docs/MAINTENANCE.md#scientific-domain-expansion-sop--generalcategory-and-domain-separation).
+No new package, native profile or registration is implied.

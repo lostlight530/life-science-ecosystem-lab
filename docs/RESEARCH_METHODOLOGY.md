@@ -77,9 +77,11 @@ python -m unittest discover -s tests -p 'test_research_case.py' -v
 
 ## Replaceable examples and genuine generalizability
 
-The current fixed protein examples illustrate data-quality computation and pinned Git identity; the scientific-workflow corpus illustrates evidence/knowledge lifecycle and replay. These prove specific contracts in particular cases—not generalized biological or scientific correctness. Replacing the examples to test transferability must retain fixed core gates while documenting new failure modes, negative controls, reference sets, measurement limitations and independent reviewer evidence. Example choice can vary; **sampling and scientific conclusions still require an explicit, reproducible design**.
+The current fixed Protein examples illustrate data-quality computation and pinned Git identity. The selected public Lipid reference annotations illustrate differing molecular-annotation levels and a method/input-pinned execution; the seven fields are not independent molecular observations. Both share the same eight stages and separate domain contracts. The scientific-workflow corpus further illustrates evidence/knowledge lifecycle and replay. These prove specific contracts in particular cases—not generalized biological or scientific correctness. Replacing the examples to test transferability must retain fixed core gates while documenting new failure modes, negative controls, reference sets, measurement limitations and independent reviewer evidence. Example choice can vary; **sampling and scientific conclusions still require an explicit, reproducible design**.
 
 Synthetic fixtures are permitted only for labeled software-contract regression. They cannot be presented as field samples, external observations, benchmark ground truth or evidence for a scientific conclusion. A field case described as real must bind the actual source bytes to an immutable source identity and digest, preserve licensing and measurement limits, and retain negative or failed outcomes without substituting fabricated success data.
+
+Architecture of method transfer: software categories own computation, contract and workflow respectively; scientific domains own independent semantics, eligible data, reference cases and acceptance criteria. Protein and Lipid are source-backed engineering cases, not evidence that every scientific domain has been implemented. Follow the [domain expansion SOP](MAINTENANCE.md#scientific-domain-expansion-sop--generalcategory-and-domain-separation).
 
 ## Cross-version durability
 

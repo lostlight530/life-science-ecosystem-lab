@@ -105,3 +105,15 @@ inventories, counts and uncertainty flags; existing Protein Tool and pinned
 reference Workflow remain unchanged. This report contract does not reproduce
 sequence parsing or molecular geometry.
 See [Lipid domain guide](../lipid/README.rst) for the two parallel domains.
+
+### Dated literal-projection correction (2026-12-26)
+
+The Lipid domain evaluator must compare the supported input notation directly
+to the reported class, sum, chain composition and explicit double-bond
+position/geometry, not merely verify report totals and typed fields. A
+rehashed report with the same total but different chain composition is a
+concrete false acceptance, not a biological finding. The independent bounded
+literal oracle rejects those inconsistencies while retaining unresolved and
+unsupported evidence. It imports no Bio Tool implementation, does not
+introduce new chemical identification capability and leaves the general
+engine and Protein computation unchanged. See the [recorded correction](../docs/PROVENANCE.md#december-26--domain-alignment-current-contract-audit).

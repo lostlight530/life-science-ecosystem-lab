@@ -23,3 +23,13 @@ The compact execution receipt records the registry SHA-256, GitHub execution ide
 ## Current scope review · 2026-12-05
 
 The manifest now also checks the presence and byte identity of the independent experimental Research Workflows entry files and CI definition, collaboration templates and current navigation guides. The three established required commands remain unchanged; independent experimental suites retain their separate CI. A presence check is not execution of an experimental suite. The daily runner's aggregate execution PASS is distinct from an embedded ecosystem preflight REVIEW_REQUIRED or other substantive verdict. Read both reports; an advisory result must not be presented as registry acceptance.
+
+## Current domain alignment · 2026-12-26
+
+The manifest includes Protein and Lipid implementation/contract/workflow entry
+files, their test owners, fixed reference and data-license notice, and the
+canonical maintenance guide. No fourth command or new check ID is added.
+File presence and byte digest are not proof of algorithm correctness; the root
+regression and independent Linux/Windows Framework/Research Workflows jobs
+retain their own actual execution scopes. No external registry dependency
+or production-write permission is introduced.
