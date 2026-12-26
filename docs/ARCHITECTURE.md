@@ -4,14 +4,14 @@
 
 1. **Knowledge Workflow** — `.github/` is the canonical lifecycle and knowledge runtime. The GitHub Actions workflow controls scheduling, source ingestion, knowledge transformation, state recovery, conditional persistence and receipts; a CWL computational sub-workflow offers portable replay
 2. **Evidence Tool** — `evidence/` is an independent Python package and CLI for source identification, immutable provenance, diff/replay, scientific-software documentation checks and independent verdicts
-3. **Bio Tool** — `bio_tool/` is an independent Python package and CLI for bounded protein FASTA/PDB quality analysis, with portable CWL command wrappers
+3. **Bio Tool** — `bio_tool/` is an independent Python package and CLI for bounded biological file-quality computation: existing Protein FASTA/PDB with portable CWL adapters, and experimental Lipid FA/TG annotation audit with a read-only terminal review
 4. **Framework (experimental)** — `framework/` is an independent Python distribution for *life-sciences cross-domain software engineering contracts*. It is not a Tool, a biological interpretation engine or part of the other three assets. See [ADR](ADR-INDEPENDENT-LS-FRAMEWORK.md)
 
-5. **Research Workflows (experimental)** — `workflows/` is a separate computational workflow distribution using byte-pinned reference implementations. It has its own read-only CI and no native production authority.
+5. **Research Workflows (experimental)** — `workflows/` is a separate computational workflow distribution with self-contained byte-pinned Protein reference implementations and explicit local Lipid Tool/Framework CLI composition. It has its own read-only CI and no native production authority.
 
 6. **Lipid domain (experimental)** — [domain guide](../lipid/README.rst), not an additional software distribution. Computation lives in `bio_tool/`, domain contract in `framework/`, and workflow in `workflows/`. The original standalone prototype is retained at the immutable [PR #165 source](https://github.com/lostlight530/life-science-ecosystem-lab/tree/32c0b7c3901f38a03ad5c7caa2b240ae9d487df1/lipid).
 
-Each established asset has an independently callable entry point. **No software entity's identity is defined by that call graph**. The root distribution packages the three established assets; native Knowledge imports shared Evidence helpers. Framework and Research Workflows install separately; the latter uses pinned reference copies, not live legacy imports.
+Each established asset has an independently callable entry point. **No software entity's identity is defined by that call graph**. The root distribution packages the three established assets; native Knowledge imports shared Evidence helpers. Framework and Research Workflows install separately. The Protein workflow uses pinned reference copies; the Lipid workflow explicitly invokes installed local CLI entrypoints without cross-package Python imports.
 
 The frozen `v0.4.0` release and Zenodo DOI cover the three established assets. Framework 0.1.0 appears in later repository archives, but is not a separately registered release. Research Workflows 0.1.0 entered main on 2026-12-02 after v0.5.1. CodeMeta inventories five current source components without expanding earlier DOI or registry scopes.
 
@@ -48,9 +48,7 @@ frozen versions; Lipid code is now owned by the corresponding general
 software categories, not by a fourth package. No external platform is
 integrated. The old standalone Lipid experiment is a separately identified
 historical version, not silently rewritten. The MIT code / CC BY 4.0 source
-fixture boundary follows the original data bytes into Bio Tool. Only source
-comments and documentation describe this hierarchy; runtime execution and
-tests determine actual interfaces.
+fixture boundary follows the original data bytes into Bio Tool. The hierarchy is implemented through the category-owned modules, public CLI commands, package boundaries and independently exercised tests; it is not inferred from directory names.
 
 中文：总软件类别分别为 Tool、Framework、Workflows；各自拥有学科专用
 实现、测试和接口，Protein、Lipid 是横向独立领域，不能混淆领域与包身份。

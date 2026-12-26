@@ -14,8 +14,8 @@ This directory owns the scientific knowledge-production lifecycle, including wor
 | `workflows/validate.yml` | Reproducibility and metadata gate for pull requests |
 | `workflows/life-science-evidence.yml` | Independent verification-tool CI |
 | `workflows/life-science-framework.yml` | Independent Linux and Windows checks for the experimental Framework |
-| `workflows/life-science-research-workflows.yml` | Separate Linux/Windows checks for experimental root Workflows |
-| `workflows/life-science-bio.yml` | Independent Bio CLI/CWL and pinned-source verification |
+| `workflows/life-science-research-workflows.yml` | Separate Linux/Windows tests for the Protein reference workflow and Lipid three-category composition |
+| `workflows/life-science-bio.yml` | Independent Bio CLI regression (Protein and Lipid); original Protein CWL and conditional pinned-source verification |
 | `workflows/life-science-continuity.yml` | Accepted-state continuity |
 | `workflows/life-science-live-evidence.yml` | Read-only source evidence drill |
 | `knowledge/main.cwl` | Portable offline computational sub-workflow and regression fixture |
@@ -31,7 +31,7 @@ The required `validate.yml` workflow uses four actor-neutral, read-only domains:
 
 **Experimental Framework:** [`../framework/`](../framework/README.md) is a separately installed software-contract package added after the frozen `v0.4.0` three-asset release. Its dedicated workflow preserves the existing Linux check and adds a Windows exact-byte replay check. It is not the WorkflowHub executable, a fourth Tool or a production writer
 
-The independent [Research Workflows](../workflows/README.rst) package is separate from the native runtime and WorkflowHub 2347. Its read-only CI is not part of the original aggregate verdict. Ten Actions definitions exist as of 2026-12-02.
+The independent [Research Workflows](../workflows/README.rst) package is separate from the native runtime and WorkflowHub 2347. Its read-only CI is not part of the original aggregate verdict. Protein's reference job is self-contained; the Lipid job installs the three existing distributions and explicitly composes local Bio Tool and Framework domain-contract CLIs. Neither adds a native schedule, required external login, source-profile entry or accepted-data write. Ten Actions definitions exist as of 2026-12-02.
 
 ## Three different customization boundaries
 

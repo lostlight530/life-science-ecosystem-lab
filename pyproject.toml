@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "life-science-ecosystem-lab"
 version = "0.4.0"
-description = "GitHub-native life-science knowledge workflow and independent research-evidence tool and protein bioinformatics quality analysis"
+description = "Life-science research software engineering: native Knowledge, Evidence and Bio Tool with Protein and Lipid domain capabilities"
 readme = "README.md"
 requires-python = ">=3.11"
 license = {text = "MIT"}

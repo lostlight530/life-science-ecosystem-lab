@@ -33,12 +33,12 @@ For an end-to-end **read-only replay with negative controls and claim-level revi
 | Local Tool inspection | JSON + optional Markdown and SARIF, PASS / WARN / FAIL | A scientific conclusion, remote website reachability, full standards conformance |
 | Evidence collection/aggregation | Approved source revision, object identity, digests, diagnostics, candidate eligibility | The scientific meaning of the source documents is correct |
 | Computational knowledge replay | Deterministic knowledge JSON, source-linked JSONL and FTS5 queries on a specific input | That the synthetic fixture is a live GitHub observation or causal inference |
-| Bio Tool data audit | Deterministic protein FASTA amino-acid composition and ambiguity counts, or first-model PDB observed C-alpha residue inventory, plus input SHA-256 | Sequence correctness, folding accuracy, molecular geometry, biological interpretation or clinical suitability |
-| Independent Framework assessment | Exact local-byte check, method-domain declarations, typed lineage findings and synthetic adversarial cases | That method execution actually occurred, a biological sample was identified, or a scientific claim was accepted |
+| Bio Tool data audit | Protein FASTA composition or first-model PDB observed C-alpha inventory; Lipid FA/TG annotation counts, declared levels and method/input identity | Sequence correctness, folding accuracy, molecular geometry, biological interpretation or clinical suitability |
+| Independent Framework assessment | Generic local-byte/lineage check, plus separately callable Protein and Lipid source/report identity, domain invariants and typed abstention | That method execution actually occurred, a biological sample was identified, or a scientific claim was accepted |
 | Independent research workflow report | Pinned implementation/input identity, bounded computation, result digest and declared lineage | Independent method attestation, accepted state, biological truth or a complete Workflow Run RO-Crate |
 | GitHub native durable lifecycle | Completed scheduled/authorized job **plus** accepted `data/` commit and state verification | That third-party registries accepted or independently reproduced the software |
 
-The independent research workflow adds a separate evidence surface: fixed-input, fixed-reference protein quality computation plus report digest and declared-lineage assessment. `COMPLETED` and software-contract `PASS` do not override input warnings or establish scientific validity. `NOT_REVIEWED`, `NOT_ASSESSED` and `NONE` preserve review, scientific and production authority boundaries. See [its component guide](../workflows/README.rst).
+The independent research workflow adds a separate evidence surface: fixed-input, fixed-reference Protein computation and declared lineage, or pinned-input/method Lipid local composition with separately recorded Tool and domain-contract outcome. `SUCCEEDED` for Lipid execution can coexist with a domain-contract `FAIL`; a domain PASS is not molecular identity. `COMPLETED` and software-contract `PASS` do not override input warnings or establish scientific validity. `NOT_REVIEWED`, `NOT_ASSESSED` and `NONE` preserve review, scientific and production authority boundaries. See [its component guide](../workflows/README.rst).
 
 ## Required pull-request verdict
 
@@ -48,17 +48,19 @@ A failed domain does not cancel or skip the other domains, so one run can expose
 
 Framework changes additionally run the independent `standalone-framework` Linux check and `windows-cross-platform` check. The Windows check is evidence that repository line-ending policy preserves exact fixture bytes and deterministic output; it does not expand the required aggregate verdict or claim scientific portability
 
-The separate research-workflow CI installs the experimental distribution and runs its own tests on Linux/Python 3.11 and Windows/Python 3.12. It is not part of the original aggregate `validate` verdict. Neither a successful aggregate nor independent CI alone proves server-enforced merge protection.
+The separate research-workflow CI checks the Protein reference workflow as a separately installed distribution and the Lipid composition across the three existing distributions, on Linux/Python 3.11 and Windows/Python 3.12. It is not part of the original aggregate `validate` verdict. Neither a successful aggregate nor independent CI alone proves server-enforced merge protection.
 
 ## Framework evidence levels and strict abstention
 
 `ls-framework assess` defaults to exit 0 for `PASS` **or** `INDETERMINATE`; an abstention is not an affirmative verification. The optional `--require-pass` returns exit 2 for `INDETERMINATE` and 1 for `FAIL`, allowing downstream automation to refuse incomplete evidence. The JSON `status` and `not_verified` fields are authoritative within the narrow engineering contract, not scientific truth.
 
-The independent Framework's two JSON-reporting entrypoints write via temporary sibling files and replace the destination only after the new report has been flushed. In an ordinary failed write or failed replacement, this avoids truncating an existing complete report; no claim is made about power-loss durability or concurrent writers. The output path still passes the existing refusal guard, and reports remain local engineering evidence rather than accepted production state.
+The general Framework assessment and synthetic challenge file-output entrypoints write via temporary sibling files and replace the destination only after the new report has been flushed. In an ordinary failed write or failed replacement, this avoids truncating an existing complete report; no claim is made about power-loss durability or concurrent writers. The output path still passes the existing refusal guard, and reports remain local engineering evidence rather than accepted production state.
 
 The Framework metric `declared_cross_domain_steps` counts distinct-domain crossings across the **union of each step's input and output assets**, including a one-input transformation. It does not count verified executions: a failed or unknown declared step may still contribute to this descriptive metric, while the report retains an `INDETERMINATE` outcome and the relevant warning. For outcome interpretation, prefer `status`, `errors`, `warnings` and `not_verified` over a metric name alone.
 
 Both `ls-framework assess` and `python -m ls_framework.challenge` use the shared report-path guard. It rejects destinations replacing the input bundle, lying inside the selected input evidence root, or targeting a discovered Git checkout's `data/` / `.git/`. Git roots are discovered from ancestors of the current working directory, input root, bundle and destination, including when launched from a checkout subdirectory. This is a refusal guard, **not** a general filesystem sandbox; other output paths and concurrent filesystem races remain outside its assurance. See [independent Framework assurance](../framework/docs/ASSURANCE.md).
+
+The domain-specific `ls-framework assess-protein` and `assess-lipid` return separate stdout-only reports, with the same strict abstention exit policy under `--require-pass`. Protein checks source binding and report count/uncertainty invariants, not folding; Lipid checks source/report binding and annotation consistency, not molecular identification. The general RSE engine remains unchanged. See [domain guide](../lipid/README.rst).
 
 ## Tool report decisions
 
@@ -120,3 +122,12 @@ See [cross-infrastructure provenance reconciliation](PROVENANCE.md) for a two-cl
 ## Candidate-relative independent binding (2026-11-25)
 
 Use `ls-evidence audit-knowledge --knowledge data/knowledge/current.json --candidate data/inputs/current/candidate.json --topics evidence/profiles/topics.json --output build/source-bound-quality.json`. The Evidence Tool recomputes the selection set and checks source identity, alias matches and literal excerpt containment without importing the Knowledge builder. Structural-only PASS remains explicitly weaker. Candidate validation is shared: the envelope must be a JSON object, Git identities and SHA-256 digests must be hexadecimal strings (not JSON numbers), and raw byte sizes must be non-negative integers (not booleans). A recalculated digest does not waive these type or snapshot-identity requirements; candidate-relative checks do not attest remote source authenticity, exact passage selection policy, semantic relevance, independent human review or scientific truth. The new regression replays actual pinned SEEK `.ruby-version` values (3.3.10 → 3.3.14) in a temporary state root; it must record a content change and then no meaningful repeat delta, never a production acceptance. The source file is not in the approved production selection. No human labels are manufactured; integer labels are rejected.
+
+## Dated domain-report falsifier · 2026-12-26
+
+The independently checked Lipid literal projection rejects a report that
+changes sum carbon count, replaces chains with a different composition of
+the same total, or changes a declared double-bond geometry. These are
+bounded annotation consistency violations even when the report contains
+consistent arithmetic. They do not prove biological identity, method
+suitability or a scientific hypothesis. See [correction history](PROVENANCE.md#december-26--domain-alignment-current-contract-audit).

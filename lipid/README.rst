@@ -3,7 +3,7 @@ LS Lipid — experimental scientific domain guide
 
 脂质是独立学科领域，不是第四个发行包。总分治理保留三个现有软件入口：
 Bio Tool 管计算，Framework 管领域合同，Research Workflows 管组合与回放。
-Protein 原路径、原料与外部身份保留；不接入外部平台，不写生产 data/。
+Protein 原路径、原实现与外部身份保留；不接入外部平台，不写生产 data/。
 原独立包原型保留于 PR #165 的固定提交 32c0b7c；本页保持历史导航入口，
 当前代码与测试分别归入三个总目录。
 
@@ -109,7 +109,7 @@ directory, with the copied input and report in the same directory::
 
 The existing separate LS RSE Framework may inspect the resulting local byte
 identities and declared lineage under its already reviewed metabolomics
-domain (no changes to its source, schema or domain registry). The bundle
+domain (no changes to its general engine, schema or domain registry). The bundle
 producer replays and rejects an altered report; the framework checks the
 resulting software contract, not whether scientific evidence establishes
 lipid identity. The general RSE assessment is optional; the lipid workflow uses the separately callable domain-contract command explicitly. No peer-package imports or external service calls are introduced.
@@ -117,3 +117,14 @@ lipid identity. The general RSE assessment is optional; the lipid workflow uses 
 中文：总框架负责通用工程验证方法，领域负责命名语义、计算和验收判据；
 验收不是生物学真值，终端复核不是正式知识接受，可重复执行不代表学术认证。
 不新增调度、不发布注册、不改变 Protein 或冻结发行身份。
+
+Independent literal validation
+------------------------------
+
+The current domain report contract compares supported source text against
+the report's fatty-acyl totals, explicit chain composition and declared
+double-bond positions/geometry. Identical totals with substituted chains,
+a changed sum count or a changed declared geometry are rejected, even
+if a mutated report has internally consistent arithmetic. This checks
+literal annotation projection, not experimentally measured molecular
+identity. The calculation and fixed reference fixture stay unchanged.

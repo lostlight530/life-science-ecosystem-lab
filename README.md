@@ -8,7 +8,7 @@ LS is open-source research software, not an Agent runtime, biological inference 
 
 ## Start with your task | 按任务开始
 
-- **Use a tool / 使用科研工具** — [Getting Started](docs/GETTING_STARTED.md) has runnable examples; [Public Interfaces](docs/PUBLIC_INTERFACES.md) describes the inputs and outputs. Use the component table below to distinguish the three established assets from the two experiments
+- **Use a tool / 使用科研工具** — [Getting Started](docs/GETTING_STARTED.md) has runnable examples; [Public Interfaces](docs/PUBLIC_INTERFACES.md) describes the inputs and outputs. Use the component table to distinguish the three established assets and two experimental categories, and the Protein/Lipid domain matrix
 - **Reproduce or review a result / 复现或复核结果** — Start with [Research Methodology](docs/RESEARCH_METHODOLOGY.md), then use [Evidence Replay](docs/EVIDENCE_REPLAY_PROTOCOL.md) and [Verification](docs/VERIFYING_RESULTS.md) to check which claim the evidence can support
 - **Contribute or integrate / 贡献或接入** — [Contributing](CONTRIBUTING.md) is the entry point for people; [Agent guidance](AGENTS.md) describes the proposal path for external Agents. A contribution or tool run does not write accepted research state; native Knowledge acceptance is separate
 
@@ -26,6 +26,16 @@ LS is open-source research software, not an Agent runtime, biological inference 
 The first three assets belong to the frozen v0.4.0 baseline. The original two experimental components remain separate distributions. The experimental Lipid domain is now implemented inside the established Tool and the two experimental software categories; no fourth distribution remains. Protein and Lipid are parallel domain systems under the shared LS RSE engineering methodology; no physical migration or external platform integration is required. Only guarded native Knowledge acceptance can persist `data/`. The root distribution packages the three established commands; native Knowledge imports shared Evidence helpers. Independently callable does not mean fully decoupled.
 
 Three Python distributions (Python 3.11+, no declared third-party runtime dependencies): `life-science-ecosystem-lab` 0.4.0, `life-sciences-rse-framework` 0.1.0 and `ls-research-workflows` 0.1.0. The current source includes unreleased domain additions; the frozen released identities and scope remain unchanged. See [Architecture](docs/ARCHITECTURE.md) and [Public Interfaces](docs/PUBLIC_INTERFACES.md).
+
+## General categories and scientific domains
+
+| Software category | Protein | Lipid |
+| --- | --- | --- |
+| Bio Tool | `ls-bio protein-fasta / protein-pdb` | `ls-bio lipid-audit / lipid-tui / lipid-method` |
+| Framework | `ls-framework assess-protein` | `ls-framework assess-lipid` |
+| Research Workflows | `ls-research-workflow protein-file-quality` | `ls-research-workflow lipid-annotation-quality / lipid-rse-bundle` |
+
+The common RSE engine checks engineering evidence; domain contracts check their own applicable report invariants. Current-source domain additions are unreleased and do not enlarge the frozen v0.4.0 citation or any external registry object. See the [domain-expansion maintenance SOP](docs/MAINTENANCE.md#scientific-domain-expansion-sop--generalcategory-and-domain-separation).
 
 ## First use
 

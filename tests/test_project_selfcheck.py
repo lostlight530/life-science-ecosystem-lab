@@ -27,6 +27,12 @@ class ProjectSelfcheckTests(unittest.TestCase):
         paths = validate_project_manifest(self.project)
         self.assertIn("bio_tool/cli.py", paths)
         self.assertIn("workflows/README.rst", paths)
+        for p in ("bio_tool/protein.py", "bio_tool/lipid.py",
+                  "bio_tool/fixtures/lipid/reference-examples.license.json",
+                  "framework/src/ls_framework/protein.py", "framework/src/ls_framework/lipid.py",
+                  "workflows/src/ls_research_workflows/lipid.py", "docs/MAINTENANCE.md"):
+            self.assertIn(p, paths)
+        self.assertNotIn("lipid/pyproject.toml", paths)
         self.assertIn(".github/workflows/life-science-research-workflows.yml", paths)
         self.assertIn(".github/pull_request_template.md", paths)
         self.assertEqual(self.project["required_commands"], ["ls-knowledge", "ls-evidence", "ls-bio"])

@@ -389,3 +389,13 @@ The 09:19 Asia/Shanghai native schedule observation precedes the daily 09:41 and
 The December 26 read-only [visible Run census](provenance/README.md#december-26--year-end-github-governance-baseline-open-december-and-w52) re-read the current main and the entire currently visible parent population. Both 09:41 Daily and 12:17 Continuity nominal Asia/Shanghai times had passed; no December 26 scheduled Daily or Continuity was visible at this later cutoff. Status is `NOT_OBSERVED_AT_CUTOFF`, not a proved missed schedule. The earlier 09:19 observation remains `NOT_DUE` at its own cutoff. The December 26 push-triggered self-check is distinct from a schedule event. No substitute dispatch or production write.
 
 中文：本次后续回读不覆盖上午的未到期状态，当前定时 Run 未观测不表示失败或平台故障；保留实际调度、观察截点和未来纠正关系
+
+### Subsequent December 26 cutoff — 14:57 Asia/Shanghai
+
+The fresh paginated Run census retains the same 157 visible scheduled Runs.
+December 26 Daily and Continuity schedules still returned no new visible Run
+at 06:57 UTC; latest visible scheduled Daily and Continuity remain December 25
+Run 51752434201 and 51779035387 respectively. All 33 added visible Runs since
+the earlier December 26 census were push or PR events. This is a bounded
+NOT_OBSERVED_AT_CUTOFF, not a missed-schedule or failure claim, and no duplicate
+dispatch was made. See the [dated follow-up](provenance/README.md#december-26--protein-and-lipid-development-and-governance-alignment).

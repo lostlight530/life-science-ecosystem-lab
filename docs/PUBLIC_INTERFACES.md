@@ -12,7 +12,7 @@
 | --- | --- |
 | Knowledge Workflow (`.github/`) | 该软件研究对象的实现机制与限制 |
 | Research Software Evidence Tool (`evidence/`) | 该软件研究对象的实现机制与限制 |
-| Independent Protein Bio Tool (`bio_tool/`) | 该软件研究对象的实现机制与限制 |
+| Bio Tool — Protein and Lipid (`bio_tool/`) | 该软件研究对象的实现机制与限制 |
 | Experimental Cross-Domain Software Framework (`framework/`) | 该软件研究对象的实现机制与限制 |
 | Experimental Scientific Research Workflows (`workflows/`) | 独立科研计算流程、固定参考实现与输出边界 |
 | Composition | 该软件研究对象的实现机制与限制 |
@@ -56,7 +56,7 @@ The graph projection currently represents directly traceable `SOURCE_MATCH` link
 
 The Tool never writes into the inspected research repository. It only writes the caller-specified report paths. Its checks are useful for Life Science workflows and other research software, but eligibility for bio.tools is **not** claimed.
 
-## Independent Protein Bio Tool (`bio_tool/`)
+## Bio Tool — Protein and Lipid (`bio_tool/`)
 
 - Package and CLI: `bio_tool` / `ls-bio`; separate command from `ls-evidence` and `ls-knowledge`
 - Inputs: bounded protein FASTA and first-model PDB coordinate files, caller-supplied local paths
@@ -64,7 +64,8 @@ The Tool never writes into the inspected research repository. It only writes the
 - Outputs: deterministic JSON quality reports with input SHA-256, explicit status and scientific limits
 - Portable adapters: `.github/bio/protein-fasta.cwl` and `.github/bio/protein-pdb.cwl`
 - Registry metadata source: `metadata/biotools-protein-audit.draft.json`, using real EDAM concepts and the maintainer-observed identifier `biotools:life-science-protein-file-audit`; independent API verification, curation status and OpenEBench evaluation are not claimed
-- No inference, folding model, molecular geometry validation, full sequence alignment or external upload; see [Bio Tool](../bio_tool/README.md)
+- Protein identity and old published EDAM operations remain scoped to the original tool.
+- Lipid: `ls-bio lipid-audit --input PATH`, `ls-bio lipid-tui --input PATH`, `ls-bio lipid-method`; bounded local JSON, FA/TG notation audit, typed uncertainty, read-only TUI and method identity, stdout only. No external database lookup, molecular identification, geometry or clinical inference. See [Bio Tool](../bio_tool/README.md) and the [domain guide](../lipid/README.rst)
 
 ## Experimental Cross-Domain Software Framework (`framework/`)
 
@@ -72,6 +73,7 @@ The Tool never writes into the inspected research repository. It only writes the
 - Inputs: bounded JSON bundles describing life-science software assets, local SHA-256 identities, methods, lineage, outcomes and proposal-only claims
 - Outputs: deterministic `PASS`, `FAIL` or `INDETERMINATE` engineering assessments with typed findings and explicit nonclaims
 - Cross-platform contract: text fixtures are pinned to LF bytes and tested on Linux and Windows
+- Domain contracts: `ls-framework assess-protein --input PATH --report PATH [--require-pass]` and `ls-framework assess-lipid --input PATH --report PATH [--require-pass]`; separate local report checks, stdout only, no live Bio Tool imports.
 - Boundary: no scientific method execution, biological inference, production `data/` writes, external registration or certification
 - Release status: experimental version `0.1.0`, not part of the frozen repository `v0.4.0` software DOI or WorkflowHub workflow version
 
@@ -80,16 +82,17 @@ The Tool never writes into the inspected research repository. It only writes the
 - Distribution `ls-research-workflows` 0.1.0; CLI `ls-research-workflow protein-file-quality --format fasta|pdb --input PATH --sha256 EXPECTED_SHA256` (select one format).
 - Input: one nonempty regular protein file, at most 2,000,000 bytes, with fixed lowercase SHA-256; output: JSON stdout on success, error JSON on stderr and nonzero exit on failure.
 - Four fixed reference source identities are verified before computation. The report separates input quality, evidence binding, engineering assessment and unreviewed scientific status. Temporary staging is removed; the report alone is not a complete run crate.
+- Lipid workflow: `ls-research-workflow lipid-annotation-quality --input PATH --sha256 EXPECTED_SHA256 --tool-sha256 EXPECTED_TOOL_SHA256`; separately callable local Bio Tool and Framework commands, exact report binding, typed domain status and scientific nonclaims. `lipid-rse-bundle` can replay and construct the optional general RSE envelope with `--report`.
 - No native persistence, registry authority, biological conclusion or automatic upstream-code update. See [package guide](../workflows/README.rst).
 
 ## Composition
 
-The native Knowledge runtime imports shared Evidence helpers as well as calling Evidence through CLI interfaces; independent callable identity does not imply zero source coupling. The Knowledge Workflow may call Evidence as an external command, and independent researchers or CWL tools can call Bio Tool on supplied protein files. Evidence can inspect an unrelated repository without importing the knowledge runtime or relying on its scheduler. The Framework remains separately installed and may assess declared software relationships without importing any of the three released assets. Use explicit CLI/file contracts for new composition; the fixed-reference research workflow avoids live legacy imports.
+The native Knowledge runtime imports shared Evidence helpers as well as calling Evidence through CLI interfaces; independent callable identity does not imply zero source coupling. The Knowledge Workflow may call Evidence as an external command, and independent researchers or CWL tools can call Bio Tool on supplied protein files. Evidence can inspect an unrelated repository without importing the knowledge runtime or relying on its scheduler. The Framework remains separately installed and may assess declared software relationships without importing any of the three released assets. Use explicit CLI/file contracts for new composition; the fixed-reference Protein workflow avoids live legacy imports and the Lipid workflow composes existing installed CLI peers explicitly.
 
 External researchers and Agents may use human- or machine-readable outputs independently. They are not an internal runtime stage and cannot promote findings to accepted knowledge without repository governance and independent verification.
 ## Common methodological contract across research examples
 
-The domain-neutral `ls-evidence validate-research-case` validates a fixed eight-stage research proposal contract before any case-specific evaluation. It is intentionally not a biological prediction algorithm, scientific ground-truth benchmark or automatic acceptance gate. Current `ls-bio` FASTA/PDB operations are replaceable case adapters; the methodology survives their replacement. See [Research Methodology](RESEARCH_METHODOLOGY.md).
+The domain-neutral `ls-evidence validate-research-case` validates a fixed eight-stage research proposal contract before any case-specific evaluation. It is intentionally not a biological prediction algorithm, scientific ground-truth benchmark or automatic acceptance gate. Current `ls-bio` Protein FASTA/PDB and Lipid FA/TG operations are replaceable domain case adapters; the methodology survives their replacement. See [Research Methodology](RESEARCH_METHODOLOGY.md).
 
 ## Experimental Lipid domain (2026-12-26)
 

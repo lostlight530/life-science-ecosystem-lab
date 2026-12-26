@@ -120,3 +120,14 @@ This protocol requires **zero changes** to .github/workflows/, .github/runtime/,
 - [bio.tools curator guidance](https://biotools.readthedocs.io/en/latest/curators_guide.html)
 
 This is a cross-infrastructure review **method**, not an assertion that those organizations certify LS. New scientific cases, parsers, reference datasets or formal version migrations require separate reviewed implementation and independent evidence.
+
+## Subsequent source-scope clarification · 2026-12-26
+
+At the [domain alignment commit](https://github.com/lostlight530/life-science-ecosystem-lab/commit/f5c15407f824e7840473da988674769212533632),
+Protein and Lipid are domain capabilities of existing Bio Tool, Framework
+and Research Workflows categories, not interchangeable registered objects.
+The local Lipid workflow and optional RSE evidence bundle have no new
+WorkflowHub/RO-Crate publication, bio.tools ID or LifeMonitor enrollment.
+Original source links, frozen archive scope and historical registry
+observations remain separately versioned. No new external response is
+claimed by this source-only clarification.

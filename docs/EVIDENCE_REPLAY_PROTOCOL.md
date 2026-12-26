@@ -11,7 +11,7 @@
 | English source section / 原文章节 | 中文专业定位 / Chinese subject map |
 | --- | --- |
 | 1 — Freeze the unit of analysis | 该软件研究对象的实现机制与限制 |
-| 2 — Six evidence surfaces that cannot substitute for each other | 该软件研究对象的实现机制与限制 |
+| 2 — Seven evidence surfaces that cannot substitute for each other | 该软件研究对象的实现机制与限制 |
 | 3 — Read-only local replay | 该软件研究对象的实现机制与限制 |
 | 4 — Negative, missing and change controls | 该软件研究对象的实现机制与限制 |
 | 5 — An experiment on method transfer that may fail | 该软件研究对象的实现机制与限制 |
@@ -23,7 +23,7 @@
 
 [Documentation index](README.md) · [Research methodology](RESEARCH_METHODOLOGY.md) · [Understanding results](VERIFYING_RESULTS.md) · [Production operations](PRODUCTION_OPERATIONS.md)
 
-This is a **read-only, reproducible research review protocol** for three established independent assets, the separately packaged experimental Framework and human/Agent contributions. It adds no runtime, Workflow, Tool, CI gate, accepted data write, scientific result or institutional accreditation. All commands below use existing public entrypoints. This protocol's original scope does not include the 2026-12-02 experimental Research Workflows package; use its [separate replay guide](../workflows/README.rst).
+This is a **read-only, reproducible research review protocol** for the three established independent assets, separately packaged experimental Framework and Research Workflows, and human/Agent contributions. It adds no runtime, Workflow, Tool, CI gate, accepted data write, scientific result or institutional accreditation. All commands below use existing public entrypoints. This protocol's original scope does not include the 2026-12-02 experimental Research Workflows package; use its [separate replay guide](../workflows/README.rst).
 
 The invariant research cycle is **DEFINE → PIN → QUALIFY → EXECUTE → EVALUATE → AUDIT → REVIEW → REPLAY**. This document asks a practical question: *given an apparently successful report, which independently inspectable bytes, identities, observations and negative controls would actually support or refute the exact claim?*
 
@@ -44,14 +44,15 @@ A claim about one file is not a claim about a repository, release, Agent, run, r
 
 A digest proves local byte identity only after the source bytes were independently acquired and hashed. A link to a Git blob does not by itself prove the source author is scientifically correct.
 
-## 2 — Six evidence surfaces that cannot substitute for each other
+## 2 — Seven evidence surfaces that cannot substitute for each other
 
 | Surface | Useful proof | It cannot prove |
 | --- | --- | --- |
 | Knowledge Workflow | Source versions, source-linked projection, graph, accepted state and receipt | Biological or causal inference |
 | Evidence Tool | Static software/document/metadata reports and proposal-shape checks | Scientific validity or external registry acceptance |
-| Bio Tool | Bounded FASTA/PDB observations, counts, input digest and warnings | Protein prediction, geometry or function |
+| Bio Tool | Protein FASTA/PDB observations and Lipid FA/TG annotation evidence, input digest and uncertainty | Folding, geometry, molecular identity or biological function |
 | Experimental Framework | Declared software lineage and local byte-contract verdict | Executed multi-omics research or validated scientific findings |
+| Research Workflows | Protein fixed reference replay or Lipid pinned method/input composition, separate domain verdict and exact-report comparison | Scientific replication, acceptance or native persistence |
 | External Agent | Original proposals, edits, criticisms and review record | Independently authenticated runtime identity from Git attribution |
 | Registry or monitor | Exactly what a service exposed at a dated observation | Other services' authorization, performance or certification |
 
@@ -107,6 +108,24 @@ python -m ls_framework.challenge --bundle framework/fixtures/software-cross-doma
 ~~~
 
 Read status, errors, warnings and not_verified. Declared domain transitions are not proof that an external method ran. The experimental Framework 0.1.0 is not covered by the historically frozen three-asset v0.4.0 release. [Framework assurance](../framework/docs/ASSURANCE.md) documents bounded status and output-path semantics.
+
+### Domain-specific replay and independent general assessment
+
+Use the [Protein and Lipid domain guide](../lipid/README.rst) and install the
+three existing distributions for the local composition. The original
+Protein CLI and pinned workflow remain independently callable. Lipid input
+and Tool method identities are pinned separately; the workflow reports
+execution, audit and domain contract independently. To perform the existing
+cross-component positive/negative checks on a frozen checkout:
+
+~~~sh
+python -m pip install --no-deps . ./framework ./workflows
+python workflows/tests/test_lipid_reference.py
+~~~
+
+The check verifies the two domains' actual local execution, same-input
+replay, wrong-method pin refusal, report tampering and a domain FAIL despite
+completed execution. It is not independent experimental biological replication.
 
 ## 4 — Negative, missing and change controls
 

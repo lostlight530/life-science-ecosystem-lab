@@ -20,3 +20,14 @@ Copy into your own task system or issue/PR; **do not** create a new GitHub Actio
 **Review owner:** repository maintainer; no implicit automatic approval. Separate source/contract review, evidence/replay and integration/readback; hosted CI is not independent local execution.
 
 Run `ls-evidence validate-handoff --input <handoff.json> --topics evidence/profiles/topics.json` for machine-readable proposal shape checks
+
+## Scientific-domain extension (only when applicable)
+
+Record the owning software category and domain independently: Bio Tool
+calculation and CLI/TUI; Framework domain-specific report contract versus
+general engineering engine; Research Workflows pinned execution and replay.
+Follow the [domain expansion SOP](../../docs/MAINTENANCE.md#scientific-domain-expansion-sop--generalcategory-and-domain-separation).
+Record dataset identity, explicit reuse rights, privacy review, domain
+acceptance criteria, actual independent tests and unchanged established
+identities. A new domain is not a new native profile, production writer,
+package registration or scientific acceptance.

@@ -71,7 +71,15 @@ ls-bio protein-fasta --input .github/bio/test/example.fasta --output build/bio-f
 ls-bio protein-pdb --input .github/bio/test/example.pdb --output build/bio-pdb.json
 ```
 
-The output contains input SHA-256, residue statistics and explicit uncertainty boundaries. Read [the Bio Tool contract](../bio_tool/README.md) before using external sequences or coordinates. The portable CWL adapters and a separate read-only pinned-source CI are in `.github/bio/` and `.github/workflows/life-science-bio.yml`.
+Protein output contains input SHA-256, residue statistics and uncertainty boundaries. The experimental Lipid audit is a separate command under the same Tool:
+
+```sh
+ls-bio lipid-audit --input bio_tool/fixtures/lipid/reference-examples.json
+ls-bio lipid-tui --input bio_tool/fixtures/lipid/reference-examples.json
+ls-bio lipid-method
+```
+
+The reference fixture is seven selected, attributed, non-sensitive molecular annotations; its CC BY 4.0 data license is separate from software MIT. A source record's notation claim is not scientific identity. Read [the Bio Tool contract](../bio_tool/README.md) before using external sequences or coordinates. The portable CWL adapters and a separate read-only pinned-source CI are in `.github/bio/` and `.github/workflows/life-science-bio.yml`.
 
 ## Path E — Experimental Framework (offline, independent)
 
@@ -86,6 +94,16 @@ python -m ls_framework.challenge --bundle framework/fixtures/software-cross-doma
 
 Its `PASS` is only an engineering-contract verdict. Automation that requires a positive contract check may pass `--require-pass` so `INDETERMINATE` returns exit 2 instead of 0. Keep result files in ignored `build/`, not the input evidence directory or accepted production `data/`. See [Framework](../framework/README.md) and [ADR](ADR-INDEPENDENT-LS-FRAMEWORK.md)
 
+Domain report contracts are separate commands within the same Framework. After producing the Tool reports in a caller-owned scratch location, run:
+
+```sh
+ls-framework assess-protein --input .github/bio/test/example.fasta --report build/bio-fasta.json --require-pass
+ls-bio lipid-audit --input bio_tool/fixtures/lipid/reference-examples.json > build/lipid-audit.json
+ls-framework assess-lipid --input bio_tool/fixtures/lipid/reference-examples.json --report build/lipid-audit.json --require-pass
+```
+
+They assess report identity, domain invariants and uncertainty; no accepted-state or scientific truth follows. A reference FASTA with uncertain residues may yield INDETERMINATE.
+
 The repository pins text files to LF bytes because the fixture SHA-256 values are byte identities. The dedicated Framework workflow runs on Linux and Windows. If an older Windows checkout predates `.gitattributes`, create a fresh checkout before diagnosing digest mismatches
 
 ## Path F — Independent experimental research workflow
@@ -98,7 +116,14 @@ ls-research-workflow --help
 python -m unittest discover -s workflows/tests -v
 ```
 
-See [the component guide](../workflows/README.rst) for the protein file-quality workflow and the required input digest. Its stdout report is not accepted Knowledge state or a scientific verdict. The experimental package is not part of the root distribution or historical registry releases.
+See [the component guide](../workflows/README.rst) for the self-contained Protein workflow and required input digest. To run Lipid composition, install the existing three distributions in the same environment (not another package):
+
+```sh
+python -m pip install --no-deps . ./framework ./workflows
+ls-research-workflow lipid-annotation-quality --input bio_tool/fixtures/lipid/reference-examples.json --sha256 fcb7491956f83fc06d18ada6dc5eb99f2a734e66abf418127e98997e04a9299d --tool-sha256 b1079eeb1d5a73af1147ac2ca51d79f77d78a1082c7a9f840a2006fc3229da27
+```
+
+The current Tool-method pin is for the identified current Lipid implementation; use the independently qualified pin for another revision. On Windows use a UTF-8 byte-preserving method when redirecting JSON output. Its domain report status is separate from execution. These stdout reports are not accepted Knowledge state or a scientific verdict. The experimental package is not part of the root distribution or historical registry releases.
 
 ## Native GitHub Actions and persistence
 

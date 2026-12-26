@@ -95,3 +95,17 @@ The portable archive declares CWL as its main workflow, includes synthetic repla
 ## Third independently callable Bio Tool
 
 `ls-bio protein-fasta` and `ls-bio protein-pdb` implement actual biological data processing, separately from software inspection and source-grounded knowledge generation. The repository-side `metadata/biotools-protein-audit.draft.json` preserves the metadata corresponding to the maintainer-observed record `biotools:life-science-protein-file-audit` and uses EDAM `operation_2403` / `operation_2406`, input `data_2976` / `data_1460` with `format_1929` / `format_1476`, and output `data_3914` (Quality control report) in `format_3464` (JSON) for both modes. The December 22, 2026 [public API readback](https://bio.tools/api/tool/life-science-protein-file-audit?format=json) matched those output fields, version `0.4.0` and maturity `Emerging`, consistent with the [December 21 metadata correction](../bio_tool/README.md#biotools--elixir-registration). The existing CWL wrappers declare EDAM input formats and return a JSON report File; their output `format` field is not explicitly declared. This is a scope distinction, not a runtime failure, a new version or a claim of external validation. The filename is retained to avoid needless path churn; it is a repository-side metadata source, not a claim that the registry exported or independently validated these exact bytes. The related OpenEBench object proves that a record was synchronized into that service at the observed time, while its `validated=0`, absent version and absent benchmark results keep validation and performance explicitly unclaimed.
+
+## Current source/domain alignment · 2026-12-26
+
+The Bio Tool has an experimentally developed Lipid annotation capability
+in addition to the established Protein file audit. The independent domain
+report contracts and Research Workflows are locally callable software,
+not new external registrations. The original Protein record's source URL,
+EDAM annotations, version and current repository-side descriptor remain
+unchanged. The root CodeMeta describes the five current source components;
+historical CFF, RO-Crate, WorkflowHub, LifeMonitor and Zenodo artifacts
+retain their specific version/object scopes. No new Lipid EDAM mapping,
+curation, benchmark, service or DOI is inferred. If a future independent
+tool record is warranted, select appropriate EDAM operations and data
+types and verify the actual provider readback under separate authorization.

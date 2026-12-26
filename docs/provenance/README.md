@@ -828,3 +828,72 @@ The cancelled Run's Attempt 1 still reports successful Evidence Tool, Repository
 **REVIEW / REPLAY:** local Python 3.12.16 executed 359 root, 39 Framework and five independent Workflows tests; 403/403 passed before this documentation candidate. Accepted state verification, metadata preflight and publication-boundary preflight passed. The candidate replay adds one offline census regression (360 root + 39 Framework + 5 independent Workflows tests = 404). The current tree retains 11 accepted event/Receipt pairs, ten archived Candidates, 15 selected documents, 17 entities and 26 relations. Latest native receipt gh-50784269823-1 was APPLIED / DOCUMENT_TEXT_UNCHANGED; no new production acceptance or scientific result is inferred. Root/Framework/Workflows local tests are separate from hosted cross-platform CWL tests; cwltool was not installed in this local review. Full historical unscheduled Job/Attempt/ZIP bytes, external registrations, and scientific validity remain outside the current newly executed scope.
 
 中文：本次重点整理 GitHub 自身的身份与治理关系，固定父 Run、最新 Attempt、定时 Job、步骤、Artifact 元数据以及原生接收回执，157 次定时执行不等于 157 次科研发现。当前不可见的失败和产物保留历史身份，不按当前计数覆盖过去，不关闭尚未结束的自然周、月或年度。独立资产、实验组件、生产数据、原生调度、归档版本及外部平台均不改动
+
+## December 26 · Protein and Lipid development and governance alignment
+
+Two separately accepted engineering changes followed the #164 census:
+[PR #165](https://github.com/lostlight530/life-science-ecosystem-lab/pull/165)
+introduced the standalone Lipid prototype, main
+`32c0b7c3901f38a03ad5c7caa2b240ae9d487df1`, tree
+`a344185831e7da6b7779b2fd3e96739a2b9ad955`, accepted at
+2026-12-26T06:03:03Z. The observed local 416 tests, six pre-merge Runs
+(five PR and one branch push) and five main-push Runs succeeded.
+[PR #166](https://github.com/lostlight530/life-science-ecosystem-lab/pull/166)
+then aligned Protein and Lipid inside the three existing software
+categories; main `f5c15407f824e7840473da988674769212533632`, tree
+`84bc332016de80327c0103a63e85d7c560bc5b81`, merged
+2026-12-26T06:35:03Z. The actual local 425 tests, seven pre-merge Runs
+(six PR and one push) and six post-merge Runs succeeded; main conditional
+Protein pinned-field job skipped as expected. [Current
+taxonomy](../taxonomy/README.md#2026-12-26--scientific-domain-ownership-alignment)
+distinguishes path moves from historical file deletion.
+
+The Lipid source projection and CC BY 4.0 attribution were moved with
+exact Blob IDs `608c0725e01723bab12f1cd70eb4219322ce18f6` and
+`59a3cdeb4439437be5351704214e828906a4980e`. They remain seven fields
+from four molecular reference records, not seven experimental observations.
+All 34 formal data files, the Protein implementation, general RSE engine,
+Protein pinned workflow, and external metadata remained unchanged in the
+alignment. Existing source/published identities are not enlarged. New
+execution/contract audit and any subsequent correction are separately
+dated in [living provenance](../PROVENANCE.md).
+
+**Subsequent visibility reconciliation at 14:57 Asia/Shanghai (06:56:36–06:57:39 UTC):** fixed latest main `f5c15407f824e7840473da988674769212533632`, tree `84bc332016de80327c0103a63e85d7c560bc5b81`, 457 main-reachable commits, unchanged root `00009a38bc136a7c245270770b005e4e102a870d`, 444 tracked blobs, 166 PRs (162 merged, four closed-unmerged #29/#32/#67/#78, zero open), and four release tags. All 1547 IDs from the earlier December 26 frozen census remain visible; 33 additional distinct IDs (18 push, 15 pull_request, all success) bring the visible total to 1580 (1527 success, 53 cancelled; 796 push, 623 pull_request, 157 schedule, four workflow_dispatch; latest attempt 1 for all). All 33 new Run Job / Artifact lists were retrieved: 83 Jobs (80 success, three conditional pinned-field skips), 732 successful Steps, 58 distinct visible Artifact metadata objects across 29 Runs, all with provider digests, none marked expired. No new ZIP bytes recovered. Scheduled population remains 157; December 26 Daily/Continuity not observed at this cutoff, not inferred missed. No native execution was dispatched by this review. Earlier scheduled job and artifact witnesses remain unchanged.
+
+| New visible Run | Event | Latest-attempt Job IDs | Visible Artifact IDs |
+| --- | --- | --- | --- |
+| [51909979318](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/51909979318) | push | 160492788518, 160492788866 | 17897157761, 17896943788 |
+| [51909979315](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/51909979315) | push | 160492788705, 160492788868, 160492788874, 160492788959 | — |
+| [51909979312](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/51909979312) | push | 160492788820, 160492789033, 160492789082, 160492789131, 160493026418 | 17897765298, 17897750242, 17897456705, 17896498356 |
+| [51909979311](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/51909979311) | push | 160492788795, 160492790599 (skip) | 17897340899 |
+| [51909979309](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/51909979309) | push | 160492788661 | 17896867176 |
+| [51909979308](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/51909979308) | push | 160492788852, 160492789054 | 17897277353, 17897197693 |
+| [51909853854](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/51909853854) | pull_request | 160492382669, 160492383025 | 17897471019, 17897256916 |
+| [51909853825](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/51909853825) | pull_request | 160492382639, 160492382990 | 17897715333, 17896224161 |
+| [51909853815](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/51909853815) | pull_request | 160492382219, 160492382476, 160492382489, 160492382521 | — |
+| [51909853813](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/51909853813) | pull_request | 160492382334 | 17896508477 |
+| [51909853778](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/51909853778) | pull_request | 160492382268, 160492382484 | 17897425620, 17897007760 |
+| [51909853775](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/51909853775) | pull_request | 160492382267, 160492382470, 160492382502, 160492382504, 160492575582 | 17897680373, 17896692628, 17896574663, 17896044653 |
+| [51909850767](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/51909850767) | push | 160492373254 | 17897425568 |
+| [51906603540](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/51906603540) | push | 160482010138 | 17895628084 |
+| [51906603533](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/51906603533) | push | 160482010119, 160482011874 (skip) | 17894988703 |
+| [51906603532](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/51906603532) | push | 160482009936, 160482010182, 160482010193, 160482010204 | — |
+| [51906603497](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/51906603497) | push | 160482010005, 160482010247, 160482010317, 160482010413, 160482179676 | 17896275504, 17896131063, 17895887122, 17895349275 |
+| [51906603484](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/51906603484) | push | 160482010078, 160482010315 | 17895827477, 17895384782 |
+| [51906485676](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/51906485676) | pull_request | 160481634024, 160481634399 | 17896120395, 17895872462 |
+| [51906485649](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/51906485649) | pull_request | 160481634077, 160481634431, 160481634433, 160481634522, 160481804088 | 17896160803, 17895922293, 17895861169, 17894749341 |
+| [51906485620](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/51906485620) | pull_request | 160481633597, 160481633905, 160481633918, 160481633929 | — |
+| [51906485611](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/51906485611) | pull_request | 160481633653 | 17896180670 |
+| [51906485604](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/51906485604) | pull_request | 160481633766, 160481634136 | 17895777991, 17895687690 |
+| [51906483207](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/51906483207) | push | 160481626031 | 17896195912 |
+| [51898465845](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/51898465845) | push | 160456080613 | 17892541786 |
+| [51898465797](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/51898465797) | push | 160456080647, 160456080947 | 17892926101, 17892249189 |
+| [51898465768](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/51898465768) | push | 160456080504, 160456080745, 160456080815, 160456080828, 160456338136 | 17892831875, 17892812147, 17892532798, 17891609349 |
+| [51898465752](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/51898465752) | push | 160456080288, 160456081534 (skip) | 17892429097 |
+| [51898322019](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/51898322019) | pull_request | 160455605602 | 17893145043 |
+| [51898321998](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/51898321998) | pull_request | 160455605423, 160455605581 | 17892965982, 17892835571 |
+| [51898321957](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/51898321957) | pull_request | 160455605172, 160455605483 | 17893080285, 17892647191 |
+| [51898321935](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/51898321935) | pull_request | 160455605303, 160455605670, 160455605686, 160455605738, 160455860715 | 17892876231, 17892866433, 17892433201, 17892209645 |
+| [51898318942](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/51898318942) | push | 160455595908 | 17892189739 |
+
+A dash records no currently visible Artifact metadata in that Run-level endpoint, not proof of noncreation. The 33 Run IDs relate to today's #164, #165 and #166 delivery, not independent scientific observations. No end-of-week, month or year closure is inferred.

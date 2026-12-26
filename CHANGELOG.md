@@ -2,6 +2,8 @@
 
 ## Unreleased source changes · root package metadata 0.4.0 (independent GitHub Release clocks)
 
+- Reconcile living guides, current package descriptions, domain ownership, project presence checks and Agent/maintenance contracts with the Protein/Lipid alignment. Correct a bounded Lipid domain false-acceptance gap: compare source literal composition and declared geometry with report fields, including equal-total substituted chains. Preserve the original inputs, historical ledgers, existing external software identities and native acceptance.
+
 - Align Protein and Lipid as scientific domains inside the existing Bio Tool, RSE Framework and Research Workflows categories. Supersede the separately packaged, unpublished Lipid prototype from #165; retain its immutable commit, original fixture and license, and current domain navigation. No new distribution, native scheduler, external registry change or production data acceptance. Existing Protein interfaces and general Framework engine unchanged.
 
 - Add an experimental standalone Lipid domain package with separate tool, scientific-domain contract, pinned offline workflow and optional TUI. Preserve existing Protein assets, general RSE code, native production and published identities; optional local RSE envelope uses the unchanged reviewed metabolomics domain. No external integration or release.

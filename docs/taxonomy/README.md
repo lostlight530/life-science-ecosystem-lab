@@ -216,3 +216,20 @@ The exact added path identities follow. New data paths belong to prior guarded n
 ## 2026-12-02 · Independent research development overlay
 
 Source [65d78185](https://github.com/lostlight530/life-science-ecosystem-lab/commit/65d78185d96eab321694bb935ad40761a6960c55) follows the Dec 1 388-blob historical baseline: #103 added twelve paths and changed five existing tests; #104 added two paths and changed eleven existing paths. At the pinned Dec 2 source: 402 blobs, 101 Markdown and one RST document, ten Actions definitions (nine established plus independent Workflows CI). New workflow paths use the reviewed [live namespace contract](../../tests/reviewed_workflow_paths.py), not amended frozen registers. Exact Blob grouping found no byte-identical Markdown/RST pairs; a bounded cache/temp/backup/log filename scan found no candidates. Keep dated evidence even when summaries overlap; consolidate living navigation and redundant explanatory prose in place. See the [current documentation index](../README.md), [open claims](../CLAIM_VERIFICATION_GAPS.md) and [maintenance policy](../MAINTENANCE.md).
+
+## 2026-12-26 · scientific-domain ownership alignment
+
+The immutable [prototype #165](https://github.com/lostlight530/life-science-ecosystem-lab/commit/32c0b7c3901f38a03ad5c7caa2b240ae9d487df1)
+introduced a separate experimental Lipid package at 440 tracked blobs.
+The next accepted [alignment #166](https://github.com/lostlight530/life-science-ecosystem-lab/commit/f5c15407f824e7840473da988674769212533632)
+has tree `84bc332016de80327c0103a63e85d7c560bc5b81`, 444 blobs, 43
+changed path identities (39 PR file changes with Git rename detection);
+it supersedes the unpublished standalone package and retains
+`lipid/README.rst` as a domain guide only. Bio Tool now owns domain
+computation, Framework owns shared and domain software contracts, and
+Research Workflows owns domain execution and replay. The reference JSON
+and CC BY 4.0 notice retain exact released-in-source Blob IDs. Apply
+`SCIENTIFIC_DOMAIN_ALIGNMENT`, `INDEPENDENT_RESEARCH_WORKFLOW` and
+existing root regression classes using the [live path contract](../../tests/reviewed_workflow_paths.py);
+do not reclassify frozen historical populations. Current docs or source
+records may be updated in place under the [maintenance SOP](../MAINTENANCE.md).
