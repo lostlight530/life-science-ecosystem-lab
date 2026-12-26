@@ -128,13 +128,12 @@ Reviewed all 16 Asia/Shanghai review dates against the existing dated provenance
 
 Return to the [documentation map](../README.md) or [provenance index](../provenance/INDEX.md).
 
-### 2026-12-26 · Literal identity versus internally consistent aggregate
+## December 26 · Domain independence and literal identity / 学科独立与原始身份
 
-[Domain alignment correction](../PROVENANCE.md#december-26--domain-alignment-current-contract-audit)
-retains a new reproducible failure pattern: equal totals can conceal substituted
-chain composition, and a valid report digest does not prove that its derived
-fields still match the stated annotation. The independent bounded literal oracle
-rejects a changed sum count, same-total substituted chains and changed explicit
-geometry while matching controls pass. The correction belongs to the Lipid
-domain contract; the general engineering digest checker and scientific identity
-claims remain distinct. This links the owning dated evidence rather than creating a duplicate lesson artifact.
+- [2026-12-26-domain-independence-and-literal-identity](2026-12-26-domain-independence-and-literal-identity.md) — source-based synthesis of the experimental prototype, category migration, and three same-identity/aggregate false-acceptance controls; the original [domain alignment correction](../PROVENANCE.md#december-26--domain-alignment-current-contract-audit) remains the evidence owner.
+
+## December review through 2026-12-26 / 十二月经验增量复核
+
+This is a partial calendar-month review, not a December closure or additional execution census. Retain the earlier December dated lessons and later in-place transfer cases. The December 11 source recovery and byte-limit controls extend the existing [independent execution scope](2026-12-06-independent-execution-scope-and-reference-labels.md) and [candidate-relative method transfer](2026-11-26-candidate-relative-binding-and-method-transfer.md) lessons; the exact input/output evidence remains in the [December 11 provenance entry](../PROVENANCE.md#december-11--independent-experimental-suite-recovery-and-component-boundary-replay). The December 21 bio.tools output-label readback in [PR #149](https://github.com/lostlight530/life-science-ecosystem-lab/pull/149) is metadata-only, already covered by the acceptance/discovery distinction and the [Bio Tool guide](../../bio_tool/README.md); it did not warrant a new record of scientific acceptance. December 23–25 parser and Evidence diagnostic transfers are retained above and in the [November 29 lesson's explicitly dated additions](2026-11-29-malformed-graph-diagnostic-contract.md). Only the new integrated domain/identity lesson is added; do not duplicate the existing runtime observations, negative controls or frozen files.
+
+中文：十二月截至 26 日按证据转移价值复核，不提前结月；既有经验及后续原位补充继续有效，新增一份学科独立与原始身份经验，不重复归档每天运行记录
