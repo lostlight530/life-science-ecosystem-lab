@@ -1,6 +1,6 @@
 # Getting started
 
-This guide is for someone who just cloned the public repository. It gives **separate starting points** for three established peer software assets and the experimental components Framework, Research Workflows and the separately installed Lipid domain. No model API key, Skills package, persistent database server or remote execution service is required.
+This guide is for someone who just cloned the public repository. It gives **separate starting points** for three established peer software assets and the two experimental components Framework and Research Workflows. Protein and Lipid are scientific domains within the three software categories. No model API key, Skills package, persistent database server or remote execution service is required.
 
 ## Prerequisites
 
@@ -13,7 +13,7 @@ ls-knowledge --help
 ls-bio --help
 ```
 
-One root Python distribution intentionally supplies **three independent commands**; they are not three separately published PyPI packages. The experimental Framework and Research Workflows each have a separate Python distribution and install command in Paths E and F. The independent [Lipid domain](../lipid/README.rst) has its own install and audit, contract, workflow and terminal-review examples.
+One root Python distribution intentionally supplies **three independent commands**; they are not three separately published PyPI packages. The experimental Framework and Research Workflows each have a separate Python distribution and install command in Paths E and F. The [Lipid domain guide](../lipid/README.rst) gives examples for the three existing software interfaces, audit, domain contract, workflow and terminal review.
 
 ## Path A — Evidence Tool only (offline)
 

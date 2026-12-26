@@ -162,3 +162,17 @@ When material changes warrant an explicitly authorized release, record in the ex
 - Distinct citation and external registration scopes. Do not claim an archive or DOI has been published before verification; after authorized publication, read back the exact tag/commit and archive/registry identities and update only current owning metadata where warranted.
 
 A maintenance PR may prepare this review but must not publish a tag, package, archive or external registration. No new CI status, schedule, native write permission or scientific acceptance is introduced. If no material change warrants publication, retain the existing release.
+
+## Scientific-domain expansion SOP — general/category and domain separation
+
+For Protein, Lipid and later reviewed domains, use the established three
+software categories, not a new installable distribution for each discipline.
+
+1. DEFINE the domain question, actual analysis unit, bounded semantics and exclusions; PIN source version/bytes and method, document rights and minimization before any retained public input. An unresolved permission or personal/controlled input is a publication blocker.
+2. Place deterministic computation and optional human/machine interfaces under Bio Tool, separate scientific-domain contracts under Framework, and reproducible orchestration under Research Workflows. The general Framework engine owns shared software identity and lineage, not domain algorithms or scientific truth. A domain supplies its own report checks without duplicating common logic. Protein and Lipid each have a separate domain contract command under Framework.
+3. QUALIFY each input and record declared identity, provenance, unsupported/ambiguous states and negative controls. Do not infer source identity, adoption, biological function or clinical validity from syntactic checks.
+4. EXECUTE independent callable component checks and an actual pinned workflow; EVALUATE separately tool execution, domain-contract verdict, general RSE assessment, and scientific acceptance. CLI/TUI share one result and neither accepts native state.
+5. AUDIT deterministic replay, byte substitution and overclaim refusals. REVIEW exact diff and source rights; REPLAY on isolated environments and applicable Linux/Windows native CI. Preserve previous domain regression, original CLI/import paths, historical releases, pinned source files, external metadata and production data.
+6. Update current owning documentation, source inventory and live path classification in place. New internal domain code is not a new package, external registration, scheduled task or formal data acceptance. Retired prototype identity remains traceable through its immutable source. Only explicitly authorized PR/merge and remote main readback establish engineering delivery.
+
+中文：总目录统一软件职责，学科组件各自维护语义、输入、计算和领域合同；不重造总框架，不影响既有外部路径，不为凑齐领域制造实现或科研结论

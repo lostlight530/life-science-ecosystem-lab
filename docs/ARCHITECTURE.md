@@ -9,11 +9,11 @@
 
 5. **Research Workflows (experimental)** — `workflows/` is a separate computational workflow distribution using byte-pinned reference implementations. It has its own read-only CI and no native production authority.
 
-6. **Lipid domain (experimental)** — [`lipid/`](../lipid/README.rst) independently packages a bounded FA/TG Tool, domain contract, Workflow, and terminal review. The former two-component baseline remains historically accurate; the new domain is additive, not an established asset.
+6. **Lipid domain (experimental)** — [domain guide](../lipid/README.rst), not an additional software distribution. Computation lives in `bio_tool/`, domain contract in `framework/`, and workflow in `workflows/`. The original standalone prototype is retained at the immutable [PR #165 source](https://github.com/lostlight530/life-science-ecosystem-lab/tree/32c0b7c3901f38a03ad5c7caa2b240ae9d487df1/lipid).
 
 Each established asset has an independently callable entry point. **No software entity's identity is defined by that call graph**. The root distribution packages the three established assets; native Knowledge imports shared Evidence helpers. Framework and Research Workflows install separately; the latter uses pinned reference copies, not live legacy imports.
 
-The frozen `v0.4.0` release and Zenodo DOI cover the three established assets. Framework 0.1.0 appears in later repository archives, but is not a separately registered release. Research Workflows 0.1.0 entered main on 2026-12-02 after v0.5.1. CodeMeta inventories six current source components without expanding earlier DOI or registry scopes.
+The frozen `v0.4.0` release and Zenodo DOI cover the three established assets. Framework 0.1.0 appears in later repository archives, but is not a separately registered release. Research Workflows 0.1.0 entered main on 2026-12-02 after v0.5.1. CodeMeta inventories five current source components without expanding earlier DOI or registry scopes.
 
 ## 中文架构身份与责任分界 / Bilingual architecture and responsibility boundary
 
@@ -27,15 +27,36 @@ The frozen `v0.4.0` release and Zenodo DOI cover the three established assets. F
 
 The experimental [research workflow collection](../workflows/README.rst) is a separate distribution, `ls-research-workflows`, with CLI `ls-research-workflow`. It is not a replacement for the native Knowledge Workflow or a new established asset. Its original four copied modules are commit- and blob-pinned reference implementations; only the new collection owns their update policy. No old package import, native acceptance or external registration is required. The original three-asset and Framework packaging and publication clocks remain distinct.
 
-The original nine Actions definitions remain unchanged by #104; the repository now contains ten. The [new read-only verification definition](../.github/workflows/life-science-research-workflows.yml) owns the experimental package installation and tests. Its original protein job is retained; a separate Lipid job verifies the new domain and optional shared-framework compatibility. It does not join the original four-domain aggregate verdict, schedule a production task or inherit production permissions. Historical registers retain their nine-definition cutoffs; current governance separately classifies the added automation definition and the narrowly scoped research-workflow source, tests, documentation and schema paths. Path classification is not code approval or scientific acceptance.
+The original nine Actions definitions remain unchanged by #104; the repository now contains ten. The [new read-only verification definition](../.github/workflows/life-science-research-workflows.yml) owns the experimental package installation and tests. Its original protein job is retained; a separate Lipid job verifies the domain across the existing three distributions and optional shared-framework compatibility. It does not join the original four-domain aggregate verdict, schedule a production task or inherit production permissions. Historical registers retain their nine-definition cutoffs; current governance separately classifies the added automation definition and the narrowly scoped research-workflow source, tests, documentation and schema paths. Path classification is not code approval or scientific acceptance.
 
 ## General/domain architecture — 2026-12-26
 
 The [architecture discussion](https://github.com/lostlight530/life-science-ecosystem-lab/pull/164#issuecomment-8085046569) establishes one shared LS RSE layer and parallel Protein and Lipid scientific domains. General RSE owns method, identity, evidence structure and replay mechanisms; domains own applicable scientific semantics, computations, reference cases and acceptance criteria. The domain computation must remain independently callable. The CLI is the machine interface; TUI is an optional human review surface over the same result. Only guarded native Knowledge can accept production data.
 
-Protein logically groups existing Bio Tool and protein Research Workflow without moving their files, versions, pinned reference code or registry identities. Lipid has its own paths and package. It produces an optional RSE bundle using the existing reviewed metabolomics category; the independent general Framework remains unchanged and no external platform is integrated. Neither domain needs the other or the general framework to run a calculation. The first compatibility test is actual offline lipid replay and optional general contract assessment with Protein regression unchanged. Scientific acceptance remains separate. Nucleic acids and carbohydrates remain possible future domains, not implemented capabilities.
+The two dimensions are orthogonal: a software category is an owning
+implementation surface; a scientific domain supplies independent semantics.
+No new distribution is needed for each new discipline.
 
-中文：总框架与两套学科组件逻辑独立，不改变正式资产与外部身份；总框架规定怎样验证，Protein、Lipid 独立规定什么结果满足领域合同；正式数据接受仍由原生 Knowledge 负责
+| Owning category | Protein | Lipid |
+| --- | --- | --- |
+| Bio Tool, `bio_tool/` | Existing `protein.py`, FASTA/PDB CLI | `lipid.py`, `lipid_cli.py`, FA/TG annotation CLI/TUI |
+| LS RSE Framework, `framework/` | Separate `ls_framework/protein.py` report contract; original Tool/Workflow unchanged | Separate `ls_framework/lipid.py` report contract, not a modification of the general engine |
+| Research Workflows, `workflows/` | Existing self-contained byte-pinned protein reference pipeline | `ls_research_workflows/lipid.py`, explicit local Bio Tool and Framework CLI composition, tool/input pins |
+
+Protein retains its physical paths, registered bio.tools link, names and
+frozen versions; Lipid code is now owned by the corresponding general
+software categories, not by a fourth package. No external platform is
+integrated. The old standalone Lipid experiment is a separately identified
+historical version, not silently rewritten. The MIT code / CC BY 4.0 source
+fixture boundary follows the original data bytes into Bio Tool. Only source
+comments and documentation describe this hierarchy; runtime execution and
+tests determine actual interfaces.
+
+中文：总软件类别分别为 Tool、Framework、Workflows；各自拥有学科专用
+实现、测试和接口，Protein、Lipid 是横向独立领域，不能混淆领域与包身份。
+总框架规定怎样验证，学科规定什么结果满足领域合同；不增加新的独立发行包，
+不改变已有 Protein 外部登记、原生 Knowledge 的正式数据接受权限。
+新增领域可按此规范扩展，但核酸和糖类目前仍未实现。
 
 ## Native lifecycle
 

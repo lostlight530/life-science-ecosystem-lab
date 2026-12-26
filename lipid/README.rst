@@ -1,22 +1,31 @@
-LS Lipid — independent experimental domain system
-==================================================
+LS Lipid — experimental scientific domain guide
+================================================
 
-实验性脂质领域系统 0.1.0，保持 Protein 与 LS RSE 总框架原有身份；
-不接入外部平台，不读取或写入生产 data/，不要求 Agent、网络或其他 LS
-发行包。CLI、交互终端、领域合同与离线 Workflow 共享本领域计算核心，各自
-可调用；总框架仅通过明确的 JSON 合同进行可选核验。
+脂质是独立学科领域，不是第四个发行包。总分治理保留三个现有软件入口：
+Bio Tool 管计算，Framework 管领域合同，Research Workflows 管组合与回放。
+Protein 原路径、原料与外部身份保留；不接入外部平台，不写生产 data/。
+原独立包原型保留于 PR #165 的固定提交 32c0b7c；本页保持历史导航入口，
+当前代码与测试分别归入三个总目录。
 
-Three entrypoints, one domain package
--------------------------------------
+Three owning categories
+-----------------------
 
-Install with Python 3.11+::
+Install the existing three distributions with Python 3.11+::
 
-    python -m pip install --no-deps ./lipid
-    ls-lipid audit --input lipid/fixtures/reference-examples.json
-    ls-lipid tui --input lipid/fixtures/reference-examples.json
-    ls-lipid-contract --input lipid/fixtures/reference-examples.json --require-consistent
-    ls-lipid-workflow run --input lipid/fixtures/reference-examples.json --sha256 fcb7491956f83fc06d18ada6dc5eb99f2a734e66abf418127e98997e04a9299d
-    python -m unittest discover -s lipid/tests -v
+    python -m pip install --no-deps . ./framework ./workflows
+    ls-bio lipid-audit --input bio_tool/fixtures/lipid/reference-examples.json
+    ls-bio lipid-tui --input bio_tool/fixtures/lipid/reference-examples.json
+    ls-bio lipid-method
+    ls-research-workflow lipid-annotation-quality --input bio_tool/fixtures/lipid/reference-examples.json --sha256 fcb7491956f83fc06d18ada6dc5eb99f2a734e66abf418127e98997e04a9299d --tool-sha256 b1079eeb1d5a73af1147ac2ca51d79f77d78a1082c7a9f840a2006fc3229da27
+    python workflows/tests/test_lipid_reference.py
+
+The separately callable domain contract is in the existing Framework:
+produce the Bio Tool audit JSON in a caller-managed scratch directory, then
+run ls-framework assess-lipid --input INPUT --report AUDIT --require-pass.
+The Lipid workflow explicitly calls these two local command surfaces using
+the current Python environment, with exact input and expected Tool-method
+pins; the Protein workflow retains its prior self-contained fixed reference
+execution. No mandatory imports between peer packages are introduced.
 
 The Tool parses a deliberately small subset of unmodified FA and ester TG
 shorthand, calculates fatty-acyl carbon and double-bond totals (not the full molecular formula), distinguishes sum,
@@ -47,7 +56,7 @@ state that database content is licensed CC BY 4.0. The provider citation
 guide (https://lipidmaps.org/how-to-link) identifies the LMSD publications
 https://doi.org/10.1093/nar/gkl838 and https://doi.org/10.1093/nar/gkad896.
 Attribution and local fixture scope are recorded beside the JSON in
-reference-examples.license.json. Fixture data are CC BY 4.0, not re-licensed
+bio_tool/fixtures/lipid/reference-examples.license.json. Fixture data are CC BY 4.0, not re-licensed
 as MIT; the new software source remains MIT. No personal, patient, sample,
 credentialed, controlled or private research data are used. Neither source
 access, registration nor credentials are required for installation or replay.
@@ -88,14 +97,14 @@ authority and scientific acceptance NOT_ASSESSED. The pinned reference
 result is seven consistent annotation fields, not seven independent molecules
 or seven experimentally validated findings.
 
-Shared RSE compatibility (optional, no live package dependency)
+Shared RSE compatibility (optional general contract check)
 ---------------------------------------------------------------
 
 Generate the workflow report and declared RSE bundle in an isolated working
 directory, with the copied input and report in the same directory::
 
-    ls-lipid-workflow run --input input.json --sha256 EXPECTED_SHA256 > report.json
-    ls-lipid-workflow rse-bundle --input input.json --sha256 EXPECTED_SHA256 --report report.json > bundle.json
+    ls-research-workflow lipid-annotation-quality --input input.json --sha256 EXPECTED_SHA256 --tool-sha256 EXPECTED_TOOL_SHA256 > report.json
+    ls-research-workflow lipid-rse-bundle --input input.json --sha256 EXPECTED_SHA256 --tool-sha256 EXPECTED_TOOL_SHA256 --report report.json > bundle.json
     ls-framework assess --bundle bundle.json --root . --require-pass
 
 The existing separate LS RSE Framework may inspect the resulting local byte
@@ -103,7 +112,7 @@ identities and declared lineage under its already reviewed metabolomics
 domain (no changes to its source, schema or domain registry). The bundle
 producer replays and rejects an altered report; the framework checks the
 resulting software contract, not whether scientific evidence establishes
-lipid identity. It is optional, with neither package importing the other.
+lipid identity. The general RSE assessment is optional; the lipid workflow uses the separately callable domain-contract command explicitly. No peer-package imports or external service calls are introduced.
 
 中文：总框架负责通用工程验证方法，领域负责命名语义、计算和验收判据；
 验收不是生物学真值，终端复核不是正式知识接受，可重复执行不代表学术认证。

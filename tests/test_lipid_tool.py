@@ -5,9 +5,8 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from ls_lipid.contract import audit_annotation, audit_document, InputError
-from ls_lipid.workflow import run_workflow, rse_bundle
-from ls_lipid.cli import review
+from bio_tool.lipid import audit_annotation, audit_document, InputError
+from bio_tool.lipid_cli import review
 
 def record(annotation, level=None, identity="r1"):
     return {"id": identity, "annotation": annotation, "claimed_level": level,
@@ -67,27 +66,6 @@ class LipidTests(unittest.TestCase):
         with self.assertRaises(InputError):
             audit_document(b'{"schema_version":"0.1.0","schema_version":"0.1.0"}')
 
-    def test_workflow_exact_pin_and_replay(self):
-        data=doc(record("TG 52:2","SUM_COMPOSITION"),record("TG 52:2","SN_POSITION","r2"),record("PC 34:1",None,"r3"))
-        with tempfile.TemporaryDirectory() as d:
-            p=Path(d)/"input.json";p.write_bytes(data)
-            digest=hashlib.sha256(data).hexdigest()
-            a=run_workflow(p,digest)
-            self.assertEqual(a,run_workflow(p,digest))
-            self.assertEqual(a["execution_status"],"SUCCEEDED")
-            self.assertEqual(a["audit"]["counts"],{"CONSISTENT":1,"INCONSISTENT":1,"UNRESOLVED":0,"UNSUPPORTED":1})
-            self.assertEqual(a["scientific_acceptance"],"NOT_ASSESSED")
-            with self.assertRaises(InputError):
-                run_workflow(p,"0"*64)
-            report=Path(d)/"report.json"; report.write_text(json.dumps(a))
-            b=rse_bundle(p,report,digest)
-            self.assertEqual(b["kind"],"LS_RSE_INTEROP_BUNDLE")
-            self.assertEqual(b["assets"][0]["sha256"],digest)
-            self.assertEqual(b["assets"][1]["sha256"],hashlib.sha256(report.read_bytes()).hexdigest())
-            report.write_text("{}")
-            with self.assertRaises(InputError):
-                rse_bundle(p,report,digest)
-
     def test_tui_read_only_and_output_escaped(self):
         data = doc(record("TG 52:2","SUM_COMPOSITION"))
         report=audit_document(data)
@@ -98,9 +76,10 @@ class LipidTests(unittest.TestCase):
         self.assertEqual(report, audit_document(data))
 
     def test_public_reference_examples_pin_and_collision(self):
-        p = Path(__file__).resolve().parents[1] / "fixtures/reference-examples.json"
+        p = Path(__file__).resolve().parents[1] / "bio_tool/fixtures/lipid/reference-examples.json"
         expected = "fcb7491956f83fc06d18ada6dc5eb99f2a734e66abf418127e98997e04a9299d"
-        report = run_workflow(p, expected)["audit"]
+        self.assertEqual(hashlib.sha256(p.read_bytes()).hexdigest(),expected)
+        report = audit_document(p.read_bytes())
         self.assertEqual(report["source_kind"], "REFERENCE_EXAMPLES")
         self.assertEqual(report["record_count"],7)
         self.assertEqual(report["counts"]["CONSISTENT"],7)
@@ -111,7 +90,7 @@ class LipidTests(unittest.TestCase):
         self.assertFalse(any(r["scientific_identity_verified"] for r in report["results"]))
 
     def test_reference_rights_notice_matches_fixture(self):
-        p=Path(__file__).resolve().parents[1] / "fixtures/reference-examples.json"
+        p=Path(__file__).resolve().parents[1] / "bio_tool/fixtures/lipid/reference-examples.json"
         notice=json.loads(p.with_suffix(".license.json").read_text(encoding="utf-8"))
         self.assertEqual(notice["fixture_sha256"],hashlib.sha256(p.read_bytes()).hexdigest())
         self.assertEqual(notice["license"],"CC-BY-4.0")
