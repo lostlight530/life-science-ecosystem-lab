@@ -421,3 +421,26 @@ The actual Daily logs report five institutional unit tests and `PUBLIC_HTTP_READ
 These are independently read provider-reported Artifact metadata and Job logs, **not** newly downloaded or independently replayed ZIP bytes. Preserve prior archive byte evidence separately. December 27 Daily and Continuity nominal times (09:41 and 12:17 Shanghai) have not yet arrived, Knowledge (Monday) and Bio QA (Friday) are not scheduled for Sunday. December 27 is `NOT_DUE`, not a missed run or a claim of whole-day closure. No substitute dispatch or production write.
 
 中文：27 日凌晨补记 26 日两个迟到原生定时回执，保留前次截止点；实际 Job、Step 和日志通过，ZIP 字节未独立恢复；27 日本日尚未到调度时间，不额外启动，无新生产接受；机构公共只读观测不是审批或认证
+
+
+### December 27 · native Daily receipt and open Continuity cutoff
+
+**Observation:** December 27, approximately 09:02–09:05 UTC (17:02–17:05 Asia/Shanghai), read-only against [main `808c50b9530f6ed7663a4d9f460ae16cf90aa18c`](https://github.com/lostlight530/life-science-ecosystem-lab/commit/808c50b9530f6ed7663a4d9f460ae16cf90aa18c), recursive Tree `b0b9bde5e9a08c80d94019b2943660058ab83fe7`. The earlier December 27 cold-start NOT_DUE status remains valid at its own observation cutoff.
+
+The scheduled [Daily Run 52077007200](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/52077007200) was created 2026-12-27T07:46:23Z (15:46:23 Shanghai), attempt 1, head `808c50b9530f6ed7663a4d9f460ae16cf90aa18c`, completed success. Creation time is an observed timestamp, not a measured scheduler queue duration. The two native Job and log receipts are distinct:
+
+| Native Job | Actual start → completion UTC | Result |
+|---|---|---|
+| [Institutional defaults 161024618825](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/52077007200/job/161024618825) | 07:46:31 → 07:46:42 | eight listed Steps success; five institutional unit tests; `PUBLIC_HTTP_READ_ONLY` |
+| [Project custom 161024619058](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/52077007200/job/161024619058) | 07:46:30 → 07:46:40 | eight listed Steps success; all eleven bounded custom checks return `PASS 0` |
+
+The actual custom log lists manifest, regression, documentation, metadata, RO-Crate, publication boundary, accepted state, Knowledge, graph, Knowledge quality and ecosystem preflight. The source and institutional planes retain separate authority; these checks do not establish institutional approval, biological validity or new scientific findings.
+
+| Artifact metadata ID | Name | Bytes | Provider SHA-256 |
+|---:|---|---:|---|
+| 17963350768 | project-custom | 17989 | `57e0017833294ba4af7450e134ee522690d4b2d9cac77c58b5a99a36008880ae` |
+| 17963210867 | institutional-defaults | 910 | `584cac7fd5761f55aac805e2e75130ddd10d4f24a38f230c8f4e6a3243036701` |
+
+Both metadata records bind the same native Run/head, are not marked expired, and their IDs and sizes match the actual upload logs. The provider download operation returned archive references, but the local workspace could not materialize the ZIP bytes; no independent ZIP digest or member replay follows. Preserve prior byte-replay claims separately.
+
+All 34 accepted `data/` Blob identities match the December 21 native acceptance revision `f8f61178b101a7f667974762d736a4e0d2daff1e`; the current ledger and graph still contain 11 events, 17 entities and 26 relations, with latest receipt `gh-50784269823-1`, `APPLIED / DOCUMENT_TEXT_UNCHANGED`. The December 27 Continuity nominal time (12:17 Shanghai) has passed, but the schedule-filtered readback at this cutoff shows no December 27 Continuity Run: `NOT_OBSERVED_AT_CUTOFF`, not proved missed delivery. Knowledge (Monday) and Bio QA (Friday) remain `NOT_DUE` for Sunday. No substitute dispatch or production write; December 27 is not a whole-day closure.
