@@ -954,3 +954,40 @@ The eight later IDs are `52085751127`, `52085768548`, `52085768565`, `5208576862
 Shanghai creation-date buckets: December 550 visible Runs (548 success, two cancelled), 59 scheduled (Daily 26, Continuity 26, Knowledge three, Bio four); W52 180 visible Runs, all success, 16 scheduled (Daily seven, Continuity seven, Knowledge one, Bio one); December 27 16 visible Runs, all success, two schedule. Weekly/monthly remain OPEN. All 34 accepted `data/` Blob identities match the December 21 acceptance revision `f8f61178b101a7f667974762d736a4e0d2daff1e`. Preserve the frozen census, earlier actual cutoffs and all cancelled/unknown states; no new production acceptance, source admission, release, lesson or taxonomy class follows.
 
 中文：晚间增量仅对账实际出现的原生连续性回执及相关八条可见 Run；旧截止点不重写，不提前结算周期，不扩大科研结论
+
+
+### December 28 · W52 elapsed-window visible Run reconciliation
+
+**PIN / QUALIFY:** fresh read-only Actions census December 27 16:50:44.962–16:50:52.135 UTC (December 28 00:50:44–00:50:52 Asia/Shanghai), on main [`b189d07a5d768499a7b357ea76d43de25bfe284f`](https://github.com/lostlight530/life-science-ecosystem-lab/commit/b189d07a5d768499a7b357ea76d43de25bfe284f), Tree `f9b06c23f731e45685d37ca735e4ce5d86401ee0`. This is a post-window observation of visible creation-date records, not an observation made at the historical weekly cutoff.
+
+The [visible Actions Run collection](https://api.github.com/repos/lostlight530/life-science-ecosystem-lab/actions/runs?per_page=100&page=1) returned pages 1–16 of 100 rows and page 17 of 23 rows, each reporting 1623. All 1623 IDs distinct: 1570 success, 53 cancelled; 818 push, 640 pull_request, 161 schedule and four workflow_dispatch; all latest attempts 1. The exact frozen 1547-ID set remains present; 76 additional IDs (40 push, 32 pull_request, four schedule), all success, no missing frozen ID. Counting current creation timestamps through the prior 12:48 UTC checkpoint yields 1616, consistent with the earlier record, not an independently retained exact 1616-ID archive. Seven later maintenance Runs add no scheduled execution.
+
+| Run | Event | Job IDs | Visible Artifact IDs |
+| --- | --- | --- | --- |
+| [52111267794](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/52111267794) | push | 161134596894 | 17976812083 |
+| [52111271720](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/52111271720) | pull_request | 161134610028 | 17975734959 |
+| [52111271727](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/52111271727) | pull_request | 161134610228, 161134610580, 161134610595, 161134610633, 161134803110 | 17977335050, 17977007262, 17976627881, 17976024572 |
+| [52111271761](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/52111271761) | pull_request | 161134610279, 161134610641 | 17976856561, 17976672097 |
+| [52111370422](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/52111370422) | push | 161134926796 | 17976607962 |
+| [52111370464](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/52111370464) | push | 161134927630, 161134927874, 161134927889, 161134927929, 161135182550 | 17977545032, 17977281101, 17977052249, 17976089504 |
+| [52111370489](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/52111370489) | push | 161134927656, 161134927960 | 17977196557, 17976623054 |
+
+The seven Run Job and Artifact metadata lists were independently reread December 27 16:51:31.910–16:51:32.573 UTC. All 17 Jobs and 154 listed Steps succeeded; 15 distinct visible Artifact metadata objects carry provider digests and none is marked expired. No Artifact ZIP was downloaded or independently replayed. The first four Runs refer to `257c300e7b248a41bac8f015dc199f07c732d465`; the final three refer to the observed main above. CI from a subsequent publishing PR is outside this evidence cutoff.
+
+**Elapsed W52 creation-date review:** half-open UTC window `[2026-12-20T16:00:00Z, 2026-12-27T16:00:00Z)`, corresponding to December 21–27 Asia/Shanghai. 187 visible unique Runs, all success (97 push, 74 pull_request, 16 schedule). Scheduled witnesses by local creation day:
+
+| Shanghai date | Daily | Continuity | Knowledge | Bio |
+| --- | --- | --- | --- | --- |
+| December 21 | 50755197542 | 50795461552 | 50784269823 | — |
+| December 22 | 51005253135 | 51049112136 | — | — |
+| December 23 | 51279995722 | 51322675430 | — | — |
+| December 24 | 51539891037 | 51577343291 | — | — |
+| December 25 | 51752434201 | 51779035387 | — | 51759483070 |
+| December 26 | 51917711032 | 51938556521 | — | — |
+| December 27 | 52077007200 | 52100110536 | — | — |
+
+The weekly calendar window has elapsed; observed coverage comprises seven Daily, seven Continuity, one Knowledge and one Bio scheduled Run. This is not complete historical retention, independent scientific acceptance or full artifact replay. The December month-to-date bucket remains OPEN: 557 visible Runs (555 success, two cancelled; 280 push, 218 pull_request, 59 schedule), scheduled split Daily 26, Continuity 26, Knowledge three, Bio four. December 27 contains 23 visible Runs (all success, two schedule); no December 28 creation-date Run visible by this current cutoff, next Daily and Continuity schedules are `NOT_DUE`.
+
+The 34 accepted `data/` paths and Blob identities exactly match the December 21 acceptance Tree `f8f61178b101a7f667974762d736a4e0d2daff1e`, preserving receipt `gh-50784269823-1` and existing state. This read does not create a new accepted receipt, source admission, release, scientific outcome or scheduled production Run. All earlier frozen census records, cutoff observations and negative states remain unchanged.
+
+中文：本次依据真实后续观察结算已结束的 W52 日历窗口内可见 Run 创建时间统计，保留预先冻结的历史数据及原始证据边界；周窗口结束不等于完整历史证据保留或科研独立验收，12 月仍 OPEN，未触发新原生生产，未独立回放 Artifact ZIP
