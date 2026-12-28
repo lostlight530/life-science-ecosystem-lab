@@ -25,7 +25,15 @@ def archive_paths(root: Path) -> frozenset[str]:
     return frozenset({"artifacts/README.md", "artifacts/manifest.json", "artifacts/verify.py"} |
                      {"artifacts/" + path for path in paths})
 
+_RESEARCH_PATHS = frozenset({
+    "artifact-research/README.md", "artifact-research/research-index.json",
+    "artifact-research/core-research.md", "artifact-research/longitudinal-observation.md",
+    "artifact-research/engineering-diagnostics.md", "artifact-research/reproducible-software.md",
+})
+
 def artifact_role(path: str, root: Path) -> str | None:
+    if path in _RESEARCH_PATHS and (root / "artifact-research").is_dir():
+        return "DERIVED_ARTIFACT_RESEARCH"
     if path.startswith("artifacts/") and path in archive_paths(root):
         return "HISTORICAL_ACTION_ARTIFACT_ARCHIVE"
     return None

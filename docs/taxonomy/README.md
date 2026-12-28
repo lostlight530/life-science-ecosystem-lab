@@ -237,3 +237,5 @@ records may be updated in place under the [maintenance SOP](../MAINTENANCE.md).
 ## 2026-12-28 · standalone Action artifact archive ownership
 
 The [historical artifact archive](../../artifacts/README.md) owns only bounded Actions evidence and a standalone offline validator. Its exact registered paths are classified as `HISTORICAL_ACTION_ARTIFACT_ARCHIVE` by the [live archive path contract](../../tests/reviewed_artifact_paths.py). No generic root-prefix admission, raw ZIP retention, change to frozen taxonomy records, production data, registry authority or experimental component ownership follows.
+
+The [separate research synthesis](../../artifact-research/README.md) owns only derived classification, bounded statistical comparisons and authored scientific/engineering interpretation. Its six reviewed paths use the separate `DERIVED_ARTIFACT_RESEARCH` role; the underlying historical archive paths and bytes remain unchanged. Derived content is not a second original evidence archive or a new scientific acceptance.
