@@ -14,6 +14,7 @@ import unittest
 
 from reviewed_framework_paths import REVIEWED_FRAMEWORK_PATHS
 from reviewed_workflow_paths import research_workflow_role
+from reviewed_artifact_paths import artifact_role
 from accepted_production_history import authorized_native_append_paths
 from life_science_ecosystem_lab.lifecycle.state import StateRoots, verify_state
 
@@ -158,6 +159,7 @@ class RootToNovember15SourceClassificationTests(unittest.TestCase):
                              "IMMUTABLE_FROZEN_SOURCE_REWRITTEN: " + path)
         for path in all_tracked - set(current):
             allowed = path in REVIEWED_FRAMEWORK_PATHS or research_workflow_role(path) is not None or any(path.startswith(p) for p in SAFE_NEW)
+            allowed = allowed or artifact_role(path, ROOT) is not None
             allowed = allowed or (path in native_append
                                   and path.startswith("data/"))
             self.assertTrue(allowed, "UNREVIEWED_NEW_ROOT_PATH: " + path)

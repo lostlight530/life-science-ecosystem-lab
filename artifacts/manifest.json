@@ -17,7 +17,7 @@
   ],
   "capture_and_recovery_utc_approx": [
     "2026-12-28T09:49:00Z",
-    "2026-12-28T09:56:07Z"
+    "2026-12-28T10:00:30Z"
   ],
   "previous_frozen_visible_run_count": 1547,
   "new_visible_run_count": 82,
@@ -27,17 +27,28 @@
     "cancelled": 53
   },
   "initial_visible_artifact_count": 1047,
+  "first_recovery_pass": {
+    "verified_expanded": 1039,
+    "not_visible_at_recheck": 7,
+    "download_unavailable": 1
+  },
+  "followup_recovery": {
+    "artifact_id": 17976627881,
+    "verified_expanded": 1,
+    "initial_failure_cause": "UNKNOWN"
+  },
+  "not_visible_expiry_time_elapsed_count": 7,
+  "not_visible_original_upload_log_verified_count": 7,
   "rechecked_visible_artifact_count": 1040,
   "recheck_reported_total_count": 1041,
   "recheck_count_discrepancy": "one fewer returned row than reported total; expiry or concurrent listing drift not resolved",
   "artifact_recoveries": {
     "NOT_VISIBLE_AT_RECHECK": 7,
-    "VERIFIED_EXPANDED": 1039,
-    "DOWNLOAD_UNAVAILABLE": 1
+    "VERIFIED_EXPANDED": 1040
   },
-  "member_occurrences": 19252,
-  "member_bytes": 85239239,
-  "expanded_nested_archives": 171,
+  "member_occurrences": 19336,
+  "member_bytes": 85570233,
+  "expanded_nested_archives": 172,
   "unique_nonarchive_payloads": 487,
   "unique_nonarchive_payload_bytes": 6042100,
   "distinct_member_sets": 511,
@@ -76,8 +87,8 @@
       "rows": 349
     },
     "catalog/asset-verification-01.jsonl": {
-      "sha256": "7bbd9f9a08dad1a9e3af83ce034fccaec38434ed89ef074623d8e0d55ea29262",
-      "bytes": 92744,
+      "sha256": "d63a3aef0f5f42fe6ce1867ade07e3e628f57e94b65629d399ceb3374cf6882f",
+      "bytes": 97939,
       "rows": 170
     },
     "catalog/ci-diagnostics-01.jsonl": {
@@ -91,13 +102,13 @@
       "rows": 252
     },
     "catalog/daily-continuity-01.jsonl": {
-      "sha256": "330474cec289de49f39b15d5645e1281856382859f71ff8d13762e134bc1412f",
-      "bytes": 101782,
+      "sha256": "ac1fad1dfa2f6474ab668e34a1a69081da79260acb159550cf2d417b6f6471f0",
+      "bytes": 103792,
       "rows": 189
     },
     "catalog/portable-packages-01.jsonl": {
-      "sha256": "a9b0e74c323ae6ecc579a067b8c50fe3bba06e611db541473ff7652ed55da641",
-      "bytes": 92624,
+      "sha256": "05ff21ad4dc16227e21d2dc569208b50389775a631476636c9e57e1d168e1178",
+      "bytes": 93133,
       "rows": 172
     },
     "catalog/historical-not-visible-01.jsonl": {

@@ -12,6 +12,7 @@ import unittest
 from life_science_ecosystem_lab.lifecycle.state import StateRoots, verify_state
 from reviewed_framework_paths import REVIEWED_FRAMEWORK_PATHS
 from reviewed_workflow_paths import research_workflow_role, RESEARCH_WORKFLOW_CI
+from reviewed_artifact_paths import artifact_role
 from accepted_production_history import authorized_native_append_paths
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -90,6 +91,8 @@ class LiveTaxonomyAddendumTests(unittest.TestCase):
             if path in REVIEWED_FRAMEWORK_PATHS:
                 matched.append("EXPERIMENTAL_FRAMEWORK")
             if role := research_workflow_role(path):
+                matched.append(role)
+            if role := artifact_role(path, ROOT):
                 matched.append(role)
             if path in production_append and path.startswith("data/"):
                 matched.append("ACCEPTED_PRODUCTION_STATE")
