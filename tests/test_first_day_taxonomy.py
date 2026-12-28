@@ -14,6 +14,7 @@ import unittest
 from life_science_ecosystem_lab.lifecycle.state import StateRoots, verify_state
 from reviewed_framework_paths import REVIEWED_FRAMEWORK_PATHS
 from reviewed_workflow_paths import research_workflow_role
+from reviewed_artifact_paths import artifact_role, archive_paths
 from accepted_production_history import authorized_native_append_paths
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -70,6 +71,19 @@ class CompleteHistoryClassificationTests(unittest.TestCase):
                             "STRUCTURAL_PLACEHOLDER_NOT_ACCEPTED_RESULT"
                             for r in rows))
 
+    def test_standalone_artifact_namespace_is_explicit_and_verified(self):
+        tracked = set(subprocess.check_output(
+            ["git", "ls-files"], cwd=ROOT, text=True).splitlines())
+        self.assertEqual({p for p in tracked if p.startswith("artifacts/")},
+                         set(archive_paths(ROOT)))
+        self.assertIsNone(artifact_role("artifacts/raw.zip", ROOT))
+        self.assertIsNone(artifact_role("artifacts/catalog/arbitrary-01.jsonl", ROOT))
+        self.assertIsNone(artifact_role("artifacts/reports/report-bodies-99.jsonl", ROOT))
+        if archive_paths(ROOT):
+            import sys
+            subprocess.run([sys.executable, str(ROOT / "artifacts/verify.py")],
+                           cwd=ROOT, check=True, capture_output=True, text=True)
+
     def test_post_baseline_live_paths_have_reviewed_canonical_categories(self):
         """Cover later tracked paths without changing the 274-file frozen source ledger."""
         raw = subprocess.check_output(["git", "ls-files", "-z"], cwd=ROOT)
@@ -93,6 +107,8 @@ class CompleteHistoryClassificationTests(unittest.TestCase):
             if path in REVIEWED_FRAMEWORK_PATHS:
                 matches.append("EXPERIMENTAL_FRAMEWORK")
             if role := research_workflow_role(path):
+                matches.append(role)
+            if role := artifact_role(path, ROOT):
                 matches.append(role)
             if path in accepted_append and path.startswith("data/"):
                 matches.append("ACCEPTED_PRODUCTION_STATE")

@@ -1,0 +1,231 @@
+{
+  "schema_version": "1.0",
+  "scope": "Repository-origin-to-cutoff native and CI Actions artifact archive; public research records only",
+  "source_repository": "lostlight530/life-science-ecosystem-lab",
+  "pin_main": "ec252e9a95e1ecb743402b86efa87292dce95315",
+  "pin_tree": "c85ea3f3484a642de0209e847f7796f56dd7c72a",
+  "repository_created_utc": "2026-10-16T10:35:54Z",
+  "visible_run_first_created_utc": "2026-10-16T10:43:41Z",
+  "visible_run_last_created_utc": "2026-12-28T08:51:28Z",
+  "initial_census_observed_utc_approx": [
+    "2026-12-28T09:20:03Z",
+    "2026-12-28T09:21:00Z"
+  ],
+  "recheck_observed_utc_approx": [
+    "2026-12-28T09:48:00Z",
+    "2026-12-28T09:49:00Z"
+  ],
+  "capture_and_recovery_utc_approx": [
+    "2026-12-28T09:49:00Z",
+    "2026-12-28T10:00:30Z"
+  ],
+  "previous_frozen_visible_run_count": 1547,
+  "new_visible_run_count": 82,
+  "visible_run_count": 1629,
+  "visible_run_conclusions": {
+    "success": 1576,
+    "cancelled": 53
+  },
+  "initial_visible_artifact_count": 1047,
+  "first_recovery_pass": {
+    "verified_expanded": 1039,
+    "not_visible_at_recheck": 7,
+    "download_unavailable": 1
+  },
+  "followup_recovery": {
+    "artifact_id": 17976627881,
+    "verified_expanded": 1,
+    "initial_failure_cause": "UNKNOWN"
+  },
+  "not_visible_expiry_time_elapsed_count": 7,
+  "not_visible_original_upload_log_verified_count": 7,
+  "rechecked_visible_artifact_count": 1040,
+  "recheck_reported_total_count": 1041,
+  "recheck_count_discrepancy": "one fewer returned row than reported total; expiry or concurrent listing drift not resolved",
+  "artifact_recoveries": {
+    "NOT_VISIBLE_AT_RECHECK": 7,
+    "VERIFIED_EXPANDED": 1040
+  },
+  "member_occurrences": 19336,
+  "member_bytes": 85570233,
+  "expanded_nested_archives": 172,
+  "unique_nonarchive_payloads": 487,
+  "unique_nonarchive_payload_bytes": 6042100,
+  "distinct_member_sets": 511,
+  "public_exact_report_bodies": 276,
+  "public_exact_report_bytes": 1769999,
+  "reference_only_payloads": 211,
+  "historical_reference_only_artifact_ids": 28,
+  "body_candidate_rejections": 0,
+  "category_counts": {
+    "daily-continuity": 189,
+    "ci-diagnostics": 516,
+    "portable-packages": 172,
+    "asset-verification": 170
+  },
+  "raw_zip_publication": false,
+  "scientific_acceptance": "NOT_ASSESSED_BY_THIS_ARCHIVE",
+  "files": {
+    "catalog/run-history-01.jsonl": {
+      "sha256": "9534b1c1505977ee1aef92e98b7c33c73c2c8027df62bcf7c4b6200b0ac8c1b6",
+      "bytes": 139901,
+      "rows": 426
+    },
+    "catalog/run-history-02.jsonl": {
+      "sha256": "ad52155a60072478a9c128600e9d2fe45124d051e45f4fd8764d27a184a95aed",
+      "bytes": 139716,
+      "rows": 427
+    },
+    "catalog/run-history-03.jsonl": {
+      "sha256": "c631c099cfde329da43027bca8e730f244a84d41c8dd5e423b4726b96dc9be6e",
+      "bytes": 139862,
+      "rows": 427
+    },
+    "catalog/run-history-04.jsonl": {
+      "sha256": "08296b4ff179735f71e577452b60073a34ab91d9cc0864642dd8089c33bd8975",
+      "bytes": 115598,
+      "rows": 349
+    },
+    "catalog/asset-verification-01.jsonl": {
+      "sha256": "d63a3aef0f5f42fe6ce1867ade07e3e628f57e94b65629d399ceb3374cf6882f",
+      "bytes": 97939,
+      "rows": 170
+    },
+    "catalog/ci-diagnostics-01.jsonl": {
+      "sha256": "d899efe12678515c64a8c524a23ebd39b622de3da68e444dedeb0d5e327905b2",
+      "bytes": 139920,
+      "rows": 264
+    },
+    "catalog/ci-diagnostics-02.jsonl": {
+      "sha256": "ec7813f0849928148a12607e44d52bf172a38b8a7176c0208ded16e987b9aa94",
+      "bytes": 133560,
+      "rows": 252
+    },
+    "catalog/daily-continuity-01.jsonl": {
+      "sha256": "ac1fad1dfa2f6474ab668e34a1a69081da79260acb159550cf2d417b6f6471f0",
+      "bytes": 103792,
+      "rows": 189
+    },
+    "catalog/portable-packages-01.jsonl": {
+      "sha256": "05ff21ad4dc16227e21d2dc569208b50389775a631476636c9e57e1d168e1178",
+      "bytes": 93133,
+      "rows": 172
+    },
+    "catalog/historical-not-visible-01.jsonl": {
+      "sha256": "fc3cb40744b08b1f90e9ae0b6f9d3ad155220054ed4b42b1f872d116f6949628",
+      "bytes": 8059,
+      "rows": 28
+    },
+    "catalog/member-sets-01.jsonl": {
+      "sha256": "8d8eb07c4e45f4a5faa2f64c8eb8e258683f2107075f64dddfc10934445f71fa",
+      "bytes": 138600,
+      "rows": 95
+    },
+    "catalog/member-sets-02.jsonl": {
+      "sha256": "6d20417b0ee6106e37dd7ce53d2a51511d021dac75e8200a3f27a5f83a7b7855",
+      "bytes": 139352,
+      "rows": 111
+    },
+    "catalog/member-sets-03.jsonl": {
+      "sha256": "4963989e20ba2c2d627528566a9845c98787407e1d7152827d792124b534c735",
+      "bytes": 139861,
+      "rows": 81
+    },
+    "catalog/member-sets-04.jsonl": {
+      "sha256": "cd7f0077135b38373353374a2852aa55ec1f267c45df147af32feecf85fe449f",
+      "bytes": 131301,
+      "rows": 99
+    },
+    "catalog/member-sets-05.jsonl": {
+      "sha256": "0ec860d82c12026d3ed1c8734e2c92549ce9fd979044c853461a530e34f93c29",
+      "bytes": 132893,
+      "rows": 92
+    },
+    "catalog/member-sets-06.jsonl": {
+      "sha256": "b24caa3f8549aaed05e01aa7ee431d511947ebfabc37643133e406e61f6bc61f",
+      "bytes": 59611,
+      "rows": 33
+    },
+    "catalog/payload-identities-01.jsonl": {
+      "sha256": "f68a0fd083f42b10204b42d4dd671939c80461112106eed12664eb24f628cd3b",
+      "bytes": 79241,
+      "rows": 487
+    },
+    "reports/report-bodies-01.jsonl": {
+      "sha256": "e0078c3a0121ed2d1949d115985f127078bfe73e445491dc2f886b410f5903dc",
+      "bytes": 138039,
+      "rows": 25
+    },
+    "reports/report-bodies-02.jsonl": {
+      "sha256": "c2464f1d008289c9d01d20f7039078e2e1520bcaa1a46c5ddf1ab254ce98667c",
+      "bytes": 135795,
+      "rows": 17
+    },
+    "reports/report-bodies-03.jsonl": {
+      "sha256": "1e88d5a45a4abfb148739b6bdbe0c16dfc913293283fa724bb78c0a010c8de35",
+      "bytes": 139613,
+      "rows": 22
+    },
+    "reports/report-bodies-04.jsonl": {
+      "sha256": "8b9f48f4be5014f9f567a12ad70a5063667b2c841ea811188bcdbf54afcbc7f6",
+      "bytes": 137246,
+      "rows": 20
+    },
+    "reports/report-bodies-05.jsonl": {
+      "sha256": "5e2e1f9f1502c8583e6875300e9dcf29b5ac841766a2d0c4d1910345a9884c75",
+      "bytes": 127050,
+      "rows": 17
+    },
+    "reports/report-bodies-06.jsonl": {
+      "sha256": "76e5bb36957a126db28adf55003bd3d4c85e0467a1e3b1ca141455e08d393771",
+      "bytes": 138757,
+      "rows": 17
+    },
+    "reports/report-bodies-07.jsonl": {
+      "sha256": "f18c3d339e2f247e628aa95a361600e67920fd2325e47052c6fccba05f672c83",
+      "bytes": 134343,
+      "rows": 24
+    },
+    "reports/report-bodies-08.jsonl": {
+      "sha256": "b472519f28cefdd3f4befa4f36801da05e1e51c7f925136172b45fcdcffedbd9",
+      "bytes": 138592,
+      "rows": 17
+    },
+    "reports/report-bodies-09.jsonl": {
+      "sha256": "80194b282292a5da08f8f53e37a3a2e4baa40d2f069eeff42951b98633213edd",
+      "bytes": 132982,
+      "rows": 16
+    },
+    "reports/report-bodies-10.jsonl": {
+      "sha256": "8a535b2a40886306bb2bf1ebf6d75c2a273977cc1dffa55c6f78c22a5e402b4a",
+      "bytes": 135945,
+      "rows": 16
+    },
+    "reports/report-bodies-11.jsonl": {
+      "sha256": "6a1a7f81e10dc3fb07f2bc06eb4eb1ff4f2cb510978429eea942c65df4f47efa",
+      "bytes": 137897,
+      "rows": 18
+    },
+    "reports/report-bodies-12.jsonl": {
+      "sha256": "a934891eb430f73791aca554346726b6f3f7d04874a54b5396e44160638a2b4c",
+      "bytes": 137558,
+      "rows": 18
+    },
+    "reports/report-bodies-13.jsonl": {
+      "sha256": "77315286c5feb432b4658fbfe5f4cc1aabccf3bdad27b405cee184e7f78f2ce8",
+      "bytes": 131551,
+      "rows": 22
+    },
+    "reports/report-bodies-14.jsonl": {
+      "sha256": "56ff279cff1e4891d9c0be6da7dd581617cd4d5edc35ba806854ddabdff02bee",
+      "bytes": 136080,
+      "rows": 17
+    },
+    "reports/report-bodies-15.jsonl": {
+      "sha256": "06600df41c6fe065bfea277946eb56cb0481039ff0951e54d26c7c10306e16e6",
+      "bytes": 79358,
+      "rows": 10
+    }
+  },
+  "historical_failure_reference": "docs/provenance/2026-12-26-native-and-visible-run-census.json#historical_negative_ids_not_visible"
+}

@@ -19,7 +19,7 @@ PUBLIC_DOC_DIRS = (
     ".", ".github", ".github/knowledge", ".github/agent-handoff",
     "docs", "docs/lessons", "docs/provenance", "docs/taxonomy",
     "evidence", "bio_tool", "framework", "framework/docs",
-    "checks/institutional", "checks/project",
+    "checks/institutional", "checks/project", "artifacts", "artifact-research",
 )
 
 class RepositoryExperienceTests(unittest.TestCase):
