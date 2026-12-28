@@ -454,3 +454,28 @@ Scheduled [Continuity Run 52100110536](https://github.com/lostlight530/life-scie
 Artifact metadata ID `17971713315`, `accepted-knowledge-continuity`, 965 bytes, provider SHA-256 `3d50f0e7aaa687d3bae5c0222aac6ffe2ca84c0401ee75d14d7f8b1227a88db0`, not expired, binds the same Run/head; the Job log matches the uploaded size and ID. No ZIP bytes were collected or independently replayed in this observation. All 34 accepted `data/` Blob identities continue to match `f8f61178b101a7f667974762d736a4e0d2daff1e`. Daily and Continuity have visible successful native receipts for December 27; Knowledge and Bio QA remain `NOT_DUE` on Sunday. Do not infer exact queue delay, whole-day closure, registry acceptance or scientific validity; no substitute dispatch or production write.
 
 中文：27 日晚间读回本日真实 Continuity 回执，保留前次不可见截面；实际 Job、Step 与日志一致，原始 ZIP 未取得，不提升科学或生产接受状态
+
+## December 28 · native Daily, Knowledge and late Continuity receipts
+
+**Observation:** December 28, approximately 13:48–13:53 UTC (21:48–21:53 Asia/Shanghai), read-only on [main `6e8471c4aa25afb748eb9afe4a8ba0f63cd7f26f`](https://github.com/lostlight530/life-science-ecosystem-lab/commit/6e8471c4aa25afb748eb9afe4a8ba0f63cd7f26f), Tree `f82faf9d192c1820074035ab491c5834c742ec76`. The [December 28 Shanghai creation-window scheduled census](https://api.github.com/repos/lostlight530/life-science-ecosystem-lab/actions/runs?event=schedule&created=2026-12-27T16%3A00%3A00Z..2026-12-28T15%3A59%3A59Z&per_page=100) returned three visible completed Run identities, all attempt 1, with five successful Jobs and 56 successful listed Steps, plus one conditional Knowledge failure-diagnostics Step skipped. The observation remains a partial calendar day and does not establish schedule causes or dispatch latency. Bio QA is not scheduled for Monday.
+
+| Native schedule | Actual Run created (UTC / Shanghai) | Tested head | Latest-attempt Job IDs |
+|---|---|---|---|
+| [Daily 52260361949](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/52260361949) | 08:51:28Z / 16:51:28 | `ec252e9a95e1ecb743402b86efa87292dce95315` | [institutional 161612451708](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/52260361949/job/161612451708), [project 161612452235](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/52260361949/job/161612452235) |
+| [Knowledge 52288853245](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/52288853245) | 11:50:06Z / 19:50:06 | `ec252e9a95e1ecb743402b86efa87292dce95315` | [validate 161707098344](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/52288853245/job/161707098344), [apply 161707297788](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/52288853245/job/161707297788) |
+| [Continuity 52303707458](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/52303707458) | 13:21:11Z / 21:21:11 | `6e8471c4aa25afb748eb9afe4a8ba0f63cd7f26f` | [verify 161756650443](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/52303707458/job/161756650443) |
+
+The two Daily Jobs independently returned `PUBLIC_HTTP_READ_ONLY` institutional observation and `PROJECT_CUSTOM_DAILY_EXECUTION PASS`; the project log lists eleven named checks PASS. No institutional certification is inferred. Knowledge validation logged `KNOWLEDGE_QUALITY_PASS` and `DOCUMENTATION_PASS`, then its guarded apply recorded `NO_MEANINGFUL_DELTA`, `WRITE_BOUNDARY_OK: 0 paths` and the unchanged validated world line. This is a successful actual native lifecycle execution without additional accepted production state or a replacement dispatch. Continuity independently read the current Git-accepted graph (11 events, 17 entities, 26 relations) and logged `KNOWLEDGE_QUALITY_PASS`.
+
+All four visible Artifact IDs, byte counts and provider-reported SHA-256 digests agree with the corresponding actual Job upload logs; none reported expired at this readback. No newly downloaded ZIP bytes or independent artifact-body replay is asserted.
+
+| Artifact ID / name | Provider ZIP bytes | Provider SHA-256 (also in Job upload log) |
+|---|---:|---|
+| `18034368800` institutional-defaults | 909 | `c63d4516f6e841e1c5d02a471d7b5b0477433b1ad650ca74e4977b1d12b1ebaa` |
+| `18036050745` project-custom | 18155 | `d4794e6fa460e7b4c19ca55cce2c943a514d17df7dba599873d7610fc86e23b3` |
+| `18047301760` life-science-verified-knowledge | 37784 | `6f361ec548b18e9b872143597e007108e5fbfa7b13cae375b5672d5e13857063` |
+| `18054285557` accepted-knowledge-continuity | 965 | `19929aae9c694b21b5d8acb8e66e8cfb7d6ac12d7d68b4d2211ec205c49d7c35` |
+
+The current main's 34 `data/` Blob identities independently match the December 21 acceptance revision `f8f61178b101a7f667974762d736a4e0d2daff1e` (Tree `8c6ff84b7dea775810d69299f459677026cfd65c`) with zero differences, retaining receipt `gh-50784269823-1`. The archived December 28 artifact census at [its frozen cutoff](../artifacts/README.md) remains unchanged: the later Knowledge and Continuity Runs do not extend that archive retroactively. No registry mutation, new source admission, scientific result or full-day closure is implied.
+
+中文：28 日实际 Daily、Knowledge、Continuity 三次原生 schedule 均已取得 Run／Job／Step 与 Artifact 上传回执；Knowledge 实际无实质变化，写入边界零路径，当前正式数据三十四个 Blob 与历史接受基线逐一相同；晚到实测只登记本次真实回执，不覆盖已封存的产物归档，不推断完整自然日、调度原因或科学验收
