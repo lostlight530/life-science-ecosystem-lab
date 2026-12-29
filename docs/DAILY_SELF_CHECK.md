@@ -479,3 +479,24 @@ All four visible Artifact IDs, byte counts and provider-reported SHA-256 digests
 The current main's 34 `data/` Blob identities independently match the December 21 acceptance revision `f8f61178b101a7f667974762d736a4e0d2daff1e` (Tree `8c6ff84b7dea775810d69299f459677026cfd65c`) with zero differences, retaining receipt `gh-50784269823-1`. The archived December 28 artifact census at [its frozen cutoff](../artifacts/README.md) remains unchanged: the later Knowledge and Continuity Runs do not extend that archive retroactively. No registry mutation, new source admission, scientific result or full-day closure is implied.
 
 中文：28 日实际 Daily、Knowledge、Continuity 三次原生 schedule 均已取得 Run／Job／Step 与 Artifact 上传回执；Knowledge 实际无实质变化，写入边界零路径，当前正式数据三十四个 Blob 与历史接受基线逐一相同；晚到实测只登记本次真实回执，不覆盖已封存的产物归档，不推断完整自然日、调度原因或科学验收
+
+## December 29 · completed native Daily and Continuity receipts
+
+**Observation:** December 29 16:01–16:03 UTC (December 30 00:01–00:03 Asia/Shanghai), on [main `f7ff7c7ba017ccfdfa07f932c34922b969bcc4c8`](https://github.com/lostlight530/life-science-ecosystem-lab/commit/f7ff7c7ba017ccfdfa07f932c34922b969bcc4c8), Tree `8b3755c2bac843f3c443dfa9cb5a248b19a9d81e`. The [December 29 Shanghai creation-window scheduled census](https://api.github.com/repos/lostlight530/life-science-ecosystem-lab/actions/runs?event=schedule&created=2026-12-28T16%3A00%3A00Z..2026-12-29T15%3A59%3A59Z&per_page=100) returned two completed schedule Runs, both attempt 1, three successful Jobs and 25 successful listed Steps, no failed or skipped Step. This is a later readback of the December 29 window, not December 30 execution.
+
+| Native schedule | Actual Run created (UTC / Shanghai) | Tested head | Job identities |
+|---|---|---|---|
+| [Daily 52485090536](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/52485090536) | 08:49:36Z / 16:49:36 | `f7ff7c7ba017ccfdfa07f932c34922b969bcc4c8` | [project 162368968190](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/52485090536/job/162368968190), [institutional 162368968755](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/52485090536/job/162368968755) |
+| [Continuity 52523603548](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/52523603548) | 12:46:15Z / 20:46:15 | `f7ff7c7ba017ccfdfa07f932c34922b969bcc4c8` | [verify 162498943877](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/52523603548/job/162498943877) |
+
+The institutional Job returned `PUBLIC_HTTP_READ_ONLY`; the project Job returned `PROJECT_CUSTOM_DAILY_EXECUTION PASS` with eleven named checks PASS (manifest, regression, documentation, metadata, rocrate, publication boundary, accepted state, knowledge, graph, knowledge quality, ecosystem preflight). Continuity read 11 events, 17 entities and 26 relations with knowledge digest `005d9efce8ed47e9cf8c018fdb2ab754ab25db7c7cf312d34496614a0ac25208` and returned `KNOWLEDGE_QUALITY_PASS`. Native upload logs agree with all three provider Artifact records:
+
+| Artifact ID / name | Provider ZIP bytes | Provider SHA-256 (also in Job upload log) |
+|---|---:|---|
+| `18128777791` institutional-defaults | 910 | `4148487b8e915f77e390f02605f8d1cad8927908059099a6b594732cc9d3d2ba` |
+| `18129476293` project-custom | 18315 | `3bf3836c09b33f8cdeed1efa14e89aed2dcee230678c889429404f36f94241c9` |
+| `18145486539` accepted-knowledge-continuity | 965 | `40621390d4f983f21f3ecba9a43bd44b84756194a081f2061e00ade04b1b1910` |
+
+All three were reported unexpired. ZIP bodies were not downloaded or independently hashed. A separate comparison of the two nontruncated Git trees found all 34 accepted `data/` Blob identities unchanged from the December 21 accepted baseline `f8f61178b101a7f667974762d736a4e0d2daff1e`. December 30 Shanghai-window scheduled Run count was zero at this early observation; no substitute dispatch, source admission, production effect, or scientific certification follows.
+
+中文：12 月 29 日两项原生任务的实际 Run、Job、Step、日志与 Artifact 元数据分别核对，三十四个正式数据 Blob 与已接受基线一致；本次在 30 日凌晨回读昨日回执，不把昨日执行当作当天运行，不改原始归档、不宣称 ZIP 已复现或新增科学结论
