@@ -18,11 +18,11 @@
 
 该数据适合研究探测覆盖、网络不确定性与模式切换，不适合计算平台正常运行时间、机构服务可用率或账户授权。HTTP 状态也不直接验证科研软件身份
 
-## 六个端点上的真实观测机会 / Per-endpoint probe opportunity
+## 六个端点的归档探测位置 / Per-endpoint probe opportunity
 
-基于原始归档中 [15 份 report-bodies JSONL](../artifacts/reports/) 的 276 个可读结构化成员重新解析，仅纳入 86 个 `INSTITUTIONAL_PUBLIC_DEFAULTS_SELF_CHECK` 报告；按每项 `id` 与 `observation.result` 分组，29 份为 `PUBLIC_HTTP_READ_ONLY`，57 份为 `OFFLINE_CONTRACT_ONLY`，每个端点分别 29 次真实尝试与 57 次离线位置
+基于原始归档中 [15 份 report-bodies JSONL](../artifacts/reports/) 的 276 个可读结构化成员重新解析，仅纳入 86 个 `INSTITUTIONAL_PUBLIC_DEFAULTS_SELF_CHECK` 报告；按每项 `id` 与 `observation.result` 分组，29 份为 `PUBLIC_HTTP_READ_ONLY`，57 份为 `OFFLINE_CONTRACT_ONLY`，每个端点分别有 29 个报告记录的在线探测位置与 57 个离线未执行位置；本次重算读取归档报告，不单独复验历史网络请求执行回执
 
-| 端点 ID | 真实尝试 | HTTP 响应 | HTTP 重定向 | 网络结果不确定 | 离线未执行 |
+| 端点 ID | 归档在线探测 | HTTP 响应 | HTTP 重定向 | 网络结果不确定 | 离线未执行 |
 |---|---:|---:|---:|---:|---:|
 | ls-login | 29 | 0 | 26 | 3 | 57 |
 | workflowhub | 29 | 29 | 0 | 0 | 57 |
@@ -32,11 +32,11 @@
 | bio-tools | 29 | 29 | 0 | 0 | 57 |
 | 合计 | 174 | 134 | 26 | 14 | 342 |
 
-计算：真实尝试占已归档检查位置 `174/516 = 33.72%`；得到 HTTP 响应或重定向占真实尝试 `160/174 = 91.95%`，但占全部位置为 `160/516 = 31.01%`；网络结果不确定占真实尝试 `14/174 = 8.05%`；四个数值分别回答实际执行覆盖、尝试中的响应覆盖、全位置的响应覆盖以及尝试中的不确定性
+计算：归档在线探测位置占已归档检查位置 `174/516 = 33.72%`；得到 HTTP 响应或重定向占归档在线探测位置 `160/174 = 91.95%`，但占全部位置为 `160/516 = 31.01%`；网络结果不确定占归档在线探测位置 `14/174 = 8.05%`；四个数值分别回答报告记录的执行覆盖、在线位置响应覆盖、全位置响应覆盖以及在线位置的不确定性
 
-14 个不确定结果中 lifemonitor 占 10 个，ls-login 占 3 个，openebench 占 1 个；这仅定位已恢复报告中的不确定证据分布，不是三个机构的故障率排序，也不能从 29/29 的响应记录推导工作流注册、授权、服务 uptime 或科研使用；57 次离线位置不计入失败分母；原始 Run 可能包含其他检查及未保留的证据，约定的端点、取样时间及执行模式也会限制外推
+14 个不确定结果中 lifemonitor 占 10 个，ls-login 占 3 个，openebench 占 1 个；这仅定位已恢复报告中的不确定证据分布，不是三个端点的故障率排序，也不能从 29/29 的响应记录推导工作流注册、授权、服务 uptime 或科研使用；57 次离线位置不计入失败分母；原始 Run 可能包含其他检查及未保留的证据，约定的端点、取样时间及执行模式也会限制外推
 
-**English synthesis:** The retained archive permits a per-endpoint comparison under equal observed opportunities: each endpoint had 29 attempted probes and 57 offline-only positions. The 14 inconclusive observations concentrate in three endpoint IDs, with 10 for lifemonitor, three for ls-login, and one for openebench. This is an archive-bound evidence-availability pattern, not a continuous uptime measurement, causal network diagnosis, institutional accreditation, or proof that the remaining endpoints had healthy application services. Response coverage requires the attempted denominator; execution coverage requires all planned report slots. The counts are derived from existing report bodies and reconcile to [the fixed research index](research-index.json), not a new remote probe or extension of the historical cutoff.
+**English synthesis:** The retained archive permits a per-endpoint comparison under equal observed opportunities: each endpoint had 29 report-recorded online probe positions and 57 offline-only positions; this retrospective calculation does not independently rerun or verify past network requests. The 14 inconclusive observations concentrate in three endpoint IDs, with 10 for lifemonitor, three for ls-login, and one for openebench. This is an archive-bound evidence-availability pattern, not a continuous uptime measurement, causal network diagnosis, institutional accreditation, or proof that the remaining endpoints had healthy application services. Response coverage uses the archived online-probe denominator; recorded execution coverage uses all retained report positions. The counts are derived from existing report bodies and reconcile to [the fixed research index](research-index.json), not a new remote probe or extension of the historical cutoff.
 
 ## 二、项目执行与文件合同
 
