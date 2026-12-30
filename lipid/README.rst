@@ -110,7 +110,12 @@ directory, with the copied input and report in the same directory::
 The existing separate LS RSE Framework may inspect the resulting local byte
 identities and declared lineage under its already reviewed metabolomics
 domain (no changes to its general engine, schema or domain registry). The bundle
-producer replays and rejects an altered report; the framework checks the
+producer replays and compares the decoded report object and its sorted JSON
+serialization; it rejects changed report content, not semantically equivalent
+JSON formatting. The new bundle pins the actual supplied report bytes. The
+same fixed bundle then fails the Framework digest check if those bytes change,
+even if the decoded JSON is identical. Generating a new bundle for equivalent
+JSON formatting creates a new byte identity. The framework checks the
 resulting software contract, not whether scientific evidence establishes
 lipid identity. The general RSE assessment is optional; the lipid workflow uses the separately callable domain-contract command explicitly. No peer-package imports or external service calls are introduced.
 

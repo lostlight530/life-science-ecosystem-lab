@@ -97,12 +97,13 @@ Its `PASS` is only an engineering-contract verdict. Automation that requires a p
 Domain report contracts are separate commands within the same Framework. After producing the Tool reports in a caller-owned scratch location, run:
 
 ```sh
-ls-framework assess-protein --input .github/bio/test/example.fasta --report build/bio-fasta.json --require-pass
+ls-framework assess-protein --input .github/bio/test/example.fasta --report build/bio-fasta.json
+ls-framework assess-protein --input .github/bio/test/example.pdb --report build/bio-pdb.json --require-pass
 ls-bio lipid-audit --input bio_tool/fixtures/lipid/reference-examples.json > build/lipid-audit.json
 ls-framework assess-lipid --input bio_tool/fixtures/lipid/reference-examples.json --report build/lipid-audit.json --require-pass
 ```
 
-They assess report identity, domain invariants and uncertainty; no accepted-state or scientific truth follows. A reference FASTA with uncertain residues may yield INDETERMINATE.
+They assess report identity, domain invariants and uncertainty; no accepted-state or scientific truth follows. The checked-in example FASTA contains two uncertain residues; its Tool report is `WARN_UNCERTAIN_RESIDUES`, and its Framework result is `INDETERMINATE` (exit 0 without `--require-pass`, exit 2 with it). The checked-in example PDB produces a `PASS` Tool report and Framework `PASS`; these are bounded report-contract results, not biological acceptance.
 
 The repository pins text files to LF bytes because the fixture SHA-256 values are byte identities. The dedicated Framework workflow runs on Linux and Windows. If an older Windows checkout predates `.gitattributes`, create a fresh checkout before diagnosing digest mismatches
 

@@ -96,6 +96,8 @@ terminal adapter in Bio Tool. Framework domain assessment is separately
 executed and its result binds the exact report bytes; a Framework-only
 contract correction must not silently repin the unchanged Tool. The
 independent test validates the two domains' actual local execution,
-preserving wrong-method pin, tampered report, overclaimed domain and
-uncertainty states. The original Protein workflow still uses its pinned
+preserving wrong-method pin, post-bundle report-byte tampering, overclaimed
+domain and uncertainty states. The bundle producer compares decoded report
+content to replay; its new report asset digest binds the exact supplied
+bytes. This is distinct from checking a previously pinned bundle. The original Protein workflow still uses its pinned
 reference implementation and does not require the other two LS packages.
