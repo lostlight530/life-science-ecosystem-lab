@@ -51,10 +51,10 @@ historical version, not silently rewritten. The MIT code / CC BY 4.0 source
 fixture boundary follows the original data bytes into Bio Tool. The hierarchy is implemented through the category-owned modules, public CLI commands, package boundaries and independently exercised tests; it is not inferred from directory names.
 
 中文：总软件类别分别为 Tool、Framework、Workflows；各自拥有学科专用
-实现、测试和接口，Protein、Lipid 是横向独立领域，不能混淆领域与包身份。
+实现、测试和接口，Protein、Lipid 是横向独立领域，不能混淆领域与包身份；
 总框架规定怎样验证，学科规定什么结果满足领域合同；不增加新的独立发行包，
-不改变已有 Protein 外部登记、原生 Knowledge 的正式数据接受权限。
-新增领域可按此规范扩展，但核酸和糖类目前仍未实现。
+不改变已有 Protein 外部登记、原生 Knowledge 的正式数据接受权限
+新增领域可按此规范扩展，但核酸和糖类目前仍未实现
 
 ## Native lifecycle
 

@@ -2,7 +2,7 @@
 
 **Research software engineering for life sciences — three established assets, shared RSE and independently developed scientific domains**
 
-生命科学与开放科研软件工程实验室：科研方法固定，研究问题、领域算法及执行者可替换；以实际运行、来源、独立验证和人类审核为证据，不以绿色 CI 代替科学结论。
+生命科学与开放科研软件工程实验室：科研方法固定，研究问题、领域算法及执行者可替换；以实际运行、来源、独立验证和人类审核为证据，不以绿色 CI 代替科学结论
 
 LS is open-source research software, not an Agent runtime, biological inference service or clinical system. GitHub Actions is execution infrastructure; human and heterogeneous Agent collaborators are optional.
 
@@ -18,9 +18,9 @@ LS is open-source research software, not an Agent runtime, biological inference 
 | --- | --- | --- |
 | [Knowledge Workflow](.github/README.md) | `ls-knowledge`, native lifecycle and portable CWL | Source-cited knowledge, graph, memory and guarded accepted-state receipts |
 | [Evidence Tool](evidence/README.md) | `ls-evidence` | Evidence collection, validation, static inspection and reports |
-| [Bio Tool](bio_tool/README.md) | `ls-bio`, CWL adapters | Bounded protein FASTA/PDB quality calculations |
-| [Experimental RSE Framework](framework/README.md) | `ls-framework` | Local byte identity, declared method and lineage contracts |
-| [Experimental Research Workflows](workflows/README.rst) | `ls-research-workflow` | First independent protein file-quality pipeline using fixed reference code |
+| [Bio Tool](bio_tool/README.md) | `ls-bio`, Protein CWL adapters | Bounded Protein FASTA/PDB quality and current experimental Lipid FA/TG annotation calculations |
+| [Experimental RSE Framework](framework/README.md) | `ls-framework` | Local byte identity, declared method and lineage contracts; separate Protein and Lipid report-contract checks |
+| [Experimental Research Workflows](workflows/README.rst) | `ls-research-workflow` | Fixed-reference Protein file-quality pipeline and independent Lipid composition using the installed local peer CLIs |
 | [Experimental Lipid domain guide](lipid/README.rst) | `ls-bio lipid-audit/tui`, `ls-framework assess-lipid`, `ls-research-workflow lipid-annotation-quality` | Domain capabilities in the three existing software categories, not a separate package |
 
 The first three assets belong to the frozen v0.4.0 baseline. The original two experimental components remain separate distributions. The experimental Lipid domain is now implemented inside the established Tool and the two experimental software categories; no fourth distribution remains. Protein and Lipid are parallel domain systems under the shared LS RSE engineering methodology; no physical migration or external platform integration is required. Only guarded native Knowledge acceptance can persist `data/`. The root distribution packages the three established commands; native Knowledge imports shared Evidence helpers. Independently callable does not mean fully decoupled.
@@ -76,6 +76,8 @@ Use [Getting Started](docs/GETTING_STARTED.md) for complete runnable examples an
 | `workflows/` | Independent research workflow collection: Protein and Lipid |
 | `lipid/` | Domain guide and compatibility navigation only, not an installable package |
 | `data/` | Accepted inputs, graph, memory and receipts |
+| [`artifacts/`](artifacts/README.md) | Fixed historical Actions artifact identities and reviewed report-byte archive |
+| [`artifact-research/`](artifact-research/README.md) | Separate research synthesis over archived evidence, not duplicate source or accepted state |
 | `checks/` | Institutional reference and project-owned checks |
 | `docs/` | Professional guides, taxonomy, provenance and lessons |
 | `tests/` | Established regression and live governance |

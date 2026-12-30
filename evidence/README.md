@@ -46,8 +46,8 @@ The flat Python package and its published import/CLI identities are intentional.
 python -m pip install -e .
 ls-evidence discover --topic bioinformatics-workflow --output build/discovery.json
 ls-evidence audit-docs --root . --files evidence/profiles/docs.json --output build/docs-audit.json
-ls-evidence collect --sources evidence/profiles/sources.json --output build/records.json
-ls-evidence aggregate --input build/records.json --topics evidence/profiles/topics.json --output build/candidate.json
+ls-evidence collect --sources evidence/profiles/sources.json --output build/records.json --diagnostics-output build/source-diagnostics.json
+ls-evidence aggregate --input build/records.json --topics evidence/profiles/topics.json --diagnostics build/source-diagnostics.json --output build/candidate.json
 ls-evidence validate --bundle build/candidate.json
 ```
 
@@ -83,7 +83,7 @@ This checks local README/citation availability, RO-Crate main-entity links and b
 
 ## Degraded source observations
 
-The collector can emit optional-source diagnostics with `--diagnostics-output`; pass these to `aggregate --diagnostics`. A source-unavailable diagnostic remains machine-readable, and the candidate becomes `projection_eligible=false`: partial observations are not accepted into the durable corpus automatically.
+For live collection, preserve optional-source diagnostics with `--diagnostics-output` and pass that file to `aggregate --diagnostics`. The CLI sets `projection_eligible=false` when supplied diagnostics are nonempty; the native acceptance gate refuses an ineligible candidate. If the diagnostic file is omitted, aggregation defaults to `diagnostics=[]` and `projection_eligible=true`, even though the remaining records could be only a partial observation. A structurally valid candidate is not proof of complete source collection. The existing [degraded-source regression](../tests/test_degraded_source_and_state.py) verifies the supplied-diagnostic case; see the native read-only recipe in [Getting Started](../docs/GETTING_STARTED.md).
 
 ## Offline cross-version quality and interoperability checks
 
