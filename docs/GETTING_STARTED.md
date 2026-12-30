@@ -23,7 +23,7 @@ Inspect any local public research-software checkout without importing or running
 ls-evidence inspect --root . --output build/inspection.json --markdown build/inspection.md --sarif build/inspection.sarif
 ```
 
-The output files are local to your checkout, under ignored `build/`. For a different project, set `--root /path/to/other/repository`. The tool does **not** modify that target repository. A `WARN` report can still exit successfully; a `FAIL` report returns exit code 1. Neither constitutes scientific validity or full Bioschemas/RO-Crate conformance.
+The example deliberately writes caller-selected reports under this checkout's ignored `build/`. For a different project, set `--root /path/to/other/repository` and keep the report paths in an authorized scratch location. Inspection reads the target only; reporting writes the selected paths without checking whether they lie inside the target, so do not point them at tracked or governed files. A `WARN` report can still exit successfully; a `FAIL` report returns exit code 1. Neither constitutes scientific validity or full Bioschemas/RO-Crate conformance.
 
 Audit this project's documented local links:
 

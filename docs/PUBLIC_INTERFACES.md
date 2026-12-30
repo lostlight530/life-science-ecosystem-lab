@@ -54,7 +54,7 @@ The graph projection currently represents directly traceable `SOURCE_MATCH` link
 - Outputs: machine-readable JSON, human-readable Markdown and SARIF 2.1.0 findings
 - Validation boundary: structural static preflight of local references and metadata. External registration, scientific claims, execution reproducibility and full standard conformance remain explicitly unverified
 
-The Tool never writes into the inspected research repository. It only writes the caller-specified report paths. Its checks are useful for Life Science workflows and other research software, but eligibility for bio.tools is **not** claimed.
+The inspection reads the target without executing its code. The reporting step writes the caller-specified paths, which may be inside the inspected checkout; it does not enforce an output sandbox. Choose an authorized scratch directory or this repository's ignored `build/` directory, not tracked files or accepted `data/`. Its checks are useful for Life Science workflows and other research software, but eligibility for bio.tools is **not** claimed.
 
 ## Bio Tool — Protein and Lipid (`bio_tool/`)
 
