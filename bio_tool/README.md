@@ -42,6 +42,12 @@ are not experimental measurements or part of the registered Protein object.
 See [domain guide](../lipid/README.rst). The legacy FASTA/PDB commands and
 published object scope remain unchanged.
 
+### Lipid command results
+
+The [terminal adapter](lipid_cli.py) emits an audit JSON to standard output for `lipid-audit`; `lipid-tui` instead displays counts and rows and allows inspection of the same report by row number until `q` or end of input. The TUI is not a second calculation or a machine-readable report channel and does not mutate the report.
+
+Successful audit/review returns exit code 0 even if individual annotations are inconsistent, unsupported or unresolved. On an input or processing error caught by the adapter, it emits a JSON failure object with `status: FAIL`, an exception-class `error` and `scientific_acceptance: NOT_ASSESSED`, then returns 1. The [existing lipid tests](../tests/test_lipid_tool.py) separately check annotation classifications, read-only review and the fixed reference input identity. Use the independent Framework assessment for contract acceptance rather than assuming that a completed Tool invocation is a scientific pass.
+
 ### Domain calculation and contract separation
 
 The software distribution and original Protein registration remain distinct
