@@ -79,7 +79,7 @@ Inspect a local third-party research software project **without** scheduling the
 ls-evidence inspect --root /path/to/research-software --output build/report.json --markdown build/report.md --sarif build/report.sarif
 ```
 
-This checks local README/citation availability, RO-Crate main-entity links and basic Bioschemas JSON-LD identities when present. It records missing optional metadata as warnings and deliberately does **not** certify bio.tools eligibility, external registrations, scientific truth or workflow execution. It leaves the inspected project untouched. See [public interfaces](../docs/PUBLIC_INTERFACES.md).
+This checks local README/citation availability, RO-Crate main-entity links and basic Bioschemas JSON-LD identities when present. It records missing optional metadata as warnings and deliberately does **not** certify bio.tools eligibility, external registrations, scientific truth or workflow execution. The inspection itself is read-only; the reporting step writes caller-selected paths. To leave an inspected third-party project untouched, keep those paths outside its checkout. See [public interfaces](../docs/PUBLIC_INTERFACES.md).
 
 ## Degraded source observations
 
