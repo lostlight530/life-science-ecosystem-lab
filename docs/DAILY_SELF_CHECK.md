@@ -500,3 +500,25 @@ The institutional Job returned `PUBLIC_HTTP_READ_ONLY`; the project Job returned
 All three were reported unexpired. ZIP bodies were not downloaded or independently hashed. A separate comparison of the two nontruncated Git trees found all 34 accepted `data/` Blob identities unchanged from the December 21 accepted baseline `f8f61178b101a7f667974762d736a4e0d2daff1e`. December 30 Shanghai-window scheduled Run count was zero at this early observation; no substitute dispatch, source admission, production effect, or scientific certification follows.
 
 中文：12 月 29 日两项原生任务的实际 Run、Job、Step、日志与 Artifact 元数据分别核对，三十四个正式数据 Blob 与已接受基线一致；本次在 30 日凌晨回读昨日回执，不把昨日执行当作当天运行，不改原始归档、不宣称 ZIP 已复现或新增科学结论
+
+
+## December 30 · two native scheduled receipts retained on December 31
+
+**Observation:** 2026-12-30T16:25:33.965Z UTC (December 31 Asia/Shanghai), main [`f901e1ed1e7826fa9e746fd15ee37481e713d127`](https://github.com/lostlight530/life-science-ecosystem-lab/commit/f901e1ed1e7826fa9e746fd15ee37481e713d127), Tree `50e68acd974ceac2b1ccad4ae7d999bbf20f64a0`. These two actual scheduled Runs were found by commit-scoped provider queries on the two respective source heads, not a complete time-window census; the anonymous whole-window request did not return a usable response.
+
+| Native schedule | Tested head | Successful Jobs and listed Steps |
+|---|---|---|
+| [Daily 52713680015](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/52713680015) | `5963756a2dd8486b3f467eb5dbbad0758048ced8` | project 163141886115 and institutional 163141886376; 16 Steps |
+| [Continuity 52745209140](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/52745209140) | `f901e1ed1e7826fa9e746fd15ee37481e713d127` | verify 163248128274; nine Steps |
+
+The Daily logs on December 30 UTC record eleven checks `PASS 0` and `PROJECT_CUSTOM_DAILY_EXECUTION PASS` at 08:39:55Z; the institutional check returned `PUBLIC_HTTP_READ_ONLY` at 08:40:17Z. Continuity returned 11 events, 17 entities, 26 relations and knowledge digest `005d9efce8ed47e9cf8c018fdb2ab754ab25db7c7cf312d34496614a0ac25208`, followed by `KNOWLEDGE_QUALITY_PASS` at 11:58:45Z. These actual log times are not Run creation clocks or inferred scheduler delay.
+
+| Visible Artifact ID / name | Provider ZIP bytes | Provider SHA-256, matched in upload logs |
+|---|---:|---|
+| 18223994340 institutional-defaults | 936 | `f3edc3e631ed0147c1db3f0ba6886e3e9afc9e4e54514410b63008dfe9777f22` |
+| 18223794730 project-custom | 18389 | `1a7ebd5f180f00c85cfbd1bf0affa5dcdf1d12fda9d43ecd08f9f89a9824e093` |
+| 18238536378 accepted-knowledge-continuity | 965 | `90b937b31ca3d54273d23e4f29bc9e5ec9dd0a72a2a5d61bb3ed61bbf83ebf57` |
+
+All three metadata objects were reported unexpired; no ZIP was downloaded or independently rehashed. A Git tree comparison against the exact December 21 accepted commit `f8f61178b101a7f667974762d736a4e0d2daff1e` confirms all 34 accepted `data/` paths and blobs unchanged. December 31's nominal Daily 09:41 and Continuity 12:17 Shanghai have not arrived; Knowledge is Monday and Bio Tool Friday, so no substitute dispatch. December and W53 are still OPEN; no whole-month, annual, external scientific or production acceptance claim follows.
+
+中文：本次为 31 日凌晨回读 30 日两项真实原生执行，不把其当作 31 日运行；三十四个正式数据 Blob 不变，Artifact 元数据与日志一致而 ZIP 未独立复验，未到期任务不触发
