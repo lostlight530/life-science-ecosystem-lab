@@ -531,3 +531,14 @@ The [2026 continuation](../artifacts/2026/README.md) retains all observed Run an
 At the annual checkpoint, both December 31 nominal Shanghai Daily (09:41) and Continuity (12:17) triggers had elapsed, but the bounded provider query returned no December 31 scheduled Run identity. This is an open visibility observation, not a final execution failure or an invitation to dispatch a substitute. The 27 visible Run creations are not additional scheduled tasks. December and W53 remain open; further evidence belongs to its actual date. No native acceptance or scientific conclusion follows from the artifact archive.
 
 中文：原始日度记录和原先仅有元数据的回执保留，年度增量以实际下载字节补充；31日午间原生日程已到时，但尚无实际创建回执，不能提前结月、封年或重复触发
+
+
+### December 31 · later directly recovered native Daily receipt
+
+At the independently rechecked Shanghai December 31 cutoff (UTC 2026-12-31T08:37:31.501Z), GitHub returned one scheduled Run in the local-date window: [Daily 52932497449](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/52932497449), created at 08:35:43Z, completed success, on main [96cf96e63813ca72928f9f2f7add078d620c449a](https://github.com/lostlight530/life-science-ecosystem-lab/commit/96cf96e63813ca72928f9f2f7add078d620c449a), Tree `cee3cd9fb718e95e7c69004ab33243795c3949bd`. Both institutional (163878491842) and project (163878492291) Jobs and all 16 listed Steps succeeded. The provider creation time, not the nominal 09:41 Shanghai schedule, identifies this receipt.
+
+The two [source-bound ZIPs](../artifacts/2026/README.md) match the provider sizes, digests and CRCs: project-custom 18316556519 (18,467 bytes, `f963419a4dccc0854a4791f1e914dd34b7722b386c113f65ff65b146adb7a8d5`) and institutional-defaults 18314744783 (937 bytes, `a7b906b258f937d1037d263485cfed57239c3f731b0b331a33bf9b89194ad539`). The project execution report observed at 08:35:59Z records 11 selected checks with exit code zero, status PASS, zero blocking and advisory failures. The institutional PUBLIC_HTTP_READ_ONLY report observed at 08:36:08Z records one inconclusive network result (LS Login), two HTTP 503 observations (WorkflowHub and FAIRDOMHub), and three HTTP 206 observations (LifeMonitor, OpenEBench and bio.tools). Job completion is not availability, registration, account access or scientific acceptance.
+
+The Continuity 12:17 Shanghai nominal time had elapsed, but no distinct Continuity scheduled Run was visible in the bounded query. This is NOT_OBSERVED_AT_CUTOFF, not a confirmed failed or missed execution; no substitute dispatch. All 34 accepted `data/` paths and Git Blob identities match the December 21 accepted baseline. The visible December 31 pre-PR archive contains 37 Run IDs and 71 Artifact IDs, one scheduled Run, with original noon evidence retained.
+
+中文：31日傍晚回读真实 Daily 定时运行及工作清单，项目检查 11 项全部退出零，机构公开可读检查保留一个网络不确定、两个 503 和三个 206；独立 Continuity 仍仅为截止点未观察到，不重复触发，不改变生产数据、不用工程成功替代科学结论
