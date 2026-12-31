@@ -40,7 +40,7 @@ Authentication success, linked accounts, local metadata, or a passing unit test 
 
 ## Cross-component evidence and authority boundaries
 
-**Current-source scope (2026-12-05):** [Research Workflows](../workflows/README.rst) has its own pinned implementation and report lineage; its results are experimental, not native acceptance, external registry verification or independent scientific truth. Frozen earlier counts and evidence surfaces remain unchanged.
+**Initial workflow scope (2026-12-05):** [Research Workflows](../workflows/README.rst) has its own pinned implementation and report lineage; its results are experimental, not native acceptance, external registry verification or independent scientific truth. The current comparison below also covers the subsequently introduced [Lipid domain](../lipid/README.rst). Frozen earlier counts and evidence surfaces remain unchanged.
 
 An evidence identifier proves only the object and operation it names. Keep each independent product's evidence separate rather than converting a local success status into a cross-system certification.
 
@@ -48,9 +48,12 @@ An evidence identifier proves only the object and operation it names. Keep each 
 | --- | --- | --- |
 | Knowledge Workflow | Approved source/ref/path and content digest; candidate/snapshot identity; accepted Git commit, event and execution-specific receipt when persistence actually occurred | Scientific semantics of a matched passage, independent replication, or a new finding after `NO_MEANINGFUL_DELTA` |
 | Evidence Tool | Versioned inspection/validation inputs and structured finding/report; upstream Git identity where collected | Execution of third-party scientific code, external standards certification or biological validity |
-| Bio Tool | Input FASTA/PDB file bytes or fixed digest, parser invocation and bounded JSON composition/residue findings | Protein folding accuracy, input biological provenance, molecular geometry or clinical meaning |
-| Experimental Framework | Versioned bundle and oracle, locally available byte hashes, declared method/lineage contract and `PASS`/`FAIL`/`INDETERMINATE` report | Actual method execution, nonlocal bytes, scientific result acceptance or a release covered by the frozen `v0.4.0` DOI |
+| Bio Tool | Protein FASTA/PDB input bytes or fixed digest, parser invocation and bounded JSON composition/residue findings; Lipid input SHA-256, `lipid-identity-audit` method digest and annotation/count report | Protein folding accuracy, input biological provenance, experimentally identified lipid molecules, molecular geometry or clinical meaning |
+| Experimental Framework | Versioned bundle and oracle, locally available byte hashes, declared method/lineage contract and `PASS`/`FAIL`/`INDETERMINATE` report; domain-specific Protein/Lipid source and report binding | Actual method execution, nonlocal bytes, scientific result acceptance or a release covered by the frozen `v0.4.0` DOI |
+| Experimental Research Workflows | Protein: pinned input digest, verified reference sources, analysis digest and engineering assessment; Lipid: pinned input and Tool-method digests, workflow method identity, Framework domain contract binding the exact captured Tool stdout by SHA-256; the final workflow report includes the decoded audit and contract, with distinct execution and contract statuses | Independent scientific acceptance, current live Bio Tool identity for a pinned Protein reference, or native Knowledge persistence; Lipid `SUCCEEDED` may coexist with contract `FAIL` or `INDETERMINATE` |
 | External Agent or maintainer observation | Dated original source, declared execution surface, fixed revision or artifact where available, review/decision record | Automatically verified Agent identity, acceptance of a proposal, account privileges or scientific truth |
+
+For Lipid, `domain_contract.report_sha256` identifies the captured Bio Tool stdout bytes, not a reserialization of the workflow's embedded `audit` object. The workflow report alone is not a raw-byte archive of that stdout.
 
 For a cross-component research statement, reviewers should record which row produced each piece of evidence, the immutable revision or bytes actually checked, and the remaining gap between **observation**, **software validation**, **method suitability**, **independent scientific evaluation**, **human approval**, and **external registration**. These are different proof obligations, not a score to add together. The stable lifecycle is [DEFINE → PIN → QUALIFY → EXECUTE → EVALUATE → AUDIT → REVIEW → REPLAY](RESEARCH_METHODOLOGY.md). `PROPOSAL_ONLY`, `INDETERMINATE`, failures and negative findings must remain retrievable without being promoted to accepted `data/`.
 

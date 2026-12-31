@@ -47,10 +47,14 @@ execution attestation, protein structure prediction or biological validation.
 
 No native workflow, root distribution, accepted data, existing registry,
 historical evidence, or scheduled job is replaced or reconfigured. The separate
-GitHub Actions definition life-science-research-workflows.yml installs and tests
-only this package on Linux and Windows; its result is not the native aggregate
-verdict. The root production suite checks namespace hygiene, not experimental
-computational correctness. The reviewed path grammar in
+GitHub Actions definition life-science-research-workflows.yml defines two
+independent jobs, each with Linux/Python 3.11 and Windows/Python 3.12 matrix
+entries. The original independent-research-workflows job installs only this
+workflow package; the separate independent-lipid-domain job installs the
+existing root, Framework and Research Workflows distributions and tests their
+domain interfaces and offline composition. Neither result is part of the native
+aggregate verdict. The root production suite checks namespace hygiene, not
+experimental computational correctness. The reviewed path grammar in
 tests/reviewed_workflow_paths.py permits ordinary package modules, unit tests,
 component-local RST documentation and JSON schemas without per-file historic
 ledger edits. It rejects unclassified paths and non-regular Git entries. A
