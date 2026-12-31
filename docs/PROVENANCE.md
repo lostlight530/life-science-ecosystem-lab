@@ -426,3 +426,10 @@ manifest and three established root commands remain a local contract only.
 Exact-head hosted CI and remote readback are separate. Scientific identity
 and biological validity remain NOT_ASSESSED. This is a reproducible engineering false-acceptance
 correction, not a revision of earlier actual execution records.
+
+
+## 2026 year-end archive reconciliation · partial December 31
+
+The [annual artifact continuation](../artifacts/2026/README.md) joins the frozen December 28 archive to the newly observed provider identities without rewriting the original archive manifest or the independent research synthesis. The [machine calendar](../artifacts/2026/calendar.json) groups actual creation times by year, month and day in both UTC and Asia/Shanghai; the [continuation manifest](../artifacts/2026/manifest.json) records source pin, recovery and file identities. Run, Artifact, member occurrence and unique content counts remain separate. The 2027 entry is a navigation boundary, not a new execution or accepted data record.
+
+中文：原始归档、科研数据和研究综合不迁移；按真实创建时间和实际恢复证据汇总年月日，跨年分开记录，晚到的2026证据继续归属2026

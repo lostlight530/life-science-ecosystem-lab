@@ -6,6 +6,9 @@ A standalone historical evidence collection, separate from production `data/`, t
 
 ## Navigation
 
+- [2026 year-end continuation and calendar](2026/README.md): frozen December 28 evidence plus independently captured increments through the stated partial-day cutoff
+- [2027 continuation entry](2027/README.md): future dated records, no pre-created execution evidence
+
 - [Manifest](manifest.json): source commit and tree, coverage, recovery status and exact file identities
 - `catalog/run-history-*.jsonl`: visible parent Run identities, all events and conclusions
 - `catalog/daily-continuity-*.jsonl`: institutional, project and continuity evidence

@@ -1,0 +1,84 @@
+{
+  "schema_version": "1.0",
+  "year": 2026,
+  "state": "PARTIAL_YEAR_END_CHECKPOINT",
+  "source_repository": "lostlight530/life-science-ecosystem-lab",
+  "source_main": "e33ea599b0081aa58eef6fa1c70c57919f6e8919",
+  "frozen_baseline_manifest_sha256": "4d2e292933aa727386c2a232211991fb1e28a800dddd1b12781e47c1d993b43f",
+  "baseline_last_run_created_utc": "2026-12-28T08:51:28Z",
+  "latest_run_created_utc": "2026-12-31T05:04:28Z",
+  "run_census_observation_window_utc": [
+    "2026-12-31T05:08:55Z",
+    "2026-12-31T05:09:20Z"
+  ],
+  "artifact_metadata_and_recovery_cutoff_utc": "2026-12-31T05:12:48.381652+00:00",
+  "baseline_run_count": 1629,
+  "additional_runs": 86,
+  "cumulative_visible_run_identities": 1715,
+  "cumulative_run_conclusions": {
+    "success": 1661,
+    "cancelled": 54
+  },
+  "baseline_artifact_count": 1047,
+  "additional_artifacts": 178,
+  "cumulative_artifact_identities": 1225,
+  "additional_recovery_states": {
+    "VERIFIED_EXPANDED": 178
+  },
+  "additional_member_occurrences": 3178,
+  "additional_member_bytes": 16222253,
+  "additional_nested_archives": 27,
+  "additional_distinct_member_sets": 70,
+  "additional_unique_payloads": 44,
+  "additional_unique_payload_bytes": 670267,
+  "additional_public_exact_report_bodies": 30,
+  "publication_boundary": "New ZIP bytes independently verified by size, SHA-256 and CRC; only identities and member relationships plus exact UTF-8 bodies of three previously reviewed repository-owned report kinds are retained. Thirty new report bodies match prior nested key vocabulary and pass a bounded secret-pattern scan; fourteen other new payloads are reference-only. No raw ZIPs, raw logs, copied upstream source, or unreviewed payload bodies.",
+  "scope_boundary": "Bounded recent query inclusive of prior last run creation; initial archive + observed delta, not claim all ever-created historical identities or unseen late arrivals. December 31 and year remain partial at the retrieval cutoff.",
+  "files": {
+    "runs-01.jsonl": {
+      "bytes": 28301,
+      "sha256": "49f76e4dfc64042f04878247ca43b07eab335a309a49a7be4013f4084b4c6713",
+      "rows": 86
+    },
+    "artifacts-01.jsonl": {
+      "bytes": 95648,
+      "sha256": "0f42ceac8c5b3a6a0544b732365dbd521625f798a26499017227c5495168dbbb",
+      "rows": 178
+    },
+    "member-sets-01.jsonl": {
+      "bytes": 118789,
+      "sha256": "29c255652a2f858123b56227b9d10159c6b4c7c9a4349a13f2c662fdf08fb01d",
+      "rows": 55
+    },
+    "member-sets-02.jsonl": {
+      "bytes": 27412,
+      "sha256": "1840af11f415846f5761bcf9b705d720594e594d93bd71600657981e081a4a64",
+      "rows": 15
+    },
+    "payload-identities-01.jsonl": {
+      "bytes": 6998,
+      "sha256": "7e7dd15b88d8da9b63276b02e7325dfebba12adad6187aa063e02321732d107e",
+      "rows": 44
+    },
+    "calendar.json": {
+      "bytes": 31568,
+      "sha256": "24a24cd912c21a30f3cd99c84004cf169c21c24b1710698b56715841ecc99010"
+    },
+    "report-bodies-01.jsonl": {
+      "bytes": 115456,
+      "sha256": "d20d657d991c4e4d0c3bdf96757009cc43c7643ddbed05d0f74da9afacd11b0c",
+      "rows": 18
+    },
+    "report-bodies-02.jsonl": {
+      "bytes": 104979,
+      "sha256": "12f279605eb52db557c468f74f33a9969d8a529522bcb2458ffb2068d74dcda2",
+      "rows": 9
+    },
+    "report-bodies-03.jsonl": {
+      "bytes": 42115,
+      "sha256": "7b7e28b372b99bf426645e033b4acd74949a5e94f8530702e073b3f3e05dfb6b",
+      "rows": 3
+    }
+  },
+  "additional_public_exact_report_bytes": 235350
+}
