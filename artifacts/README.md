@@ -7,7 +7,7 @@ A standalone historical evidence collection, separate from production `data/`, t
 ## Navigation
 
 - [2026 year-end continuation and calendar](2026/README.md): frozen December 28 evidence plus independently captured increments through the stated partial-day cutoff
-- [2027 continuation entry](2027/README.md): future dated records, no pre-created execution evidence
+- [2027 continuation entry](2027/README.md): active annual entry for actual dated records, no pre-created execution evidence
 
 - [Manifest](manifest.json): source commit and tree, coverage, recovery status and exact file identities
 - `catalog/run-history-*.jsonl`: visible parent Run identities, all events and conclusions
@@ -28,4 +28,4 @@ The collection covers the initial enumerated visible artifact population, not ev
 
 原始科研材料、生产接受、调度合同与历史纠正记录不变；公开层只保留经筛选的结构化结果和全部实际可核验内容身份，不公开原始日志、重复科研软件源码或上游文本
 
-`python artifacts/verify.py` validates the archive offline using only the Python standard library; it does not execute historical artifacts or certify scientific conclusions.
+`python artifacts/verify.py` validates the frozen archive and annual continuations offline using only the Python standard library; the 2027 navigation-only state is valid until a reviewed manifest and annual verifier are supplied together; it does not execute historical artifacts or certify scientific conclusions.
