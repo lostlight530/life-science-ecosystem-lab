@@ -10,10 +10,10 @@
 
 | English source section / 原文章节 | 中文专业定位 / Chinese subject map |
 | --- | --- |
-| Current external RO-Crate release versus reviewed project pins | 该软件研究对象的实现机制与限制 |
-| Local readiness and external acceptance | 该软件研究对象的实现机制与限制 |
-| Portable CWL package | 该软件研究对象的实现机制与限制 |
-| Third independently callable Bio Tool | 该软件研究对象的实现机制与限制 |
+| Current external RO-Crate release versus reviewed project pins | 当前外部 RO-Crate 版本与项目已审查固定版本 |
+| Local readiness and external acceptance | 本地准备状态与外部平台接受的区分 |
+| Portable CWL package | 便携 CWL 工作流包 |
+| Third independently callable Bio Tool | 第三个独立可调用资产 Bio Tool |
 
 **三项正式资产与两项独立实验组件的权责分界 / Three established assets and two experimental components:** 原生 Knowledge Workflow 是唯一受门禁约束的 `data/` 接受路径；Evidence Tool、Bio Tool、实验性 Framework、Research Workflows 和 Agent 提案均不继承生产写入授权 / Only guarded native Knowledge acceptance may persist governed `data/`; neither peer assets, experimental components nor Agent proposals inherit that authority.
 

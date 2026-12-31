@@ -10,10 +10,10 @@
 
 | English source section / 原文章节 | 中文专业定位 / Chinese subject map |
 | --- | --- |
-| Addendum · subsequent 2026-10-30 observation, separate from the original pinned cutoff | 该软件研究对象的实现机制与限制 |
-| Decision rights and four incompatible truth levels | 该软件研究对象的实现机制与限制 |
-| Addendum · 2026-10-31 causal attribution, owner retention and predecessor evidence | 该软件研究对象的实现机制与限制 |
-| Addendum · 2026-10-31 independent root-to-current full-population replay | 该软件研究对象的实现机制与限制 |
+| Addendum · subsequent 2026-10-30 observation, separate from the original pinned cutoff | 10 月 30 日补记与原固定观察截点的区分 |
+| Decision rights and four incompatible truth levels | 决策权限与四类不可互相替代的证据层 |
+| Addendum · 2026-10-31 causal attribution, owner retention and predecessor evidence | 10 月 31 日因果归因、所有者留存与前身证据补记 |
+| Addendum · 2026-10-31 independent root-to-current full-population replay | 10 月 31 日从 Git 根提交到当前版本的全量独立回放补记 |
 
 **三项正式资产与两项独立实验组件的权责分界 / Three established assets and two experimental components:** 原生 Knowledge Workflow 是唯一受门禁约束的 `data/` 接受路径；Evidence Tool、Bio Tool、实验性 Framework、Research Workflows 和 Agent 提案均不继承生产写入授权 / Only guarded native Knowledge acceptance may persist governed `data/`; neither peer assets, experimental components nor Agent proposals inherit that authority.
 

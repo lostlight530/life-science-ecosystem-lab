@@ -10,13 +10,13 @@
 
 | English source section / 原文章节 | 中文专业定位 / Chinese subject map |
 | --- | --- |
-| 1 — Freeze the unit of analysis | 该软件研究对象的实现机制与限制 |
-| 2 — Seven evidence surfaces that cannot substitute for each other | 该软件研究对象的实现机制与限制 |
-| 3 — Read-only local replay | 该软件研究对象的实现机制与限制 |
-| 4 — Negative, missing and change controls | 该软件研究对象的实现机制与限制 |
-| 5 — An experiment on method transfer that may fail | 该软件研究对象的实现机制与限制 |
-| 6 — Claim-specific review record | 该软件研究对象的实现机制与限制 |
-| 7 — Where to independently verify changing facts | 该软件研究对象的实现机制与限制 |
+| 1 — Freeze the unit of analysis | 冻结研究分析单元与版本 |
+| 2 — Seven evidence surfaces that cannot substitute for each other | 七类不可相互替代的证据表面 |
+| 3 — Read-only local replay | 本地只读回放步骤 |
+| 4 — Negative, missing and change controls | 负例、缺失证据和变化对照 |
+| 5 — An experiment on method transfer that may fail | 可能失败的跨任务方法迁移实验 |
+| 6 — Claim-specific review record | 针对具体主张的审查记录 |
+| 7 — Where to independently verify changing facts | 动态外部事实的独立验证入口 |
 
 **三项正式资产与两项独立实验组件的权责分界 / Three established assets and two experimental components:** 原生 Knowledge Workflow 是唯一受门禁约束的 `data/` 接受路径；Evidence Tool、Bio Tool、实验性 Framework、Research Workflows 和 Agent 提案均不继承生产写入授权 / Only guarded native Knowledge acceptance may persist governed `data/`; neither peer assets, experimental components nor Agent proposals inherit that authority.
 
