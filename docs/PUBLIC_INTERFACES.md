@@ -10,13 +10,13 @@
 
 | English source section / 原文章节 | 中文专业定位 / Chinese subject map |
 | --- | --- |
-| Knowledge Workflow (`.github/`) | 该软件研究对象的实现机制与限制 |
-| Research Software Evidence Tool (`evidence/`) | 该软件研究对象的实现机制与限制 |
-| Bio Tool — Protein and Lipid (`bio_tool/`) | 该软件研究对象的实现机制与限制 |
-| Experimental Cross-Domain Software Framework (`framework/`) | 该软件研究对象的实现机制与限制 |
+| Knowledge Workflow (`.github/`) | 原生知识工作流的公开执行入口 |
+| Research Software Evidence Tool (`evidence/`) | 独立科研软件证据工具接口 |
+| Bio Tool — Protein and Lipid (`bio_tool/`) | Protein 与 Lipid 生物数据处理接口 |
+| Experimental Cross-Domain Software Framework (`framework/`) | 独立实验性跨领域软件框架接口 |
 | Experimental Scientific Research Workflows (`workflows/`) | 独立科研计算流程、固定参考实现与输出边界 |
-| Composition | 该软件研究对象的实现机制与限制 |
-| Common methodological contract across research examples | 该软件研究对象的实现机制与限制 |
+| Composition | 组件组合与调用责任 |
+| Common methodological contract across research examples | 跨研究实例的共同方法合同 |
 
 **三项正式资产与两项独立实验组件的权责分界 / Three established assets and two experimental components:** 原生 Knowledge Workflow 是唯一受门禁约束的 `data/` 接受路径；Evidence Tool、Bio Tool、实验性 Framework、Research Workflows 和 Agent 提案均不继承生产写入授权 / Only guarded native Knowledge acceptance may persist governed `data/`; neither peer assets, experimental components nor Agent proposals inherit that authority.
 

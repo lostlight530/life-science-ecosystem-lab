@@ -10,14 +10,14 @@
 
 | English source section / 原文章节 | 中文专业定位 / Chinese subject map |
 | --- | --- |
-| Three deliberately separate clocks | 该软件研究对象的实现机制与限制 |
-| Pull-request gate participation | 该软件研究对象的实现机制与限制 |
-| Optional handoff lifecycle | 该软件研究对象的实现机制与限制 |
-| Files and minimum executable interface | 该软件研究对象的实现机制与限制 |
-| Cache and durable-state hygiene | 该软件研究对象的实现机制与限制 |
-| Evidence limitations | 该软件研究对象的实现机制与限制 |
-| Independent reviewer base check | 该软件研究对象的实现机制与限制 |
-| Heterogeneous multi-Agent research submissions | 该软件研究对象的实现机制与限制 |
+| Three deliberately separate clocks | 原生维护、工具验证与外部代理的独立执行时钟 |
+| Pull-request gate participation | 外部代理参与 PR 门禁的权限与验证条件 |
+| Optional handoff lifecycle | 可选研究交接及提案生命周期 |
+| Files and minimum executable interface | 文件入口与最小可执行接口 |
+| Cache and durable-state hygiene | 缓存隔离与持久科研状态维护 |
+| Evidence limitations | 证据强度与外部研究结论限制 |
+| Independent reviewer base check | 独立审查者对基准版本的核验 |
+| Heterogeneous multi-Agent research submissions | 异构多代理研究提案与身份区分 |
 
 **三项正式资产与两项独立实验组件的权责分界 / Three established assets and two experimental components:** 原生 Knowledge Workflow 是唯一受门禁约束的 `data/` 接受路径；Evidence Tool、Bio Tool、实验性 Framework、Research Workflows 和 Agent 提案均不继承生产写入授权 / Only guarded native Knowledge acceptance may persist governed `data/`; neither peer assets, experimental components nor Agent proposals inherit that authority.
 

@@ -11,13 +11,13 @@
 | English source section / 原文章节 | 中文专业定位 / Chinese subject map |
 | --- | --- |
 | Seven independent evidence surfaces | 七类相互独立的证据 |
-| Required pull-request verdict | 该软件研究对象的实现机制与限制 |
-| Framework evidence levels and strict abstention | 该软件研究对象的实现机制与限制 |
-| Tool report decisions | 该软件研究对象的实现机制与限制 |
-| Graph claims and reproducibility | 该软件研究对象的实现机制与限制 |
-| Native workflow reading guide | 该软件研究对象的实现机制与限制 |
-| Cross-version knowledge review | 该软件研究对象的实现机制与限制 |
-| Research claim decisions are not executable verdicts | 该软件研究对象的实现机制与限制 |
+| Required pull-request verdict | PR 必要检查的合并前验证裁决 |
+| Framework evidence levels and strict abstention | 框架证据等级与严格弃权规则 |
+| Tool report decisions | 工具报告中的判断及适用边界 |
+| Graph claims and reproducibility | 知识图谱主张与可复现性 |
+| Native workflow reading guide | 原生工作流结果阅读指南 |
+| Cross-version knowledge review | 跨版本知识状态审查 |
+| Research claim decisions are not executable verdicts | 研究主张审查决定与可执行裁决的区分 |
 
 **三项正式资产与两项独立实验组件的权责分界 / Three established assets and two experimental components:** 原生 Knowledge Workflow 是唯一受门禁约束的 `data/` 接受路径；Evidence Tool、Bio Tool、实验性 Framework、Research Workflows 和 Agent 提案均不继承生产写入授权 / Only guarded native Knowledge acceptance may persist governed `data/`; neither peer assets, experimental components nor Agent proposals inherit that authority.
 

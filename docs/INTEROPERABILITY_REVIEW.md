@@ -10,13 +10,13 @@
 
 | English source section / 原文章节 | 中文专业定位 / Chinese subject map |
 | --- | --- |
-| 1 — Separate the standards before discussing upgrades | 该软件研究对象的实现机制与限制 |
-| 2 — Non-cosmetic JSON-LD migration question | 该软件研究对象的实现机制与限制 |
-| 3 — Six independent institutional interfaces | 该软件研究对象的实现机制与限制 |
-| 4 — Reconcile independently owned software records | 该软件研究对象的实现机制与限制 |
-| 5 — Source-to-downstream metadata discrepancy review | 该软件研究对象的实现机制与限制 |
-| 6 — Acceptance is a chain of separate decisions | 该软件研究对象的实现机制与限制 |
-| 7 — Operational boundary and references | 该软件研究对象的实现机制与限制 |
+| 1 — Separate the standards before discussing upgrades | 升级前区分不同标准及其适用范围 |
+| 2 — Non-cosmetic JSON-LD migration question | JSON-LD 语义迁移而非表面格式替换 |
+| 3 — Six independent institutional interfaces | 六个相互独立的科研机构服务接口 |
+| 4 — Reconcile independently owned software records | 各独立软件记录之间的身份核对 |
+| 5 — Source-to-downstream metadata discrepancy review | 从原始来源到下游聚合的元数据差异审查 |
+| 6 — Acceptance is a chain of separate decisions | 各层独立接受决定的链路 |
+| 7 — Operational boundary and references | 操作边界与参考入口 |
 
 **三项正式资产与两项独立实验组件的权责分界 / Three established assets and two experimental components:** 原生 Knowledge Workflow 是唯一受门禁约束的 `data/` 接受路径；Evidence Tool、Bio Tool、实验性 Framework、Research Workflows 和 Agent 提案均不继承生产写入授权 / Only guarded native Knowledge acceptance may persist governed `data/`; neither peer assets, experimental components nor Agent proposals inherit that authority.
 

@@ -10,10 +10,10 @@
 
 | English source section / 原文章节 | 中文专业定位 / Chinese subject map |
 | --- | --- |
-| Context | 该软件研究对象的实现机制与限制 |
-| Implemented architecture decision | 该软件研究对象的实现机制与限制 |
-| Explicit engineering invariants | 该软件研究对象的实现机制与限制 |
-| Research method and assessment | 该软件研究对象的实现机制与限制 |
+| Context | 框架独立化的背景与约束 |
+| Implemented architecture decision | 已落实的独立框架架构决策 |
+| Explicit engineering invariants | 显式工程不变量与责任边界 |
+| Research method and assessment | 研究方法与工程评估 |
 | Standards relationship | 标准对照与符合性限制 |
 
 **四资产分界 / Four-asset boundary:** 原生 Knowledge Workflow 是唯一受门禁约束的 `data/` 接受路径，Evidence CLI、Bio CLI 和独立 Framework 不会因为组合调用而继承写入授权 / Only the guarded native lifecycle owns accepted knowledge writes, no peer asset or Agent proposal inherits that authority
