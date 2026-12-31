@@ -2,1472 +2,1472 @@
   "Asia/Shanghai": {
     "days": {
       "2026-10-16": {
-        "artifacts": 0,
+        "runs": 2,
         "conclusions": {
           "success": 2
         },
-        "recovered_artifacts": 0,
-        "runs": 2,
-        "scheduled": 0
+        "scheduled": 0,
+        "artifacts": 0,
+        "recovered_artifacts": 0
       },
       "2026-10-17": {
-        "artifacts": 0,
-        "conclusions": {
-          "cancelled": 32,
-          "success": 286
-        },
-        "recovered_artifacts": 0,
         "runs": 318,
-        "scheduled": 1
+        "conclusions": {
+          "success": 286,
+          "cancelled": 32
+        },
+        "scheduled": 1,
+        "artifacts": 0,
+        "recovered_artifacts": 0
       },
       "2026-10-18": {
-        "artifacts": 0,
+        "runs": 23,
         "conclusions": {
           "success": 23
         },
-        "recovered_artifacts": 0,
-        "runs": 23,
-        "scheduled": 2
+        "scheduled": 2,
+        "artifacts": 0,
+        "recovered_artifacts": 0
       },
       "2026-10-19": {
-        "artifacts": 0,
-        "conclusions": {
-          "cancelled": 8,
-          "success": 38
-        },
-        "recovered_artifacts": 0,
         "runs": 46,
-        "scheduled": 3
+        "conclusions": {
+          "success": 38,
+          "cancelled": 8
+        },
+        "scheduled": 3,
+        "artifacts": 0,
+        "recovered_artifacts": 0
       },
       "2026-10-20": {
-        "artifacts": 0,
+        "runs": 13,
         "conclusions": {
           "success": 13
         },
-        "recovered_artifacts": 0,
-        "runs": 13,
-        "scheduled": 2
+        "scheduled": 2,
+        "artifacts": 0,
+        "recovered_artifacts": 0
       },
       "2026-10-21": {
-        "artifacts": 0,
+        "runs": 2,
         "conclusions": {
           "success": 2
         },
-        "recovered_artifacts": 0,
-        "runs": 2,
-        "scheduled": 2
+        "scheduled": 2,
+        "artifacts": 0,
+        "recovered_artifacts": 0
       },
       "2026-10-22": {
-        "artifacts": 0,
+        "runs": 2,
         "conclusions": {
           "success": 2
         },
-        "recovered_artifacts": 0,
-        "runs": 2,
-        "scheduled": 2
+        "scheduled": 2,
+        "artifacts": 0,
+        "recovered_artifacts": 0
       },
       "2026-10-23": {
-        "artifacts": 0,
+        "runs": 3,
         "conclusions": {
           "success": 3
         },
-        "recovered_artifacts": 0,
-        "runs": 3,
-        "scheduled": 3
+        "scheduled": 3,
+        "artifacts": 0,
+        "recovered_artifacts": 0
       },
       "2026-10-24": {
-        "artifacts": 0,
+        "runs": 2,
         "conclusions": {
           "success": 2
         },
-        "recovered_artifacts": 0,
-        "runs": 2,
-        "scheduled": 2
+        "scheduled": 2,
+        "artifacts": 0,
+        "recovered_artifacts": 0
       },
       "2026-10-25": {
-        "artifacts": 0,
+        "runs": 22,
         "conclusions": {
           "success": 22
         },
-        "recovered_artifacts": 0,
-        "runs": 22,
-        "scheduled": 2
+        "scheduled": 2,
+        "artifacts": 0,
+        "recovered_artifacts": 0
       },
       "2026-10-26": {
-        "artifacts": 0,
+        "runs": 3,
         "conclusions": {
           "success": 3
         },
-        "recovered_artifacts": 0,
-        "runs": 3,
-        "scheduled": 3
+        "scheduled": 3,
+        "artifacts": 0,
+        "recovered_artifacts": 0
       },
       "2026-10-27": {
-        "artifacts": 0,
+        "runs": 32,
         "conclusions": {
           "success": 32
         },
-        "recovered_artifacts": 0,
-        "runs": 32,
-        "scheduled": 2
+        "scheduled": 2,
+        "artifacts": 0,
+        "recovered_artifacts": 0
       },
       "2026-10-28": {
-        "artifacts": 0,
+        "runs": 2,
         "conclusions": {
           "success": 2
         },
-        "recovered_artifacts": 0,
-        "runs": 2,
-        "scheduled": 2
+        "scheduled": 2,
+        "artifacts": 0,
+        "recovered_artifacts": 0
       },
       "2026-10-29": {
-        "artifacts": 0,
+        "runs": 33,
         "conclusions": {
           "success": 33
         },
-        "recovered_artifacts": 0,
-        "runs": 33,
-        "scheduled": 2
+        "scheduled": 2,
+        "artifacts": 0,
+        "recovered_artifacts": 0
       },
       "2026-10-30": {
-        "artifacts": 0,
-        "conclusions": {
-          "cancelled": 1,
-          "success": 76
-        },
-        "recovered_artifacts": 0,
         "runs": 77,
-        "scheduled": 3
+        "conclusions": {
+          "success": 76,
+          "cancelled": 1
+        },
+        "scheduled": 3,
+        "artifacts": 0,
+        "recovered_artifacts": 0
       },
       "2026-10-31": {
-        "artifacts": 0,
+        "runs": 46,
         "conclusions": {
           "success": 46
         },
-        "recovered_artifacts": 0,
-        "runs": 46,
-        "scheduled": 2
+        "scheduled": 2,
+        "artifacts": 0,
+        "recovered_artifacts": 0
       },
       "2026-11-01": {
-        "artifacts": 0,
+        "runs": 14,
         "conclusions": {
           "success": 14
         },
-        "recovered_artifacts": 0,
-        "runs": 14,
-        "scheduled": 2
+        "scheduled": 2,
+        "artifacts": 0,
+        "recovered_artifacts": 0
       },
       "2026-11-02": {
-        "artifacts": 0,
+        "runs": 33,
         "conclusions": {
           "success": 33
         },
-        "recovered_artifacts": 0,
-        "runs": 33,
-        "scheduled": 3
+        "scheduled": 3,
+        "artifacts": 0,
+        "recovered_artifacts": 0
       },
       "2026-11-03": {
-        "artifacts": 0,
+        "runs": 38,
         "conclusions": {
           "success": 38
         },
-        "recovered_artifacts": 0,
-        "runs": 38,
-        "scheduled": 2
+        "scheduled": 2,
+        "artifacts": 0,
+        "recovered_artifacts": 0
       },
       "2026-11-04": {
-        "artifacts": 0,
+        "runs": 19,
         "conclusions": {
           "success": 19
         },
-        "recovered_artifacts": 0,
-        "runs": 19,
-        "scheduled": 2
+        "scheduled": 2,
+        "artifacts": 0,
+        "recovered_artifacts": 0
       },
       "2026-11-05": {
-        "artifacts": 0,
+        "runs": 26,
         "conclusions": {
           "success": 26
         },
-        "recovered_artifacts": 0,
-        "runs": 26,
-        "scheduled": 2
+        "scheduled": 2,
+        "artifacts": 0,
+        "recovered_artifacts": 0
       },
       "2026-11-06": {
-        "artifacts": 0,
+        "runs": 10,
         "conclusions": {
           "success": 10
         },
-        "recovered_artifacts": 0,
-        "runs": 10,
-        "scheduled": 3
+        "scheduled": 3,
+        "artifacts": 0,
+        "recovered_artifacts": 0
       },
       "2026-11-07": {
-        "artifacts": 0,
+        "runs": 20,
         "conclusions": {
           "success": 20
         },
-        "recovered_artifacts": 0,
-        "runs": 20,
-        "scheduled": 2
+        "scheduled": 2,
+        "artifacts": 0,
+        "recovered_artifacts": 0
       },
       "2026-11-08": {
-        "artifacts": 0,
+        "runs": 9,
         "conclusions": {
           "success": 9
         },
-        "recovered_artifacts": 0,
-        "runs": 9,
-        "scheduled": 2
+        "scheduled": 2,
+        "artifacts": 0,
+        "recovered_artifacts": 0
       },
       "2026-11-09": {
-        "artifacts": 0,
+        "runs": 10,
         "conclusions": {
           "success": 10
         },
-        "recovered_artifacts": 0,
-        "runs": 10,
-        "scheduled": 3
+        "scheduled": 3,
+        "artifacts": 0,
+        "recovered_artifacts": 0
       },
       "2026-11-10": {
-        "artifacts": 0,
+        "runs": 9,
         "conclusions": {
           "success": 9
         },
-        "recovered_artifacts": 0,
-        "runs": 9,
-        "scheduled": 2
+        "scheduled": 2,
+        "artifacts": 0,
+        "recovered_artifacts": 0
       },
       "2026-11-11": {
-        "artifacts": 0,
+        "runs": 2,
         "conclusions": {
           "success": 2
         },
-        "recovered_artifacts": 0,
-        "runs": 2,
-        "scheduled": 2
+        "scheduled": 2,
+        "artifacts": 0,
+        "recovered_artifacts": 0
       },
       "2026-11-12": {
-        "artifacts": 0,
-        "conclusions": {
-          "cancelled": 10,
-          "success": 23
-        },
-        "recovered_artifacts": 0,
         "runs": 33,
-        "scheduled": 2
+        "conclusions": {
+          "success": 23,
+          "cancelled": 10
+        },
+        "scheduled": 2,
+        "artifacts": 0,
+        "recovered_artifacts": 0
       },
       "2026-11-13": {
-        "artifacts": 0,
+        "runs": 15,
         "conclusions": {
           "success": 15
         },
-        "recovered_artifacts": 0,
-        "runs": 15,
-        "scheduled": 3
+        "scheduled": 3,
+        "artifacts": 0,
+        "recovered_artifacts": 0
       },
       "2026-11-14": {
-        "artifacts": 0,
+        "runs": 2,
         "conclusions": {
           "success": 2
         },
-        "recovered_artifacts": 0,
-        "runs": 2,
-        "scheduled": 2
+        "scheduled": 2,
+        "artifacts": 0,
+        "recovered_artifacts": 0
       },
       "2026-11-15": {
-        "artifacts": 0,
+        "runs": 14,
         "conclusions": {
           "success": 14
         },
-        "recovered_artifacts": 0,
-        "runs": 14,
-        "scheduled": 2
+        "scheduled": 2,
+        "artifacts": 0,
+        "recovered_artifacts": 0
       },
       "2026-11-16": {
-        "artifacts": 0,
+        "runs": 3,
         "conclusions": {
           "success": 3
         },
-        "recovered_artifacts": 0,
-        "runs": 3,
-        "scheduled": 3
+        "scheduled": 3,
+        "artifacts": 0,
+        "recovered_artifacts": 0
       },
       "2026-11-17": {
-        "artifacts": 0,
+        "runs": 23,
         "conclusions": {
           "success": 23
         },
-        "recovered_artifacts": 0,
-        "runs": 23,
-        "scheduled": 2
+        "scheduled": 2,
+        "artifacts": 0,
+        "recovered_artifacts": 0
       },
       "2026-11-18": {
-        "artifacts": 0,
+        "runs": 2,
         "conclusions": {
           "success": 2
         },
-        "recovered_artifacts": 0,
-        "runs": 2,
-        "scheduled": 2
+        "scheduled": 2,
+        "artifacts": 0,
+        "recovered_artifacts": 0
       },
       "2026-11-19": {
-        "artifacts": 0,
+        "runs": 2,
         "conclusions": {
           "success": 2
         },
-        "recovered_artifacts": 0,
-        "runs": 2,
-        "scheduled": 2
+        "scheduled": 2,
+        "artifacts": 0,
+        "recovered_artifacts": 0
       },
       "2026-11-20": {
-        "artifacts": 0,
+        "runs": 18,
         "conclusions": {
           "success": 18
         },
-        "recovered_artifacts": 0,
-        "runs": 18,
-        "scheduled": 3
+        "scheduled": 3,
+        "artifacts": 0,
+        "recovered_artifacts": 0
       },
       "2026-11-21": {
-        "artifacts": 0,
+        "runs": 2,
         "conclusions": {
           "success": 2
         },
-        "recovered_artifacts": 0,
-        "runs": 2,
-        "scheduled": 2
+        "scheduled": 2,
+        "artifacts": 0,
+        "recovered_artifacts": 0
       },
       "2026-11-22": {
-        "artifacts": 0,
+        "runs": 9,
         "conclusions": {
           "success": 9
         },
-        "recovered_artifacts": 0,
-        "runs": 9,
-        "scheduled": 2
+        "scheduled": 2,
+        "artifacts": 0,
+        "recovered_artifacts": 0
       },
       "2026-11-23": {
-        "artifacts": 0,
+        "runs": 10,
         "conclusions": {
           "success": 10
         },
-        "recovered_artifacts": 0,
-        "runs": 10,
-        "scheduled": 3
+        "scheduled": 3,
+        "artifacts": 0,
+        "recovered_artifacts": 0
       },
       "2026-11-24": {
-        "artifacts": 0,
+        "runs": 19,
         "conclusions": {
           "success": 19
         },
-        "recovered_artifacts": 0,
-        "runs": 19,
-        "scheduled": 2
+        "scheduled": 2,
+        "artifacts": 0,
+        "recovered_artifacts": 0
       },
       "2026-11-25": {
-        "artifacts": 0,
+        "runs": 19,
         "conclusions": {
           "success": 19
         },
-        "recovered_artifacts": 0,
-        "runs": 19,
-        "scheduled": 2
+        "scheduled": 2,
+        "artifacts": 0,
+        "recovered_artifacts": 0
       },
       "2026-11-26": {
-        "artifacts": 0,
+        "runs": 9,
         "conclusions": {
           "success": 9
         },
-        "recovered_artifacts": 0,
-        "runs": 9,
-        "scheduled": 2
+        "scheduled": 2,
+        "artifacts": 0,
+        "recovered_artifacts": 0
       },
       "2026-11-27": {
-        "artifacts": 0,
+        "runs": 17,
         "conclusions": {
           "success": 17
         },
-        "recovered_artifacts": 0,
-        "runs": 17,
-        "scheduled": 3
+        "scheduled": 3,
+        "artifacts": 0,
+        "recovered_artifacts": 0
       },
       "2026-11-28": {
-        "artifacts": 26,
+        "runs": 23,
         "conclusions": {
           "success": 23
         },
-        "recovered_artifacts": 24,
-        "runs": 23,
-        "scheduled": 2
+        "scheduled": 2,
+        "artifacts": 26,
+        "recovered_artifacts": 24
       },
       "2026-11-29": {
-        "artifacts": 10,
+        "runs": 9,
         "conclusions": {
           "success": 9
         },
-        "recovered_artifacts": 10,
-        "runs": 9,
-        "scheduled": 2
+        "scheduled": 2,
+        "artifacts": 10,
+        "recovered_artifacts": 10
       },
       "2026-11-30": {
-        "artifacts": 26,
+        "runs": 21,
         "conclusions": {
           "success": 21
         },
-        "recovered_artifacts": 26,
-        "runs": 21,
-        "scheduled": 3
+        "scheduled": 3,
+        "artifacts": 26,
+        "recovered_artifacts": 26
       },
       "2026-12-01": {
-        "artifacts": 32,
+        "runs": 20,
         "conclusions": {
           "success": 20
         },
-        "recovered_artifacts": 32,
-        "runs": 20,
-        "scheduled": 0
+        "scheduled": 0,
+        "artifacts": 32,
+        "recovered_artifacts": 32
       },
       "2026-12-02": {
-        "artifacts": 34,
+        "runs": 31,
         "conclusions": {
           "success": 31
         },
-        "recovered_artifacts": 34,
-        "runs": 31,
-        "scheduled": 2
+        "scheduled": 2,
+        "artifacts": 34,
+        "recovered_artifacts": 34
       },
       "2026-12-03": {
-        "artifacts": 26,
+        "runs": 17,
         "conclusions": {
           "success": 17
         },
-        "recovered_artifacts": 26,
-        "runs": 17,
-        "scheduled": 2
+        "scheduled": 2,
+        "artifacts": 26,
+        "recovered_artifacts": 26
       },
       "2026-12-04": {
-        "artifacts": 18,
+        "runs": 13,
         "conclusions": {
           "success": 13
         },
-        "recovered_artifacts": 18,
-        "runs": 13,
-        "scheduled": 3
+        "scheduled": 3,
+        "artifacts": 18,
+        "recovered_artifacts": 18
       },
       "2026-12-05": {
-        "artifacts": 44,
+        "runs": 31,
         "conclusions": {
           "success": 31
         },
-        "recovered_artifacts": 44,
-        "runs": 31,
-        "scheduled": 2
+        "scheduled": 2,
+        "artifacts": 44,
+        "recovered_artifacts": 44
       },
       "2026-12-06": {
-        "artifacts": 10,
+        "runs": 7,
         "conclusions": {
           "success": 7
         },
-        "recovered_artifacts": 10,
-        "runs": 7,
-        "scheduled": 2
+        "scheduled": 2,
+        "artifacts": 10,
+        "recovered_artifacts": 10
       },
       "2026-12-07": {
-        "artifacts": 10,
+        "runs": 8,
         "conclusions": {
           "success": 8
         },
-        "recovered_artifacts": 10,
-        "runs": 8,
-        "scheduled": 3
+        "scheduled": 3,
+        "artifacts": 10,
+        "recovered_artifacts": 10
       },
       "2026-12-08": {
-        "artifacts": 18,
+        "runs": 12,
         "conclusions": {
           "success": 12
         },
-        "recovered_artifacts": 18,
-        "runs": 12,
-        "scheduled": 2
+        "scheduled": 2,
+        "artifacts": 18,
+        "recovered_artifacts": 18
       },
       "2026-12-09": {
-        "artifacts": 22,
+        "runs": 14,
         "conclusions": {
           "success": 14
         },
-        "recovered_artifacts": 22,
-        "runs": 14,
-        "scheduled": 1
+        "scheduled": 1,
+        "artifacts": 22,
+        "recovered_artifacts": 22
       },
       "2026-12-10": {
-        "artifacts": 74,
-        "conclusions": {
-          "cancelled": 1,
-          "success": 44
-        },
-        "recovered_artifacts": 74,
         "runs": 45,
-        "scheduled": 2
+        "conclusions": {
+          "success": 44,
+          "cancelled": 1
+        },
+        "scheduled": 2,
+        "artifacts": 74,
+        "recovered_artifacts": 74
       },
       "2026-12-11": {
-        "artifacts": 44,
+        "runs": 30,
         "conclusions": {
           "success": 30
         },
-        "recovered_artifacts": 44,
-        "runs": 30,
-        "scheduled": 1
+        "scheduled": 1,
+        "artifacts": 44,
+        "recovered_artifacts": 44
       },
       "2026-12-12": {
-        "artifacts": 22,
+        "runs": 15,
         "conclusions": {
           "success": 15
         },
-        "recovered_artifacts": 22,
-        "runs": 15,
-        "scheduled": 3
+        "scheduled": 3,
+        "artifacts": 22,
+        "recovered_artifacts": 22
       },
       "2026-12-13": {
-        "artifacts": 16,
+        "runs": 10,
         "conclusions": {
           "success": 10
         },
-        "recovered_artifacts": 16,
-        "runs": 10,
-        "scheduled": 3
+        "scheduled": 3,
+        "artifacts": 16,
+        "recovered_artifacts": 16
       },
       "2026-12-14": {
-        "artifacts": 37,
+        "runs": 21,
         "conclusions": {
           "success": 21
         },
-        "recovered_artifacts": 32,
-        "runs": 21,
-        "scheduled": 1
+        "scheduled": 1,
+        "artifacts": 37,
+        "recovered_artifacts": 32
       },
       "2026-12-15": {
-        "artifacts": 27,
+        "runs": 14,
         "conclusions": {
           "success": 14
         },
-        "recovered_artifacts": 27,
-        "runs": 14,
-        "scheduled": 3
+        "scheduled": 3,
+        "artifacts": 27,
+        "recovered_artifacts": 27
       },
       "2026-12-16": {
-        "artifacts": 21,
+        "runs": 11,
         "conclusions": {
           "success": 11
         },
-        "recovered_artifacts": 21,
-        "runs": 11,
-        "scheduled": 4
+        "scheduled": 4,
+        "artifacts": 21,
+        "recovered_artifacts": 21
       },
       "2026-12-17": {
-        "artifacts": 37,
+        "runs": 18,
         "conclusions": {
           "success": 18
         },
-        "recovered_artifacts": 37,
-        "runs": 18,
-        "scheduled": 2
+        "scheduled": 2,
+        "artifacts": 37,
+        "recovered_artifacts": 37
       },
       "2026-12-18": {
-        "artifacts": 50,
+        "runs": 24,
         "conclusions": {
           "success": 24
         },
-        "recovered_artifacts": 50,
-        "runs": 24,
-        "scheduled": 3
+        "scheduled": 3,
+        "artifacts": 50,
+        "recovered_artifacts": 50
       },
       "2026-12-19": {
-        "artifacts": 18,
+        "runs": 9,
         "conclusions": {
           "success": 9
         },
-        "recovered_artifacts": 18,
-        "runs": 9,
-        "scheduled": 2
+        "scheduled": 2,
+        "artifacts": 18,
+        "recovered_artifacts": 18
       },
       "2026-12-20": {
-        "artifacts": 42,
-        "conclusions": {
-          "cancelled": 1,
-          "success": 19
-        },
-        "recovered_artifacts": 42,
         "runs": 20,
-        "scheduled": 2
+        "conclusions": {
+          "success": 19,
+          "cancelled": 1
+        },
+        "scheduled": 2,
+        "artifacts": 42,
+        "recovered_artifacts": 42
       },
       "2026-12-21": {
-        "artifacts": 37,
+        "runs": 17,
         "conclusions": {
           "success": 17
         },
-        "recovered_artifacts": 37,
-        "runs": 17,
-        "scheduled": 3
+        "scheduled": 3,
+        "artifacts": 37,
+        "recovered_artifacts": 37
       },
       "2026-12-22": {
-        "artifacts": 29,
+        "runs": 14,
         "conclusions": {
           "success": 14
         },
-        "recovered_artifacts": 29,
-        "runs": 14,
-        "scheduled": 2
+        "scheduled": 2,
+        "artifacts": 29,
+        "recovered_artifacts": 29
       },
       "2026-12-23": {
-        "artifacts": 47,
+        "runs": 23,
         "conclusions": {
           "success": 23
         },
-        "recovered_artifacts": 47,
-        "runs": 23,
-        "scheduled": 2
+        "scheduled": 2,
+        "artifacts": 47,
+        "recovered_artifacts": 47
       },
       "2026-12-24": {
-        "artifacts": 62,
+        "runs": 31,
         "conclusions": {
           "success": 31
         },
-        "recovered_artifacts": 62,
-        "runs": 31,
-        "scheduled": 2
+        "scheduled": 2,
+        "artifacts": 62,
+        "recovered_artifacts": 62
       },
       "2026-12-25": {
-        "artifacts": 38,
+        "runs": 19,
         "conclusions": {
           "success": 19
         },
-        "recovered_artifacts": 38,
-        "runs": 19,
-        "scheduled": 3
+        "scheduled": 3,
+        "artifacts": 38,
+        "recovered_artifacts": 38
       },
       "2026-12-26": {
-        "artifacts": 109,
+        "runs": 60,
         "conclusions": {
           "success": 60
         },
-        "recovered_artifacts": 109,
-        "runs": 60,
-        "scheduled": 2
+        "scheduled": 2,
+        "artifacts": 109,
+        "recovered_artifacts": 109
       },
       "2026-12-27": {
-        "artifacts": 48,
+        "runs": 23,
         "conclusions": {
           "success": 23
         },
-        "recovered_artifacts": 48,
-        "runs": 23,
-        "scheduled": 2
+        "scheduled": 2,
+        "artifacts": 48,
+        "recovered_artifacts": 48
       },
       "2026-12-28": {
-        "artifacts": 60,
-        "conclusions": {
-          "cancelled": 1,
-          "success": 27
-        },
-        "recovered_artifacts": 60,
         "runs": 28,
-        "scheduled": 3
+        "conclusions": {
+          "success": 27,
+          "cancelled": 1
+        },
+        "scheduled": 3,
+        "artifacts": 60,
+        "recovered_artifacts": 60
       },
       "2026-12-29": {
-        "artifacts": 3,
+        "runs": 2,
         "conclusions": {
           "success": 2
         },
-        "recovered_artifacts": 3,
-        "runs": 2,
-        "scheduled": 2
+        "scheduled": 2,
+        "artifacts": 3,
+        "recovered_artifacts": 3
       },
       "2026-12-30": {
-        "artifacts": 77,
+        "runs": 35,
         "conclusions": {
           "success": 35
         },
-        "recovered_artifacts": 77,
-        "runs": 35,
-        "scheduled": 2
+        "scheduled": 2,
+        "artifacts": 77,
+        "recovered_artifacts": 77
       },
       "2026-12-31": {
-        "artifacts": 51,
+        "runs": 37,
         "conclusions": {
-          "success": 27
+          "success": 37
         },
-        "recovered_artifacts": 51,
-        "runs": 27,
-        "scheduled": 0
+        "scheduled": 1,
+        "artifacts": 71,
+        "recovered_artifacts": 71
       }
     },
     "months": {
       "2026-10": {
-        "artifacts": 0,
-        "conclusions": {
-          "cancelled": 41,
-          "success": 585
-        },
-        "recovered_artifacts": 0,
         "runs": 626,
-        "scheduled": 33
+        "conclusions": {
+          "success": 585,
+          "cancelled": 41
+        },
+        "scheduled": 33,
+        "artifacts": 0,
+        "recovered_artifacts": 0
       },
       "2026-11": {
-        "artifacts": 62,
-        "conclusions": {
-          "cancelled": 10,
-          "success": 430
-        },
-        "recovered_artifacts": 60,
         "runs": 440,
-        "scheduled": 69
+        "conclusions": {
+          "success": 430,
+          "cancelled": 10
+        },
+        "scheduled": 69,
+        "artifacts": 62,
+        "recovered_artifacts": 60
       },
       "2026-12": {
-        "artifacts": 1163,
+        "runs": 659,
         "conclusions": {
-          "cancelled": 3,
-          "success": 646
+          "success": 656,
+          "cancelled": 3
         },
-        "recovered_artifacts": 1158,
-        "runs": 649,
-        "scheduled": 66
+        "scheduled": 67,
+        "artifacts": 1183,
+        "recovered_artifacts": 1178
       }
     }
   },
   "UTC": {
     "days": {
       "2026-10-16": {
-        "artifacts": 0,
+        "runs": 13,
         "conclusions": {
           "success": 13
         },
-        "recovered_artifacts": 0,
-        "runs": 13,
-        "scheduled": 0
+        "scheduled": 0,
+        "artifacts": 0,
+        "recovered_artifacts": 0
       },
       "2026-10-17": {
-        "artifacts": 0,
-        "conclusions": {
-          "cancelled": 32,
-          "success": 275
-        },
-        "recovered_artifacts": 0,
         "runs": 307,
-        "scheduled": 1
+        "conclusions": {
+          "success": 275,
+          "cancelled": 32
+        },
+        "scheduled": 1,
+        "artifacts": 0,
+        "recovered_artifacts": 0
       },
       "2026-10-18": {
-        "artifacts": 0,
+        "runs": 23,
         "conclusions": {
           "success": 23
         },
-        "recovered_artifacts": 0,
-        "runs": 23,
-        "scheduled": 2
+        "scheduled": 2,
+        "artifacts": 0,
+        "recovered_artifacts": 0
       },
       "2026-10-19": {
-        "artifacts": 0,
-        "conclusions": {
-          "cancelled": 8,
-          "success": 38
-        },
-        "recovered_artifacts": 0,
         "runs": 46,
-        "scheduled": 3
+        "conclusions": {
+          "success": 38,
+          "cancelled": 8
+        },
+        "scheduled": 3,
+        "artifacts": 0,
+        "recovered_artifacts": 0
       },
       "2026-10-20": {
-        "artifacts": 0,
+        "runs": 13,
         "conclusions": {
           "success": 13
         },
-        "recovered_artifacts": 0,
-        "runs": 13,
-        "scheduled": 2
+        "scheduled": 2,
+        "artifacts": 0,
+        "recovered_artifacts": 0
       },
       "2026-10-21": {
-        "artifacts": 0,
+        "runs": 2,
         "conclusions": {
           "success": 2
         },
-        "recovered_artifacts": 0,
-        "runs": 2,
-        "scheduled": 2
+        "scheduled": 2,
+        "artifacts": 0,
+        "recovered_artifacts": 0
       },
       "2026-10-22": {
-        "artifacts": 0,
+        "runs": 2,
         "conclusions": {
           "success": 2
         },
-        "recovered_artifacts": 0,
-        "runs": 2,
-        "scheduled": 2
+        "scheduled": 2,
+        "artifacts": 0,
+        "recovered_artifacts": 0
       },
       "2026-10-23": {
-        "artifacts": 0,
+        "runs": 3,
         "conclusions": {
           "success": 3
         },
-        "recovered_artifacts": 0,
-        "runs": 3,
-        "scheduled": 3
+        "scheduled": 3,
+        "artifacts": 0,
+        "recovered_artifacts": 0
       },
       "2026-10-24": {
-        "artifacts": 0,
+        "runs": 2,
         "conclusions": {
           "success": 2
         },
-        "recovered_artifacts": 0,
-        "runs": 2,
-        "scheduled": 2
+        "scheduled": 2,
+        "artifacts": 0,
+        "recovered_artifacts": 0
       },
       "2026-10-25": {
-        "artifacts": 0,
+        "runs": 22,
         "conclusions": {
           "success": 22
         },
-        "recovered_artifacts": 0,
-        "runs": 22,
-        "scheduled": 2
+        "scheduled": 2,
+        "artifacts": 0,
+        "recovered_artifacts": 0
       },
       "2026-10-26": {
-        "artifacts": 0,
+        "runs": 15,
         "conclusions": {
           "success": 15
         },
-        "recovered_artifacts": 0,
-        "runs": 15,
-        "scheduled": 3
+        "scheduled": 3,
+        "artifacts": 0,
+        "recovered_artifacts": 0
       },
       "2026-10-27": {
-        "artifacts": 0,
+        "runs": 20,
         "conclusions": {
           "success": 20
         },
-        "recovered_artifacts": 0,
-        "runs": 20,
-        "scheduled": 2
+        "scheduled": 2,
+        "artifacts": 0,
+        "recovered_artifacts": 0
       },
       "2026-10-28": {
-        "artifacts": 0,
+        "runs": 33,
         "conclusions": {
           "success": 33
         },
-        "recovered_artifacts": 0,
-        "runs": 33,
-        "scheduled": 2
+        "scheduled": 2,
+        "artifacts": 0,
+        "recovered_artifacts": 0
       },
       "2026-10-29": {
-        "artifacts": 0,
-        "conclusions": {
-          "cancelled": 1,
-          "success": 29
-        },
-        "recovered_artifacts": 0,
         "runs": 30,
-        "scheduled": 2
+        "conclusions": {
+          "success": 29,
+          "cancelled": 1
+        },
+        "scheduled": 2,
+        "artifacts": 0,
+        "recovered_artifacts": 0
       },
       "2026-10-30": {
-        "artifacts": 0,
+        "runs": 49,
         "conclusions": {
           "success": 49
         },
-        "recovered_artifacts": 0,
-        "runs": 49,
-        "scheduled": 3
+        "scheduled": 3,
+        "artifacts": 0,
+        "recovered_artifacts": 0
       },
       "2026-10-31": {
-        "artifacts": 0,
+        "runs": 46,
         "conclusions": {
           "success": 46
         },
-        "recovered_artifacts": 0,
-        "runs": 46,
-        "scheduled": 2
+        "scheduled": 2,
+        "artifacts": 0,
+        "recovered_artifacts": 0
       },
       "2026-11-01": {
-        "artifacts": 0,
+        "runs": 24,
         "conclusions": {
           "success": 24
         },
-        "recovered_artifacts": 0,
-        "runs": 24,
-        "scheduled": 2
+        "scheduled": 2,
+        "artifacts": 0,
+        "recovered_artifacts": 0
       },
       "2026-11-02": {
-        "artifacts": 0,
+        "runs": 23,
         "conclusions": {
           "success": 23
         },
-        "recovered_artifacts": 0,
-        "runs": 23,
-        "scheduled": 3
+        "scheduled": 3,
+        "artifacts": 0,
+        "recovered_artifacts": 0
       },
       "2026-11-03": {
-        "artifacts": 0,
+        "runs": 38,
         "conclusions": {
           "success": 38
         },
-        "recovered_artifacts": 0,
-        "runs": 38,
-        "scheduled": 2
+        "scheduled": 2,
+        "artifacts": 0,
+        "recovered_artifacts": 0
       },
       "2026-11-04": {
-        "artifacts": 0,
+        "runs": 19,
         "conclusions": {
           "success": 19
         },
-        "recovered_artifacts": 0,
-        "runs": 19,
-        "scheduled": 2
+        "scheduled": 2,
+        "artifacts": 0,
+        "recovered_artifacts": 0
       },
       "2026-11-05": {
-        "artifacts": 0,
+        "runs": 26,
         "conclusions": {
           "success": 26
         },
-        "recovered_artifacts": 0,
-        "runs": 26,
-        "scheduled": 2
+        "scheduled": 2,
+        "artifacts": 0,
+        "recovered_artifacts": 0
       },
       "2026-11-06": {
-        "artifacts": 0,
+        "runs": 12,
         "conclusions": {
           "success": 12
         },
-        "recovered_artifacts": 0,
-        "runs": 12,
-        "scheduled": 3
+        "scheduled": 3,
+        "artifacts": 0,
+        "recovered_artifacts": 0
       },
       "2026-11-07": {
-        "artifacts": 0,
+        "runs": 18,
         "conclusions": {
           "success": 18
         },
-        "recovered_artifacts": 0,
-        "runs": 18,
-        "scheduled": 2
+        "scheduled": 2,
+        "artifacts": 0,
+        "recovered_artifacts": 0
       },
       "2026-11-08": {
-        "artifacts": 0,
+        "runs": 9,
         "conclusions": {
           "success": 9
         },
-        "recovered_artifacts": 0,
-        "runs": 9,
-        "scheduled": 2
+        "scheduled": 2,
+        "artifacts": 0,
+        "recovered_artifacts": 0
       },
       "2026-11-09": {
-        "artifacts": 0,
+        "runs": 10,
         "conclusions": {
           "success": 10
         },
-        "recovered_artifacts": 0,
-        "runs": 10,
-        "scheduled": 3
+        "scheduled": 3,
+        "artifacts": 0,
+        "recovered_artifacts": 0
       },
       "2026-11-10": {
-        "artifacts": 0,
+        "runs": 9,
         "conclusions": {
           "success": 9
         },
-        "recovered_artifacts": 0,
-        "runs": 9,
-        "scheduled": 2
+        "scheduled": 2,
+        "artifacts": 0,
+        "recovered_artifacts": 0
       },
       "2026-11-11": {
-        "artifacts": 0,
+        "runs": 2,
         "conclusions": {
           "success": 2
         },
-        "recovered_artifacts": 0,
-        "runs": 2,
-        "scheduled": 2
+        "scheduled": 2,
+        "artifacts": 0,
+        "recovered_artifacts": 0
       },
       "2026-11-12": {
-        "artifacts": 0,
-        "conclusions": {
-          "cancelled": 10,
-          "success": 30
-        },
-        "recovered_artifacts": 0,
         "runs": 40,
-        "scheduled": 2
+        "conclusions": {
+          "success": 30,
+          "cancelled": 10
+        },
+        "scheduled": 2,
+        "artifacts": 0,
+        "recovered_artifacts": 0
       },
       "2026-11-13": {
-        "artifacts": 0,
+        "runs": 8,
         "conclusions": {
           "success": 8
         },
-        "recovered_artifacts": 0,
-        "runs": 8,
-        "scheduled": 3
+        "scheduled": 3,
+        "artifacts": 0,
+        "recovered_artifacts": 0
       },
       "2026-11-14": {
-        "artifacts": 0,
+        "runs": 2,
         "conclusions": {
           "success": 2
         },
-        "recovered_artifacts": 0,
-        "runs": 2,
-        "scheduled": 2
+        "scheduled": 2,
+        "artifacts": 0,
+        "recovered_artifacts": 0
       },
       "2026-11-15": {
-        "artifacts": 0,
+        "runs": 14,
         "conclusions": {
           "success": 14
         },
-        "recovered_artifacts": 0,
-        "runs": 14,
-        "scheduled": 2
+        "scheduled": 2,
+        "artifacts": 0,
+        "recovered_artifacts": 0
       },
       "2026-11-16": {
-        "artifacts": 0,
+        "runs": 5,
         "conclusions": {
           "success": 5
         },
-        "recovered_artifacts": 0,
-        "runs": 5,
-        "scheduled": 3
+        "scheduled": 3,
+        "artifacts": 0,
+        "recovered_artifacts": 0
       },
       "2026-11-17": {
-        "artifacts": 0,
+        "runs": 21,
         "conclusions": {
           "success": 21
         },
-        "recovered_artifacts": 0,
-        "runs": 21,
-        "scheduled": 2
+        "scheduled": 2,
+        "artifacts": 0,
+        "recovered_artifacts": 0
       },
       "2026-11-18": {
-        "artifacts": 0,
+        "runs": 2,
         "conclusions": {
           "success": 2
         },
-        "recovered_artifacts": 0,
-        "runs": 2,
-        "scheduled": 2
+        "scheduled": 2,
+        "artifacts": 0,
+        "recovered_artifacts": 0
       },
       "2026-11-19": {
-        "artifacts": 0,
+        "runs": 2,
         "conclusions": {
           "success": 2
         },
-        "recovered_artifacts": 0,
-        "runs": 2,
-        "scheduled": 2
+        "scheduled": 2,
+        "artifacts": 0,
+        "recovered_artifacts": 0
       },
       "2026-11-20": {
-        "artifacts": 0,
+        "runs": 18,
         "conclusions": {
           "success": 18
         },
-        "recovered_artifacts": 0,
-        "runs": 18,
-        "scheduled": 3
+        "scheduled": 3,
+        "artifacts": 0,
+        "recovered_artifacts": 0
       },
       "2026-11-21": {
-        "artifacts": 0,
+        "runs": 2,
         "conclusions": {
           "success": 2
         },
-        "recovered_artifacts": 0,
-        "runs": 2,
-        "scheduled": 2
+        "scheduled": 2,
+        "artifacts": 0,
+        "recovered_artifacts": 0
       },
       "2026-11-22": {
-        "artifacts": 0,
+        "runs": 9,
         "conclusions": {
           "success": 9
         },
-        "recovered_artifacts": 0,
-        "runs": 9,
-        "scheduled": 2
+        "scheduled": 2,
+        "artifacts": 0,
+        "recovered_artifacts": 0
       },
       "2026-11-23": {
-        "artifacts": 0,
+        "runs": 20,
         "conclusions": {
           "success": 20
         },
-        "recovered_artifacts": 0,
-        "runs": 20,
-        "scheduled": 3
+        "scheduled": 3,
+        "artifacts": 0,
+        "recovered_artifacts": 0
       },
       "2026-11-24": {
-        "artifacts": 0,
+        "runs": 9,
         "conclusions": {
           "success": 9
         },
-        "recovered_artifacts": 0,
-        "runs": 9,
-        "scheduled": 2
+        "scheduled": 2,
+        "artifacts": 0,
+        "recovered_artifacts": 0
       },
       "2026-11-25": {
-        "artifacts": 0,
+        "runs": 19,
         "conclusions": {
           "success": 19
         },
-        "recovered_artifacts": 0,
-        "runs": 19,
-        "scheduled": 2
+        "scheduled": 2,
+        "artifacts": 0,
+        "recovered_artifacts": 0
       },
       "2026-11-26": {
-        "artifacts": 0,
+        "runs": 9,
         "conclusions": {
           "success": 9
         },
-        "recovered_artifacts": 0,
-        "runs": 9,
-        "scheduled": 2
+        "scheduled": 2,
+        "artifacts": 0,
+        "recovered_artifacts": 0
       },
       "2026-11-27": {
-        "artifacts": 0,
+        "runs": 17,
         "conclusions": {
           "success": 17
         },
-        "recovered_artifacts": 0,
-        "runs": 17,
-        "scheduled": 3
+        "scheduled": 3,
+        "artifacts": 0,
+        "recovered_artifacts": 0
       },
       "2026-11-28": {
-        "artifacts": 26,
+        "runs": 23,
         "conclusions": {
           "success": 23
         },
-        "recovered_artifacts": 24,
-        "runs": 23,
-        "scheduled": 2
+        "scheduled": 2,
+        "artifacts": 26,
+        "recovered_artifacts": 24
       },
       "2026-11-29": {
-        "artifacts": 10,
+        "runs": 9,
         "conclusions": {
           "success": 9
         },
-        "recovered_artifacts": 10,
-        "runs": 9,
-        "scheduled": 2
+        "scheduled": 2,
+        "artifacts": 10,
+        "recovered_artifacts": 10
       },
       "2026-11-30": {
-        "artifacts": 26,
+        "runs": 21,
         "conclusions": {
           "success": 21
         },
-        "recovered_artifacts": 26,
-        "runs": 21,
-        "scheduled": 3
+        "scheduled": 3,
+        "artifacts": 26,
+        "recovered_artifacts": 26
       },
       "2026-12-01": {
-        "artifacts": 34,
+        "runs": 22,
         "conclusions": {
           "success": 22
         },
-        "recovered_artifacts": 34,
-        "runs": 22,
-        "scheduled": 2
+        "scheduled": 2,
+        "artifacts": 34,
+        "recovered_artifacts": 34
       },
       "2026-12-02": {
-        "artifacts": 42,
+        "runs": 35,
         "conclusions": {
           "success": 35
         },
-        "recovered_artifacts": 42,
-        "runs": 35,
-        "scheduled": 1
+        "scheduled": 1,
+        "artifacts": 42,
+        "recovered_artifacts": 42
       },
       "2026-12-03": {
-        "artifacts": 24,
+        "runs": 16,
         "conclusions": {
           "success": 16
         },
-        "recovered_artifacts": 24,
-        "runs": 16,
-        "scheduled": 1
+        "scheduled": 1,
+        "artifacts": 24,
+        "recovered_artifacts": 24
       },
       "2026-12-04": {
-        "artifacts": 10,
+        "runs": 8,
         "conclusions": {
           "success": 8
         },
-        "recovered_artifacts": 10,
-        "runs": 8,
-        "scheduled": 3
+        "scheduled": 3,
+        "artifacts": 10,
+        "recovered_artifacts": 10
       },
       "2026-12-05": {
-        "artifacts": 44,
+        "runs": 31,
         "conclusions": {
           "success": 31
         },
-        "recovered_artifacts": 44,
-        "runs": 31,
-        "scheduled": 2
+        "scheduled": 2,
+        "artifacts": 44,
+        "recovered_artifacts": 44
       },
       "2026-12-06": {
-        "artifacts": 18,
+        "runs": 12,
         "conclusions": {
           "success": 12
         },
-        "recovered_artifacts": 18,
-        "runs": 12,
-        "scheduled": 2
+        "scheduled": 2,
+        "artifacts": 18,
+        "recovered_artifacts": 18
       },
       "2026-12-07": {
-        "artifacts": 2,
+        "runs": 3,
         "conclusions": {
           "success": 3
         },
-        "recovered_artifacts": 2,
-        "runs": 3,
-        "scheduled": 3
+        "scheduled": 3,
+        "artifacts": 2,
+        "recovered_artifacts": 2
       },
       "2026-12-08": {
-        "artifacts": 26,
+        "runs": 18,
         "conclusions": {
           "success": 18
         },
-        "recovered_artifacts": 26,
-        "runs": 18,
-        "scheduled": 2
+        "scheduled": 2,
+        "artifacts": 26,
+        "recovered_artifacts": 26
       },
       "2026-12-09": {
-        "artifacts": 14,
+        "runs": 9,
         "conclusions": {
           "success": 9
         },
-        "recovered_artifacts": 14,
-        "runs": 9,
-        "scheduled": 2
+        "scheduled": 2,
+        "artifacts": 14,
+        "recovered_artifacts": 14
       },
       "2026-12-10": {
-        "artifacts": 74,
-        "conclusions": {
-          "cancelled": 1,
-          "success": 44
-        },
-        "recovered_artifacts": 74,
         "runs": 45,
-        "scheduled": 2
+        "conclusions": {
+          "success": 44,
+          "cancelled": 1
+        },
+        "scheduled": 2,
+        "artifacts": 74,
+        "recovered_artifacts": 74
       },
       "2026-12-11": {
-        "artifacts": 46,
+        "runs": 32,
         "conclusions": {
           "success": 32
         },
-        "recovered_artifacts": 46,
-        "runs": 32,
-        "scheduled": 3
+        "scheduled": 3,
+        "artifacts": 46,
+        "recovered_artifacts": 46
       },
       "2026-12-12": {
-        "artifacts": 22,
+        "runs": 14,
         "conclusions": {
           "success": 14
         },
-        "recovered_artifacts": 22,
-        "runs": 14,
-        "scheduled": 2
+        "scheduled": 2,
+        "artifacts": 22,
+        "recovered_artifacts": 22
       },
       "2026-12-13": {
-        "artifacts": 14,
+        "runs": 9,
         "conclusions": {
           "success": 9
         },
-        "recovered_artifacts": 14,
-        "runs": 9,
-        "scheduled": 2
+        "scheduled": 2,
+        "artifacts": 14,
+        "recovered_artifacts": 14
       },
       "2026-12-14": {
-        "artifacts": 41,
+        "runs": 23,
         "conclusions": {
           "success": 23
         },
-        "recovered_artifacts": 36,
-        "runs": 23,
-        "scheduled": 3
+        "scheduled": 3,
+        "artifacts": 41,
+        "recovered_artifacts": 36
       },
       "2026-12-15": {
-        "artifacts": 25,
+        "runs": 12,
         "conclusions": {
           "success": 12
         },
-        "recovered_artifacts": 25,
-        "runs": 12,
-        "scheduled": 1
+        "scheduled": 1,
+        "artifacts": 25,
+        "recovered_artifacts": 25
       },
       "2026-12-16": {
-        "artifacts": 19,
+        "runs": 10,
         "conclusions": {
           "success": 10
         },
-        "recovered_artifacts": 19,
-        "runs": 10,
-        "scheduled": 3
+        "scheduled": 3,
+        "artifacts": 19,
+        "recovered_artifacts": 19
       },
       "2026-12-17": {
-        "artifacts": 37,
+        "runs": 18,
         "conclusions": {
           "success": 18
         },
-        "recovered_artifacts": 37,
-        "runs": 18,
-        "scheduled": 2
+        "scheduled": 2,
+        "artifacts": 37,
+        "recovered_artifacts": 37
       },
       "2026-12-18": {
-        "artifacts": 50,
+        "runs": 24,
         "conclusions": {
           "success": 24
         },
-        "recovered_artifacts": 50,
-        "runs": 24,
-        "scheduled": 3
+        "scheduled": 3,
+        "artifacts": 50,
+        "recovered_artifacts": 50
       },
       "2026-12-19": {
-        "artifacts": 18,
+        "runs": 9,
         "conclusions": {
           "success": 9
         },
-        "recovered_artifacts": 18,
-        "runs": 9,
-        "scheduled": 2
+        "scheduled": 2,
+        "artifacts": 18,
+        "recovered_artifacts": 18
       },
       "2026-12-20": {
-        "artifacts": 42,
-        "conclusions": {
-          "cancelled": 1,
-          "success": 19
-        },
-        "recovered_artifacts": 42,
         "runs": 20,
-        "scheduled": 2
+        "conclusions": {
+          "success": 19,
+          "cancelled": 1
+        },
+        "scheduled": 2,
+        "artifacts": 42,
+        "recovered_artifacts": 42
       },
       "2026-12-21": {
-        "artifacts": 37,
+        "runs": 17,
         "conclusions": {
           "success": 17
         },
-        "recovered_artifacts": 37,
-        "runs": 17,
-        "scheduled": 3
+        "scheduled": 3,
+        "artifacts": 37,
+        "recovered_artifacts": 37
       },
       "2026-12-22": {
-        "artifacts": 29,
+        "runs": 14,
         "conclusions": {
           "success": 14
         },
-        "recovered_artifacts": 29,
-        "runs": 14,
-        "scheduled": 2
+        "scheduled": 2,
+        "artifacts": 29,
+        "recovered_artifacts": 29
       },
       "2026-12-23": {
-        "artifacts": 47,
+        "runs": 23,
         "conclusions": {
           "success": 23
         },
-        "recovered_artifacts": 47,
-        "runs": 23,
-        "scheduled": 2
+        "scheduled": 2,
+        "artifacts": 47,
+        "recovered_artifacts": 47
       },
       "2026-12-24": {
-        "artifacts": 62,
+        "runs": 31,
         "conclusions": {
           "success": 31
         },
-        "recovered_artifacts": 62,
-        "runs": 31,
-        "scheduled": 2
+        "scheduled": 2,
+        "artifacts": 62,
+        "recovered_artifacts": 62
       },
       "2026-12-25": {
-        "artifacts": 38,
+        "runs": 19,
         "conclusions": {
           "success": 19
         },
-        "recovered_artifacts": 38,
-        "runs": 19,
-        "scheduled": 3
+        "scheduled": 3,
+        "artifacts": 38,
+        "recovered_artifacts": 38
       },
       "2026-12-26": {
-        "artifacts": 124,
+        "runs": 67,
         "conclusions": {
           "success": 67
         },
-        "recovered_artifacts": 124,
-        "runs": 67,
-        "scheduled": 2
+        "scheduled": 2,
+        "artifacts": 124,
+        "recovered_artifacts": 124
       },
       "2026-12-27": {
-        "artifacts": 44,
+        "runs": 21,
         "conclusions": {
           "success": 21
         },
-        "recovered_artifacts": 44,
-        "runs": 21,
-        "scheduled": 2
+        "scheduled": 2,
+        "artifacts": 44,
+        "recovered_artifacts": 44
       },
       "2026-12-28": {
-        "artifacts": 49,
-        "conclusions": {
-          "cancelled": 1,
-          "success": 22
-        },
-        "recovered_artifacts": 49,
         "runs": 23,
-        "scheduled": 3
+        "conclusions": {
+          "success": 22,
+          "cancelled": 1
+        },
+        "scheduled": 3,
+        "artifacts": 49,
+        "recovered_artifacts": 49
       },
       "2026-12-29": {
-        "artifacts": 26,
+        "runs": 11,
         "conclusions": {
           "success": 11
         },
-        "recovered_artifacts": 26,
-        "runs": 11,
-        "scheduled": 2
+        "scheduled": 2,
+        "artifacts": 26,
+        "recovered_artifacts": 26
       },
       "2026-12-30": {
-        "artifacts": 75,
+        "runs": 37,
         "conclusions": {
           "success": 37
         },
-        "recovered_artifacts": 75,
-        "runs": 37,
-        "scheduled": 2
+        "scheduled": 2,
+        "artifacts": 75,
+        "recovered_artifacts": 75
       },
       "2026-12-31": {
-        "artifacts": 30,
+        "runs": 26,
         "conclusions": {
-          "success": 16
+          "success": 26
         },
-        "recovered_artifacts": 30,
-        "runs": 16,
-        "scheduled": 0
+        "scheduled": 1,
+        "artifacts": 50,
+        "recovered_artifacts": 50
       }
     },
     "months": {
       "2026-10": {
-        "artifacts": 0,
-        "conclusions": {
-          "cancelled": 41,
-          "success": 585
-        },
-        "recovered_artifacts": 0,
         "runs": 626,
-        "scheduled": 33
+        "conclusions": {
+          "success": 585,
+          "cancelled": 41
+        },
+        "scheduled": 33,
+        "artifacts": 0,
+        "recovered_artifacts": 0
       },
       "2026-11": {
-        "artifacts": 62,
-        "conclusions": {
-          "cancelled": 10,
-          "success": 430
-        },
-        "recovered_artifacts": 60,
         "runs": 440,
-        "scheduled": 69
+        "conclusions": {
+          "success": 430,
+          "cancelled": 10
+        },
+        "scheduled": 69,
+        "artifacts": 62,
+        "recovered_artifacts": 60
       },
       "2026-12": {
-        "artifacts": 1163,
+        "runs": 659,
         "conclusions": {
-          "cancelled": 3,
-          "success": 646
+          "success": 656,
+          "cancelled": 3
         },
-        "recovered_artifacts": 1158,
-        "runs": 649,
-        "scheduled": 66
+        "scheduled": 67,
+        "artifacts": 1183,
+        "recovered_artifacts": 1178
       }
     }
   },
