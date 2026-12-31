@@ -522,3 +522,12 @@ The Daily logs on December 30 UTC record eleven checks `PASS 0` and `PROJECT_CUS
 All three metadata objects were reported unexpired; no ZIP was downloaded or independently rehashed. A Git tree comparison against the exact December 21 accepted commit `f8f61178b101a7f667974762d736a4e0d2daff1e` confirms all 34 accepted `data/` paths and blobs unchanged. December 31's nominal Daily 09:41 and Continuity 12:17 Shanghai have not arrived; Knowledge is Monday and Bio Tool Friday, so no substitute dispatch. December and W53 are still OPEN; no whole-month, annual, external scientific or production acceptance claim follows.
 
 中文：本次为 31 日凌晨回读 30 日两项真实原生执行，不把其当作 31 日运行；三十四个正式数据 Blob 不变，Artifact 元数据与日志一致而 ZIP 未独立复验，未到期任务不触发
+
+
+## December 31 · annual artifact reconciliation at the partial-day cutoff
+
+The [2026 continuation](../artifacts/2026/README.md) retains all observed Run and Artifact identities from the original October 16 origin through the bounded December 31 capture, with independently recomputed UTC and Shanghai day/month buckets in its [calendar](../artifacts/2026/calendar.json). It now independently verifies the actual recovered ZIP identities for the December 29 and December 30 artifacts described above; those original metadata-only observations are retained unchanged.
+
+At the annual checkpoint, both December 31 nominal Shanghai Daily (09:41) and Continuity (12:17) triggers had elapsed, but the bounded provider query returned no December 31 scheduled Run identity. This is an open visibility observation, not a final execution failure or an invitation to dispatch a substitute. The 27 visible Run creations are not additional scheduled tasks. December and W53 remain open; further evidence belongs to its actual date. No native acceptance or scientific conclusion follows from the artifact archive.
+
+中文：原始日度记录和原先仅有元数据的回执保留，年度增量以实际下载字节补充；31日午间原生日程已到时，但尚无实际创建回执，不能提前结月、封年或重复触发

@@ -28,7 +28,7 @@ def verify():
         values = [json.loads(line) for line in raw.splitlines()]
         require(len(values) == expected["rows"], f"Row count mismatch: {relative}")
         rows[relative] = values
-    actual = {p.relative_to(ROOT).as_posix() for p in ROOT.rglob("*") if p.is_file()}
+    actual = {p.relative_to(ROOT).as_posix() for p in ROOT.rglob("*") if p.is_file() and p.relative_to(ROOT).parts[0] not in {"2026", "2027"}}
     require(actual == set(rows) | {"README.md", "manifest.json", "verify.py"}, "Unexpected or missing file")
     require(not any(p.lower().endswith((".zip", ".whl")) for p in actual), "Unexpected raw archive")
 
@@ -102,6 +102,10 @@ def verify():
             require("member_set_sha256" not in a, "Unavailable archive has fabricated members")
     require(totals == [manifest["member_occurrences"], manifest["member_bytes"], manifest["expanded_nested_archives"]], "Recovered occurrence totals")
     require(seen_sets == set(sets) and seen_objects == set(objects), "Orphan references")
+    # Annual continuation is physically separate; the frozen archive set above is unchanged.
+    import runpy
+    runpy.run_path(str(ROOT / "2026" / "verify.py"), run_name="__main__")
+    require({p.name for p in (ROOT / "2027").iterdir()} == {"README.md"}, "Unreviewed 2027 records")
     print(f"PASS: {len(runs)} runs, {len(artifacts)} artifacts, {len(sets)} member sets, {len(objects)} payload identities, {len(bodies)} exact public report bodies")
 
 if __name__ == "__main__":
