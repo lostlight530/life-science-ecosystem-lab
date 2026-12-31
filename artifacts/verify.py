@@ -17,6 +17,34 @@ def sha(raw):
 def canonical(value):
     return json.dumps(value, sort_keys=True, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
 
+def verify_2027():
+    """Allow only navigation, or an explicitly reviewed annual evidence continuation."""
+    year = ROOT / "2027"
+    entries = {p.name for p in year.iterdir()}
+    if entries == {"README.md"}:
+        require((year / "README.md").is_file(), "Missing 2027 navigation")
+        return
+    require({"README.md", "manifest.json", "verify.py"} <= entries, "Unreviewed 2027 records")
+    manifest = json.loads((year / "manifest.json").read_text(encoding="utf-8"))
+    require(manifest["year"] == 2027, "2027 manifest year")
+    require(manifest["previous_year_manifest_sha256"] == sha((ROOT / "2026" / "manifest.json").read_bytes()), "2026 continuation identity")
+    files = manifest["files"]
+    require(isinstance(files, dict) and bool(files), "Missing 2027 evidence inventory")
+    require(entries == set(files) | {"README.md", "manifest.json", "verify.py"}, "Unexpected 2027 file")
+    for name, expected in files.items():
+        path = year / name
+        require(path.parent == year and path.is_file() and not path.is_symlink(), "Invalid 2027 evidence path")
+        require(path.suffix in {".json", ".jsonl"}, "Unexpected 2027 evidence type")
+        raw = path.read_bytes()
+        require(len(raw) == expected["bytes"] and sha(raw) == expected["sha256"], "2027 evidence byte identity")
+        if name.endswith(".jsonl"):
+            require(len([json.loads(line) for line in raw.splitlines()]) == expected["rows"], "2027 evidence row count")
+        else:
+            json.loads(raw)
+    import runpy
+    runpy.run_path(str(year / "verify.py"), run_name="__main__")
+
+
 def verify():
     manifest = json.loads((ROOT / "manifest.json").read_text(encoding="utf-8"))
     rows = {}
@@ -105,7 +133,7 @@ def verify():
     # Annual continuation is physically separate; the frozen archive set above is unchanged.
     import runpy
     runpy.run_path(str(ROOT / "2026" / "verify.py"), run_name="__main__")
-    require({p.name for p in (ROOT / "2027").iterdir()} == {"README.md"}, "Unreviewed 2027 records")
+    verify_2027()
     print(f"PASS: {len(runs)} runs, {len(artifacts)} artifacts, {len(sets)} member sets, {len(objects)} payload identities, {len(bodies)} exact public report bodies")
 
 if __name__ == "__main__":
