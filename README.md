@@ -96,6 +96,7 @@ Ten Actions definitions: the original nine and [independent Research Workflows C
 | [v0.4.0](https://github.com/lostlight530/life-science-ecosystem-lab/releases/tag/v0.4.0) | [10.5281/zenodo.23447089](https://doi.org/10.5281/zenodo.23447089) | Frozen three-asset baseline |
 | [v0.5.0](https://github.com/lostlight530/life-science-ecosystem-lab/releases/tag/v0.5.0) | [10.5281/zenodo.23839899](https://doi.org/10.5281/zenodo.23839899) | Repository archive containing the experimental Framework |
 | [v0.5.1](https://github.com/lostlight530/life-science-ecosystem-lab/releases/tag/v0.5.1) | [10.5281/zenodo.24249719](https://doi.org/10.5281/zenodo.24249719) | Nov 15 provenance and failure atlas |
+| [V1.1](https://github.com/lostlight530/life-science-ecosystem-lab/releases/tag/V1.1) | [10.5281/zenodo.25827789](https://doi.org/10.5281/zenodo.25827789) | December 31 repository archive, distinct from installed component versions and frozen citations |
 | Software family | [10.5281/zenodo.23447088](https://doi.org/10.5281/zenodo.23447088) | Concept DOI |
 | [WorkflowHub 2347 version 2](https://workflowhub.eu/workflows/2347) | [10.48546/workflowhub.workflow.2347.2](https://doi.org/10.48546/workflowhub.workflow.2347.2) | Frozen portable Knowledge CWL, not the whole repository or new Workflows |
 
