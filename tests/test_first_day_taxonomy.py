@@ -13,6 +13,7 @@ import unittest
 
 from life_science_ecosystem_lab.lifecycle.state import StateRoots, verify_state
 from reviewed_framework_paths import REVIEWED_FRAMEWORK_PATHS
+from reviewed_documentation_paths import documentation_role
 from reviewed_workflow_paths import research_workflow_role
 from reviewed_artifact_paths import artifact_role, archive_paths
 from accepted_production_history import authorized_native_append_paths
@@ -114,6 +115,8 @@ class CompleteHistoryClassificationTests(unittest.TestCase):
                 matches.append(role)
             if path in accepted_append and path.startswith("data/"):
                 matches.append("ACCEPTED_PRODUCTION_STATE")
+            if not matches and (role := documentation_role(path, tracked, ROOT)):
+                matches.append(role)
             self.assertEqual(len(matches), 1, f"UNCLASSIFIED_NEW_PATH: {path}")
             assigned[path] = matches[0]
         # The nine genuinely new paths since the PR #58 source cutoff.

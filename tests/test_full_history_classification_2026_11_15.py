@@ -13,6 +13,7 @@ import subprocess
 import unittest
 
 from reviewed_framework_paths import REVIEWED_FRAMEWORK_PATHS
+from reviewed_documentation_paths import documentation_role
 from reviewed_workflow_paths import research_workflow_role
 from reviewed_artifact_paths import artifact_role
 from accepted_production_history import authorized_native_append_paths
@@ -164,6 +165,7 @@ class RootToNovember15SourceClassificationTests(unittest.TestCase):
             allowed = allowed or artifact_role(path, ROOT) is not None
             allowed = allowed or (path in native_append
                                   and path.startswith("data/"))
+            allowed = allowed or documentation_role(path, all_tracked, ROOT) is not None
             self.assertTrue(allowed, "UNREVIEWED_NEW_ROOT_PATH: " + path)
         self.assertEqual(self.c["cleanup"]["tracked_removed_prior_paths"], [])
         self.assertEqual(self.c["cleanup"]

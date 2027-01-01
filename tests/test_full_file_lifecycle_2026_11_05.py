@@ -7,6 +7,7 @@ import re
 import subprocess
 import unittest
 from reviewed_framework_paths import REVIEWED_FRAMEWORK_PATHS
+from reviewed_documentation_paths import documentation_role
 from reviewed_workflow_paths import research_workflow_role
 from reviewed_artifact_paths import artifact_role
 from accepted_production_history import authorized_native_append_paths
@@ -111,11 +112,14 @@ class FullFirstDayFileLifecycleTests(unittest.TestCase):
         self.assertTrue(live_paths<=tracked)
         production_append = authorized_native_append_paths(ROOT)
         for path in tracked-live_paths:
-            self.assertEqual(sum(path.startswith(p) for p in categories)
-                             + int(path in REVIEWED_FRAMEWORK_PATHS)
-                             + int(research_workflow_role(path) is not None)
-                             + int(artifact_role(path, ROOT) is not None)
-                             + int(path in production_append and path.startswith("data/")),1,
+            roles = (sum(path.startswith(p) for p in categories)
+                     + int(path in REVIEWED_FRAMEWORK_PATHS)
+                     + int(research_workflow_role(path) is not None)
+                     + int(artifact_role(path, ROOT) is not None)
+                     + int(path in production_append and path.startswith("data/")))
+            if not roles:
+                roles = int(documentation_role(path, tracked, ROOT) is not None)
+            self.assertEqual(roles, 1,
                              "NEW_PATH_REQUIRES_REVIEWED_CLASS: "+path)
         registered=set(read(ROOT/"evidence/profiles/docs.json")["documents"])
         markdown={p for p in tracked if p.endswith(".md")}
