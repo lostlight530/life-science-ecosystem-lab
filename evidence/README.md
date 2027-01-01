@@ -40,6 +40,15 @@ The flat Python package and its published import/CLI identities are intentional.
 - Keep established package layout, imports, CLI names, schema identities, reviewed source/topic profiles and pinned historical field files stable. Update this navigation map when a reviewed path change occurs.
 - The four local JSON Schemas declare Draft 2020-12. Their existing `$id` values use earlier path conventions: an identifier is not necessarily a dereferenceable URL. Use the actual tracked schema paths in the table above; retain existing identifiers unless a separately reviewed consumer-compatibility migration is warranted.
 
+### Directory maintenance triggers
+
+- [profiles/](profiles/) and the [Protein research profile](profiles/research/protein_structure/) are reviewed configuration and sample identities; changes require source admission, not a periodic content fill
+- [schemas/](schemas/) are versioned local contracts; edit only for reviewed interface changes and corresponding tests
+- [examples/](examples/) and [examples/records/](examples/records/) contain reproducible non-production inputs; preserve expected examples unless the contract changes
+- [field-tests/](field-tests/) and [the original October 17 subdirectory](field-tests/2026-10-17/) retain observed historical witnesses, not current execution results. Later results belong in the owning provenance or artifact archive
+
+These directories are consumed by the package, profile validator and fixtures; keep unrelated navigation out of exact source and machine inventories. The linked tables above remain their human-readable entry.
+
 ## Standalone CLI
 
 ```sh

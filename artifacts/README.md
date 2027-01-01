@@ -22,6 +22,19 @@ The continuation links are the year-specific owners. The [2026 calendar](2026/ca
 - `catalog/historical-not-visible-*.jsonl`: previous explicit Git evidence refs, not newly recovered bytes
 - `reports/report-bodies-*.jsonl`: reviewed bounded repository-owned structured reports, exact UTF-8 bytes represented as a JSON string with their digest
 
+## Directory responsibilities / 目录职责
+
+| Directory | Owner and trigger |
+| --- | --- |
+| [catalog/](catalog/) | Frozen Run/Artifact, member-set and content identity shards; the root [manifest](manifest.json) enumerates exact bytes and rows |
+| [reports/](reports/) | Original reviewed exact UTF-8 report bodies; no logs, upstream source copies or raw ZIPs. The same manifest and verifier own their identity |
+| [2026/](2026/README.md) | Existing year continuation, finalized visible calendar and any later qualified 2026 recoveries under its annual verifier |
+| [2027/](2027/README.md) | Current year's observed increment; admit actual provider identity, recovered bytes and review evidence under the annual manifest and verifier |
+
+The [derived research](../artifact-research/README.md) is not a second archive. A README inside catalog, reports or machine-owned annual bundles would change a validated inventory; their explanation belongs here.
+
+中文：冻结目录由上方清单与实际归档索引负责，年度目录已有独立入口；不向机器校验的精确清单目录填入无关说明或空记录
+
 ## Evidence boundaries
 
 The collection covers the initial enumerated visible artifact population, not every artifact ever created. Provider digest and size were independently checked against recovered ZIP bytes; nested archive CRC and each member digest were checked before removing temporary ZIPs. The public archive contains no ZIP or raw diagnostic logs; copied upstream source text, portable source package duplicates and other unreviewed payload bodies remain reference-only, not silently deleted or recreated. A SHA-256 reference does not enable recovery of unavailable bytes. A member-set digest is computed over sorted-key compact UTF-8 JSON of the member array in original archive order.

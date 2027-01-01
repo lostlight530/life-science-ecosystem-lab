@@ -105,3 +105,14 @@ domain and uncertainty states. The bundle producer compares decoded report
 content to replay; its new report asset digest binds the exact supplied
 bytes. This is distinct from checking a previously pinned bundle. The original Protein workflow still uses its pinned
 reference implementation and does not require the other two LS packages.
+
+Directory ownership
+-------------------
+
+The src/ls_research_workflows/ directory contains installed orchestration code
+and four reference implementations bound by origin.py. The tests/ directory
+contains component replay and domain-composition regression, not accepted
+production state. Fixed original source snapshots are intentional inside
+the independent package; the live Bio Tool and Framework keep their owners.
+Review a source pin or interface change explicitly rather than synchronizing
+fixed references merely because a live upstream file changed.

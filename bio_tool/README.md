@@ -57,3 +57,7 @@ check literal Lipid annotation-to-report projection; it does not certify
 molecular identification. The Tool's method pin covers its calculation and
 terminal adapter; a Framework-only contract change does not replace that pin.
 Use the [domain guide](../lipid/README.rst) for fixture provenance and replay.
+
+## Directory ownership / 目录职责
+
+The installed Tool source lives here; [fixtures/lipid/](fixtures/lipid/) contains fixed attributed composition examples and their license, not new scientific results. The [portable Protein CWL wrappers and test inputs](../.github/bio/) retain their infrastructure owner, while root [tests](../tests/) verify the Tool. [Lipid domain guide](../lipid/README.rst) describes cross-category scope. Keep sample bytes and package paths stable; change them only under their reviewed contract.
