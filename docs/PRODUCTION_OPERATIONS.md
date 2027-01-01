@@ -28,6 +28,12 @@ python -m life_science_ecosystem_lab graph search \
 
 Set `PYTHONPATH=.github/runtime:.` and install the editable project (or use `ls-knowledge`) as described in [Getting Started](GETTING_STARTED.md)
 
+## Accepted state locations and reserved compatibility path
+
+The native lifecycle owns `data/inputs/current/` and the prior-candidate archive under `data/inputs/archive/`; accepted projections and their event ledger are in `data/knowledge/`, memory in `data/memories/`, and execution-specific acceptance receipts in `data/receipts/`. `data/state/` is a reserved compatibility path declared by the [StateRoots property](../.github/runtime/life_science_ecosystem_lab/lifecycle/state.py) and the [write-boundary guard](../.github/runtime/life_science_ecosystem_lab/lifecycle/guard.py). Its retained `.gitkeep` is not a state receipt, and the current lifecycle does not persist accepted snapshots there. Do not fill the reservation to satisfy a cadence or manually create state; actual acceptance follows the authorized native lifecycle and readback above.
+
+中文：当前接受状态由 inputs、knowledge、memories 与 receipts 承载；state 为兼容保留路径，不是待补写的运行结果，不新增空状态记录
+
 ## Classification and failure interpretation
 
 | Observed outcome | Meaning | Production acceptance |

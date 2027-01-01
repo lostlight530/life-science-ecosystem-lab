@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.0",
+  "year": 2027,
+  "state": "PARTIAL_DAY_BASELINE",
+  "source_repository": "lostlight530/life-science-ecosystem-lab",
+  "source_main": "ff88764ab0f8495cd3ebfb79b90431634e79e19d",
+  "previous_year_manifest_sha256": "5873121c46fce7701357683ce1757e81a0c18b415498ff64f1146802629fa215",
+  "provider_creation_year_timezone": "Asia/Shanghai",
+  "query_start_utc": "2026-12-31T16:00:00Z",
+  "observation_cutoff_utc": "2027-01-01T05:13:04.424182+00:00",
+  "latest_run_created_utc": "2026-12-31T17:04:25Z",
+  "visible_run_count": 7,
+  "run_conclusions": {
+    "success": 7
+  },
+  "artifact_count": 19,
+  "recovery_states": {
+    "VERIFIED_EXPANDED": 19
+  },
+  "member_occurrences": 445,
+  "member_bytes": 2098585,
+  "nested_archives": 4,
+  "distinct_member_sets": 7,
+  "unique_payloads": 1,
+  "unique_payload_bytes": 73747,
+  "public_exact_report_bodies": 0,
+  "public_exact_report_bytes": 0,
+  "scheduled_visibility": "NOT_OBSERVED_AT_CUTOFF",
+  "scope_boundary": "Seven visible PR/push maintenance CI Runs, no observed native schedule or new accepted state. Prior-year payload identities reused; no future acceptance CI, raw archives, logs or unreviewed payload text.",
+  "files": {
+    "runs-01.jsonl": {
+      "bytes": 2253,
+      "sha256": "adad6c6c7db65d1768ea2bc147864920e1cb5e385e27859797303ab9628a608e",
+      "rows": 7
+    },
+    "artifacts-01.jsonl": {
+      "bytes": 10167,
+      "sha256": "e184ea7f34c7b8be6568ab90d54ba6cb9db142cdcd441c62e6964f5ecc9c6dea",
+      "rows": 19
+    },
+    "member-sets-01.jsonl": {
+      "bytes": 8928,
+      "sha256": "f994aac5ca9319c0484625b5af5b5a51431ce33646ce2c4f03a148f2f633435e",
+      "rows": 7
+    },
+    "payload-identities-01.jsonl": {
+      "bytes": 160,
+      "sha256": "d24521ffa7ff3a7ae1dea00812967508a72530338f6ce3ee7956c13a51caf8ce",
+      "rows": 1
+    },
+    "calendar.json": {
+      "bytes": 1072,
+      "sha256": "7be055636f895703f1cd8c56ba797335ca89a9dd0083074556ce0da790f2b7fc"
+    }
+  },
+  "schedule_visibility_recheck": {
+    "query_start_utc": "2026-12-31T16:00:00Z",
+    "observation_started_utc": "2027-01-01T05:13:29+00:00",
+    "observation_completed_utc": "2027-01-01T05:13:29+00:00",
+    "returned_count": 0,
+    "visible_schedule_run_ids": [],
+    "status": "NOT_OBSERVED_AT_CUTOFF"
+  },
+  "nominal_schedule_scope": "Daily 09:41, Friday Bio 10:19, Continuity 12:17 Asia/Shanghai all elapsed at readback; no observed schedule parent in current window, not a confirmed missed run."
+}
