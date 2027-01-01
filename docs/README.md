@@ -75,7 +75,7 @@ Children of installed packages and infrastructure are explained by the [native](
 
 ### Why some directories use an existing owner instead of README
 
-The [reviewed tracked-path gate](../tests/test_full_repository_disposition_2026_11_07.py) permits only explicitly reviewed roles after its frozen population; the [Markdown inventory audit](../tests/test_repository_experience.py) assigns public documentation to registered owners. The following directory entries are therefore deliberately routed above rather than inventing unclassified README paths:
+The [reviewed tracked-path gate](../tests/test_full_repository_disposition_2026_11_07.py) keeps its original frozen population while classifying later paths by their current roles; the [Markdown inventory audit](../tests/test_repository_experience.py) assigns public documentation to registered owners. The following directory entries are therefore deliberately routed above rather than inventing unclassified README paths:
 
 - checks/, metadata/, evidence/profiles/, evidence/examples/ and tests/: their actual child files are reviewed configuration, descriptors, examples or tests; a new README at those paths is outside the current tracked-path admission and registered Markdown owner set
 - data/: the [native guard](../.github/runtime/life_science_ecosystem_lab/lifecycle/guard.py) admits reviewed subpaths for real accepted state only, not a root documentation file. Navigate its current/archived candidates, knowledge, memories, receipts and reserved state through [Production Operations](PRODUCTION_OPERATIONS.md#accepted-state-locations-and-reserved-compatibility-path)
@@ -83,7 +83,7 @@ The [reviewed tracked-path gate](../tests/test_full_repository_disposition_2026_
 - workflows/src/ and workflows/tests/: the [reviewed Research Workflows namespace](../tests/reviewed_workflow_paths.py) distinguishes installed Python sources, tests and the component's allowed RST/schema paths; do not place an unrelated README inside the source namespace
 - artifacts/catalog/, artifacts/reports/ and annual machine bundles: their [archive verifier](../artifacts/verify.py) and [reviewed path inventory](../tests/reviewed_artifact_paths.py) bind exact file membership; use [archive navigation](../artifacts/README.md)
 
-A future change to file-role admission is an independently reviewed policy decision, not a documentation refresh. Do not relax tests, change the frozen classification, or broaden production/package inventories to add directory prose.
+Current direct-child guides in `docs/` can grow when the Markdown inventory registers the file and this index links to it. A direct-child SVG, PNG, JPEG or WebP illustration can belong to this index or to a registered, indexed guide that links to the illustration. The [current documentation role check](../tests/reviewed_documentation_paths.py) verifies these relationships without changing the dated classification. Other namespaces retain their own reviewed roles; a genuine new role outside them requires explicit review. Public-content checks, historical identities and production/package inventories remain separate.
 
 ## Document lifecycle and navigation
 

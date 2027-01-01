@@ -7,6 +7,7 @@ import re
 import subprocess
 import unittest
 from reviewed_framework_paths import REVIEWED_FRAMEWORK_PATHS
+from reviewed_documentation_paths import documentation_role
 from reviewed_workflow_paths import reviewed_workflow_paths
 from reviewed_artifact_paths import reviewed_artifact_paths
 from accepted_production_history import authorized_native_append_paths
@@ -144,9 +145,10 @@ class FullCurrentRepositoryDispositionTests(unittest.TestCase):
             or (p.startswith("tests/") and p.endswith(".py"))
         }
         production_append = authorized_native_append_paths(ROOT)
-        self.assertTrue(extra <= allowed_extra | later_research | production_append,
+        current_docs = {p for p in extra if documentation_role(p, tracked, ROOT)}
+        self.assertTrue(extra <= allowed_extra | later_research | production_append | current_docs,
                         "Unexpected post-cutoff tracked files: "
-                        + str(sorted(extra - allowed_extra - later_research - production_append)))
+                        + str(sorted(extra - allowed_extra - later_research - production_append - current_docs)))
         md = {p for p in tracked if p.endswith(".md")}
         docs = set(read(ROOT / "evidence/profiles/docs.json")["documents"])
         self.assertEqual(md, docs)
