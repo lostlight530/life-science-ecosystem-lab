@@ -1,5 +1,9 @@
 # Documentation — Life Science Ecosystem Lab
 
+The [repository architecture overview](../README.md#architecture-at-a-glance--架构与学科一览) and [research methodology diagram](../README.md#reusable-research-methodology) are inline reading maps derived from the existing software contracts and evidence method, not new assets or execution records.
+
+[仓库主页](../README.md)的架构与方法导读图引用现有合同，不新增软件资产或执行记录
+
 Use this living information architecture for current guides and historical records. Physical paths and historical identities remain stable. The classification adapts the four Diátaxis documentation purposes (tutorial, how-to, reference, explanation) to research governance and archival evidence; it is a repository navigation convention, not an institutional standard or a new software asset.
 
 ## Start here / 当前科研软件与方法
