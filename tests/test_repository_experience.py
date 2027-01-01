@@ -23,6 +23,15 @@ PUBLIC_DOC_DIRS = (
 )
 
 class RepositoryExperienceTests(unittest.TestCase):
+    def test_repository_root_readme_remains_the_homepage_entry(self):
+        from reviewed_path_migrations import reviewed_successor_paths
+        self.assertTrue((ROOT / "README.md").is_file())
+        self.assertFalse((ROOT / ".github/README.md").exists())
+        self.assertTrue((ROOT / ".github/INDEX.md").is_file())
+        self.assertIn("(.github/INDEX.md)", (ROOT / "README.md").read_text(encoding="utf-8"))
+        self.assertEqual(reviewed_successor_paths({".github/README.md", "data/receipts/old.json"}),
+                         {".github/INDEX.md", "data/receipts/old.json"})
+
     def test_public_documentation_inventory_is_complete(self):
         expected = {
             path.relative_to(ROOT).as_posix()

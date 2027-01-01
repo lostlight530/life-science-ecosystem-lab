@@ -16,7 +16,7 @@ LS is open-source research software, not an Agent runtime, biological inference 
 
 | Component | Entry point | Owned behavior |
 | --- | --- | --- |
-| [Knowledge Workflow](.github/README.md) | `ls-knowledge`, native lifecycle and portable CWL | Source-cited knowledge, graph, memory and guarded accepted-state receipts |
+| [Knowledge Workflow](.github/INDEX.md) | `ls-knowledge`, native lifecycle and portable CWL | Source-cited knowledge, graph, memory and guarded accepted-state receipts |
 | [Evidence Tool](evidence/README.md) | `ls-evidence` | Evidence collection, validation, static inspection and reports |
 | [Bio Tool](bio_tool/README.md) | `ls-bio`, Protein CWL adapters | Bounded Protein FASTA/PDB quality and current experimental Lipid FA/TG annotation calculations |
 | [Experimental RSE Framework](framework/README.md) | `ls-framework` | Local byte identity, declared method and lineage contracts; separate Protein and Lipid report-contract checks |

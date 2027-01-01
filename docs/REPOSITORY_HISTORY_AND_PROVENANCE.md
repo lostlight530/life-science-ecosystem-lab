@@ -97,11 +97,11 @@ The rows below are derived from the **same** frozen [42-PR metadata snapshot](pr
 
 | Component | Public independent interface | Evidentiary limit |
 | --- | --- | --- |
-| [Knowledge Workflow](../.github/README.md) | Native GitHub Actions + `ls-knowledge` + portable [CWL](../.github/knowledge/main.cwl) | Source-grounded knowledge, verified Git state and graph edges, not independently established biological causality |
+| [Knowledge Workflow](../.github/INDEX.md) | Native GitHub Actions + `ls-knowledge` + portable [CWL](../.github/knowledge/main.cwl) | Source-grounded knowledge, verified Git state and graph edges, not independently established biological causality |
 | [Evidence Tool](../evidence/README.md) | `ls-evidence` static/report/knowledge checks | Structural/software verification, not actual independent scientific truth or registry certification |
 | [Bio Tool](../bio_tool/README.md) | `ls-bio` FASTA/PDB processing | Real bounded biological file measurements, **not** structure prediction or clinical validity |
 | [Experimental Framework](../framework/README.md) | Separately installed `ls-framework` | Declared cross-domain software contract and byte identity, not method execution or frozen v0.4.0 release content |
-| [GitHub Actions](../.github/README.md) | Native execution, review CI and guarded `data/` lifecycle | Infrastructure, **not** fourth science-software asset |
+| [GitHub Actions](../.github/INDEX.md) | Native execution, review CI and guarded `data/` lifecycle | Infrastructure, **not** fourth science-software asset |
 | [Human and external Agents](AGENT_COLLABORATION.md) | Proposals, reviews, reproducible PR evidence | Git author and `SELF_DECLARED` labels are not independent Agent runtime authentication |
 
 Three peer interfaces live in **one root Python distribution**; the optional experimental Framework is independently packaged. Independent assets must not be falsely described as three PyPI releases.

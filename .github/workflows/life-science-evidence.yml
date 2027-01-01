@@ -15,7 +15,7 @@ on:
       - 'CITATION.cff'
       - 'ro-crate-metadata.json'
       - '.github/ISSUE_TEMPLATE/**'
-      - '.github/README.md'
+      - '.github/INDEX.md'
       - '.github/scripts/check_metadata.py'
       - '.github/scripts/check_rocrate.py'
   pull_request:
@@ -32,7 +32,7 @@ on:
       - 'CITATION.cff'
       - 'ro-crate-metadata.json'
       - '.github/ISSUE_TEMPLATE/**'
-      - '.github/README.md'
+      - '.github/INDEX.md'
       - '.github/scripts/check_metadata.py'
       - '.github/scripts/check_rocrate.py'
   workflow_dispatch:

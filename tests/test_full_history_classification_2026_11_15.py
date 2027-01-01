@@ -16,6 +16,7 @@ from reviewed_framework_paths import REVIEWED_FRAMEWORK_PATHS
 from reviewed_workflow_paths import research_workflow_role
 from reviewed_artifact_paths import artifact_role
 from accepted_production_history import authorized_native_append_paths
+from reviewed_path_migrations import reviewed_successor_paths
 from life_science_ecosystem_lab.lifecycle.state import StateRoots, verify_state
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -145,7 +146,8 @@ class RootToNovember15SourceClassificationTests(unittest.TestCase):
         self.assertEqual(self.c["tracked_files"]["new_paths"],
                          sorted(set(current) - set(old)))
         all_tracked = tracked_paths()
-        self.assertTrue(set(current) <= all_tracked)
+        live_current = reviewed_successor_paths(current)
+        self.assertTrue(live_current <= all_tracked)
         # Frozen historical evidence is not a permanent live-data oracle.
         # Only immutable archives and receipts demand byte-identical witnesses.
         immutable_prefixes = ("data/receipts/", "data/inputs/archive/")
@@ -157,7 +159,7 @@ class RootToNovember15SourceClassificationTests(unittest.TestCase):
                 continue
             self.assertEqual(git_blob(ROOT / path), row["git_blob_sha"],
                              "IMMUTABLE_FROZEN_SOURCE_REWRITTEN: " + path)
-        for path in all_tracked - set(current):
+        for path in all_tracked - live_current:
             allowed = path in REVIEWED_FRAMEWORK_PATHS or research_workflow_role(path) is not None or any(path.startswith(p) for p in SAFE_NEW)
             allowed = allowed or artifact_role(path, ROOT) is not None
             allowed = allowed or (path in native_append

@@ -17,7 +17,7 @@ For a complete, frozen baseline of the repository's actual evolution, review [th
 
 | Human readers | Machine consumers |
 | --- | --- |
-| `README.md`, `docs/`, `.github/README.md`, `evidence/README.md` | `data/knowledge/*.jsonl`, JSON artifacts, RO-Crate, Bioschemas JSON-LD |
+| `README.md`, `docs/`, `.github/INDEX.md`, `evidence/README.md` | `data/knowledge/*.jsonl`, JSON artifacts, RO-Crate, Bioschemas JSON-LD |
 | Changes and reproducibility notes | Evidence JSON reports, receipts, SARIF and verified source identifiers |
 
 The machine-readable external-state authority is `metadata/standards-status.json`. Human-readable summaries must not silently outrun it, and private dashboard observations must remain distinguishable from public registry verification

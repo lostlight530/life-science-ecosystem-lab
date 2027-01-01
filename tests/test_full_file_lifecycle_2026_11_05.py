@@ -10,6 +10,7 @@ from reviewed_framework_paths import REVIEWED_FRAMEWORK_PATHS
 from reviewed_workflow_paths import research_workflow_role
 from reviewed_artifact_paths import artifact_role
 from accepted_production_history import authorized_native_append_paths
+from reviewed_path_migrations import reviewed_successor_paths
 
 ROOT=Path(__file__).resolve().parents[1]
 TAX=ROOT/"docs"/"taxonomy"
@@ -106,9 +107,10 @@ class FullFirstDayFileLifecycleTests(unittest.TestCase):
         self.assertEqual(sorted(r["path"] for r in rows if "frozen_blob_sha" in r),
                          sorted(d["changed_living_paths"]))
         tracked=set(subprocess.check_output(["git","ls-files"],cwd=ROOT,text=True).splitlines())
-        self.assertTrue(paths<=tracked)
+        live_paths = reviewed_successor_paths(paths)
+        self.assertTrue(live_paths<=tracked)
         production_append = authorized_native_append_paths(ROOT)
-        for path in tracked-paths:
+        for path in tracked-live_paths:
             self.assertEqual(sum(path.startswith(p) for p in categories)
                              + int(path in REVIEWED_FRAMEWORK_PATHS)
                              + int(research_workflow_role(path) is not None)

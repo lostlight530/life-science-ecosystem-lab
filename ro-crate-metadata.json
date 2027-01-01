@@ -103,7 +103,7 @@
           "@id": "evidence/profiles/docs.json"
         },
         {
-          "@id": ".github/README.md"
+          "@id": ".github/INDEX.md"
         },
         {
           "@id": "docs/ARCHITECTURE.md"
@@ -433,7 +433,7 @@
       "@type": "File"
     },
     {
-      "@id": ".github/README.md",
+      "@id": ".github/INDEX.md",
       "@type": "File"
     },
     {
