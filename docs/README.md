@@ -1,5 +1,9 @@
 # Documentation — Life Science Ecosystem Lab
 
+The [repository overview](../README.md) includes a [static research reading map](overview.svg) derived from the existing architecture and evidence routes, not a new research contract or execution record.
+
+[仓库主页](../README.md)的[研究导读图](overview.svg)是既有架构与证据入口的静态投影，不创建科研合同或运行记录
+
 Use this living information architecture for current guides and historical records. Physical paths and historical identities remain stable. The classification adapts the four Diátaxis documentation purposes (tutorial, how-to, reference, explanation) to research governance and archival evidence; it is a repository navigation convention, not an institutional standard or a new software asset.
 
 ## Start here / 当前科研软件与方法

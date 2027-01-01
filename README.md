@@ -6,6 +6,18 @@
 
 LS is open-source research software, not an Agent runtime, biological inference service or clinical system. GitHub Actions is execution infrastructure; human and heterogeneous Agent collaborators are optional.
 
+![Three established software assets, two experimental components, Protein and Lipid domain matrix, and the eight-stage research method](docs/overview.svg)
+
+**Read the software, domain or method / 按软件、科学领域及方法阅读**
+
+- [Software architecture and ownership / 软件架构与职责](docs/ARCHITECTURE.md) · [Public interfaces / 公共接口](docs/PUBLIC_INTERFACES.md)
+- [Bio Tool / 生物计算工具](bio_tool/README.md) · [Framework / 工程框架](framework/README.md) · [Research Workflows / 科研工作流](workflows/README.rst) · [Experimental Lipid domain / 实验性脂质领域](lipid/README.rst)
+- [Research methodology / 科研方法](docs/RESEARCH_METHODOLOGY.md) · [Evidence replay / 证据复现](docs/EVIDENCE_REPLAY_PROTOCOL.md)
+
+The figure distinguishes software ownership from domain composition. It is a reading map, not an execution trace or a new dependency graph. Only the guarded native Knowledge acceptance path may persist governed data.
+
+图中软件职责与学科并行关系分别表达，不代表新的依赖链或已执行科研；只有受门禁保护的 Knowledge 原生验收可写入接受态
+
 ## Start with your task | 按任务开始
 
 - **Use a tool / 使用科研工具** — [Getting Started](docs/GETTING_STARTED.md) has runnable examples; [Public Interfaces](docs/PUBLIC_INTERFACES.md) describes the inputs and outputs. Use the component table to distinguish the three established assets and two experimental categories, and the Protein/Lipid domain matrix
