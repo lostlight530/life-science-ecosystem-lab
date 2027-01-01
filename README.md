@@ -6,17 +6,39 @@
 
 LS is open-source research software, not an Agent runtime, biological inference service or clinical system. GitHub Actions is execution infrastructure; human and heterogeneous Agent collaborators are optional.
 
-![Three established software assets, two experimental components, Protein and Lipid domain matrix, and the eight-stage research method](docs/overview.svg)
+## Architecture at a glance / 架构与学科一览
+
+```mermaid
+flowchart TB
+    subgraph established["Established assets / 三正式资产"]
+        direction LR
+        K["Knowledge Workflow<br/>ls-knowledge"]
+        E["Evidence Tool<br/>ls-evidence"]
+        B["Bio Tool<br/>ls-bio"]
+    end
+    subgraph experimental["Experimental components / 两实验组件"]
+        direction LR
+        F["RSE Framework<br/>ls-framework"]
+        W["Research Workflows<br/>ls-research-workflow"]
+    end
+    K -->|Guarded native acceptance only| D["Governed data/"]
+    classDef establishedStyle fill:#e8f0e9,stroke:#527e6c,color:#18352c
+    classDef experimentalStyle fill:#f4ebd8,stroke:#8b764b,color:#473711
+    classDef acceptedStyle fill:#173f37,stroke:#173f37,color:#fffdf4
+    class K,E,B establishedStyle
+    class F,W experimentalStyle
+    class D acceptedStyle
+```
+
+The grouped assets are distinct software and contract owners, not a dependency graph. Only guarded native Knowledge acceptance may persist governed data. The Protein and Lipid domains are parallel across the Bio Tool, Framework and Research Workflows; use the [domain matrix below](#general-categories-and-scientific-domains) for the exact category-level interfaces. 
+
+图中软件职责与科学领域分别表达，不代表新的依赖链或已执行科研；只有受门禁保护的 Knowledge 原生验收可写入接受态，Protein 与 Lipid 在 Bio Tool、Framework、Research Workflows 三个类别中并行
 
 **Read the software, domain or method / 按软件、科学领域及方法阅读**
 
 - [Software architecture and ownership / 软件架构与职责](docs/ARCHITECTURE.md) · [Public interfaces / 公共接口](docs/PUBLIC_INTERFACES.md)
 - [Bio Tool / 生物计算工具](bio_tool/README.md) · [Framework / 工程框架](framework/README.md) · [Research Workflows / 科研工作流](workflows/README.rst) · [Experimental Lipid domain / 实验性脂质领域](lipid/README.rst)
 - [Research methodology / 科研方法](docs/RESEARCH_METHODOLOGY.md) · [Evidence replay / 证据复现](docs/EVIDENCE_REPLAY_PROTOCOL.md)
-
-The figure distinguishes software ownership from domain composition. It is a reading map, not an execution trace or a new dependency graph. Only the guarded native Knowledge acceptance path may persist governed data.
-
-图中软件职责与学科并行关系分别表达，不代表新的依赖链或已执行科研；只有受门禁保护的 Knowledge 原生验收可写入接受态
 
 ## Start with your task | 按任务开始
 
@@ -72,6 +94,16 @@ Use [Getting Started](docs/GETTING_STARTED.md) for complete runnable examples an
 ## Reusable research methodology
 
 **DEFINE → PIN → QUALIFY → EXECUTE → EVALUATE → AUDIT → REVIEW → REPLAY**
+
+```mermaid
+flowchart LR
+    M1["DEFINE<br/>定义"] --> M2["PIN<br/>固定"] --> M3["QUALIFY<br/>限定"] --> M4["EXECUTE<br/>执行"]
+    M4 --> M5["EVALUATE<br/>评估"] --> M6["AUDIT<br/>审计"] --> M7["REVIEW<br/>复核"] --> M8["REPLAY<br/>重放"]
+    classDef phaseStyle fill:#e8f0e9,stroke:#527e6c,color:#18352c
+    classDef replayStyle fill:#173f37,stroke:#173f37,color:#fffdf4
+    class M1,M2,M3,M4,M5,M6,M7 phaseStyle
+    class M8 replayStyle
+```
 
 [Research Methodology](docs/RESEARCH_METHODOLOGY.md) fixes evidence stages, not the research domain. Distinguish software correctness, evidence validity, method suitability and scientific validity. `SOURCE_MATCH` means document-topic matching, not biological or causal inference. Preserve failure, abstention and unknowns.
 
