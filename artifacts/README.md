@@ -1,13 +1,15 @@
 # Life Science Actions Artifact Archive | 运行产物历史归档
 
-**Repository origin:** 2026-10-16 · **Observation cutoff:** 2026-12-28 (partial day, Asia/Shanghai)
+**Repository origin:** 2026-10-16 · **Frozen baseline observation cutoff:** 2026-12-28 (partial day, Asia/Shanghai)
 
 A standalone historical evidence collection, separate from production `data/`, the active workflows and published software versions. [Original provenance](../docs/provenance/INDEX.md) and immutable accepted receipts remain authoritative for their own historical cuts.
 
 ## Navigation
 
 - [2026 year-end continuation and calendar](2026/README.md): frozen December 28 evidence plus independently captured increments through the stated partial-day cutoff
-- [2027 continuation entry](2027/README.md): active annual entry for actual dated records, no pre-created execution evidence
+- [2027 continuation entry](2027/README.md): active annual entry with initial actual dated maintenance CI evidence, no pre-created execution evidence
+
+The continuation links are the year-specific owners. The [2026 calendar](2026/calendar.json) covers 77 dates from repository origin to the reconciled visible year-end boundary: 1,734 Run identities, 1,262 Artifact identities and 1,255 recovered ZIPs. The original partial-day capture is preserved in the 2026 narrative. The [2027 calendar](2027/calendar.json) starts with seven observed maintenance CI Run identities and 19 verified Artifact ZIPs, separate from native scheduled research or accepted state. Calendar passage does not certify a full historical retention universe, create a separate quarter task, or convert a late 2026 identity into a 2027 occurrence.
 
 - [Manifest](manifest.json): source commit and tree, coverage, recovery status and exact file identities
 - `catalog/run-history-*.jsonl`: visible parent Run identities, all events and conclusions

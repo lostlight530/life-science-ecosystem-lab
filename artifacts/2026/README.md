@@ -1,6 +1,6 @@
 # 2026 | 年度运行产物归集
 
-**Origin:** October 16, 2026 · **Review boundary:** December 31, 2026, 16:37 Asia/Shanghai (partial day)
+**Origin:** October 16, 2026 · **Original review boundary:** December 31, 2026, 16:37 Asia/Shanghai (partial day); final visible-calendar reconciliation below
 
 This is the 2026 year-end checkpoint, not an assertion that the calendar year has already ended. The original [December 28 archive](../README.md), its [manifest](../manifest.json), exact report bodies, and the [independent synthesis](../../artifact-research/README.md) remain fixed. This continuation adds only separately observed Run and Artifact identities and newly recovered, verified byte relationships. It does not relocate or rewrite the previous archive.
 
@@ -28,3 +28,20 @@ The [calendar](calendar.json) gives all 77 observation dates from October 16 thr
 The December 31 Shanghai date contains 37 observed Run IDs (including one actual scheduled Daily) and 71 Artifact IDs in this capture. The Continuity schedule remained NOT_OBSERVED_AT_CUTOFF in the separate scheduled-Run query through 2026-12-31T08:37:31.501Z. Scheduled creation, actual execution timestamps, accepted native state and scientific validation are separate. Preserve later 2026 receipts here when genuinely observed; the [2027 entry](../2027/README.md) starts with actual new-year evidence, rather than replacing the prior year or resetting production state.
 
 Reproduce the two-layer archive check with `python artifacts/verify.py` from the repository root.
+
+## Year-end visible-calendar reconciliation / 年末可见边界结算
+
+The original partial-day table and capture statements above are retained at their actual cutoffs. On January 1, 2027, the inclusive provider query covering December 31 08:35:43Z–15:59:59Z returned ten successful Run identities: one previously captured Daily and nine additions, comprising eight maintenance CI Runs and the actual [Continuity schedule 52964589648](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/52964589648), created 12:27:58Z (20:27:58 Asia/Shanghai), one successful Job and nine listed Steps. Its [Artifact 18329043066](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/52964589648/artifacts/18329043066) was recovered and byte-verified. The schedule-only query for the completed Shanghai date returned that Continuity and the retained Daily. The earlier NOT_OBSERVED_AT_CUTOFF remains a valid earlier observation.
+
+All 17 additional ZIPs matched provider sizes and SHA-256 and passed member CRC checks, yielding 253 file occurrences, two nested archives, eleven new member-set identities, seven new unique payloads and six reviewed exact report bodies from the original three report families. The remaining payload is reference-only. No raw ZIP, log or unreviewed source is republished.
+
+| Creation month (Asia/Shanghai) | Observed Run IDs | Success | Cancelled | Scheduled | Artifact IDs | ZIPs recovered |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| 2026-10 (from October 16) | 626 | 585 | 41 | 33 | 0 | 0 |
+| 2026-11 | 440 | 430 | 10 | 69 | 62 | 60 |
+| 2026-12 | 668 | 665 | 3 | 68 | 1200 | 1195 |
+| Total | 1734 | 1680 | 54 | 170 | 1262 | 1255 |
+
+[Updated manifest](manifest.json) and [calendar](calendar.json) close the observed visible 2026 calendar population after the year boundary, not an all-ever-created or full-retention claim. Further recovered 2026 identities remain eligible as separately dated corrections; January records enter the [2027 continuation](../2027/README.md). The original annual shards remain byte-identical. No new native research execution was performed for this archive review.
+
+中文：此次完成已观察到的 2026 年可见运行与 Artifact 的年度边界对账，补回九个真实 Run 和十七个实获 ZIP；不消除早先截点、历史不可见记录或科学验收边界，不把后续新年 CI 写回旧年

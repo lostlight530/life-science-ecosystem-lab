@@ -1,4 +1,5 @@
 {
+  "basis": "Provider Run and Artifact creation times; Asia/Shanghai defines annual ownership; UTC buckets retain original event-time view. Counts do not certify scientific results.",
   "Asia/Shanghai": {
     "days": {
       "2026-10-16": {
@@ -693,13 +694,13 @@
         "recovered_artifacts": 77
       },
       "2026-12-31": {
-        "runs": 37,
+        "runs": 46,
         "conclusions": {
-          "success": 37
+          "success": 46
         },
-        "scheduled": 1,
-        "artifacts": 71,
-        "recovered_artifacts": 71
+        "scheduled": 2,
+        "artifacts": 88,
+        "recovered_artifacts": 88
       }
     },
     "months": {
@@ -724,14 +725,14 @@
         "recovered_artifacts": 60
       },
       "2026-12": {
-        "runs": 659,
+        "runs": 668,
         "conclusions": {
-          "success": 656,
+          "success": 665,
           "cancelled": 3
         },
-        "scheduled": 67,
-        "artifacts": 1183,
-        "recovered_artifacts": 1178
+        "scheduled": 68,
+        "artifacts": 1200,
+        "recovered_artifacts": 1195
       }
     }
   },
@@ -1429,13 +1430,13 @@
         "recovered_artifacts": 75
       },
       "2026-12-31": {
-        "runs": 26,
+        "runs": 35,
         "conclusions": {
-          "success": 26
+          "success": 35
         },
-        "scheduled": 1,
-        "artifacts": 50,
-        "recovered_artifacts": 50
+        "scheduled": 2,
+        "artifacts": 67,
+        "recovered_artifacts": 67
       }
     },
     "months": {
@@ -1460,16 +1461,15 @@
         "recovered_artifacts": 60
       },
       "2026-12": {
-        "runs": 659,
+        "runs": 668,
         "conclusions": {
-          "success": 656,
+          "success": 665,
           "cancelled": 3
         },
-        "scheduled": 67,
-        "artifacts": 1183,
-        "recovered_artifacts": 1178
+        "scheduled": 68,
+        "artifacts": 1200,
+        "recovered_artifacts": 1195
       }
     }
-  },
-  "basis": "provider Run and Artifact creation times independently bucketed; not schedule nominal time or accepted science"
+  }
 }

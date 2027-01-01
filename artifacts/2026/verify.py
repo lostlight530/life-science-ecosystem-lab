@@ -27,7 +27,12 @@ def verify():
     manifest = json.loads((YEAR / "manifest.json").read_text(encoding="utf-8"))
     baseline = json.loads((ROOT / "manifest.json").read_text(encoding="utf-8"))
     require(manifest["frozen_baseline_manifest_sha256"] == sha((ROOT / "manifest.json").read_bytes()), "Frozen baseline changed")
-    require(manifest["state"] == "PARTIAL_YEAR_END_CHECKPOINT", "Unreviewed closure state")
+    require(manifest["state"] in {"PARTIAL_YEAR_END_CHECKPOINT", "YEAR_END_VISIBLE_CENSUS"}, "Unreviewed closure state")
+    if manifest["state"] == "YEAR_END_VISIBLE_CENSUS":
+        cutoff = datetime.fromisoformat(manifest["year_boundary_utc"].replace("Z", "+00:00"))
+        retrieved = datetime.fromisoformat(manifest["artifact_metadata_and_recovery_cutoff_utc"].replace("Z", "+00:00"))
+        require(cutoff == datetime(2026, 12, 31, 16, tzinfo=timezone.utc) and retrieved >= cutoff, "Year-end boundary")
+        require(manifest["subsequent_capture"][-1]["inclusive_query_end_utc"] == "2026-12-31T15:59:59Z", "Year-end query cutoff")
     files = {}
     for name, expected in manifest["files"].items():
         path = YEAR / name
@@ -49,6 +54,10 @@ def verify():
     runs = combine(old("catalog/run-history-*.jsonl"), new("runs"), "id")
     historical = [row for category in ("asset-verification", "ci-diagnostics", "daily-continuity", "portable-packages") for row in old("catalog/" + category + "-*.jsonl")]
     artifacts = combine(historical, new("artifacts"), "id")
+    require(not set(artifacts) & {row["artifact_id"] for row in old("catalog/historical-not-visible-*.jsonl")}, "Previously referenced unavailable artifact ID")
+    shanghai = timezone(timedelta(hours=8))
+    require(all(datetime.fromisoformat(x["created"].replace("Z", "+00:00")).astimezone(shanghai).year == 2026
+                for x in [*runs.values(), *artifacts.values()]), "2026 creation-year boundary")
     sets = combine(old("catalog/member-sets-*.jsonl"), new("member-sets"), "set_sha256")
     payloads = combine(old("catalog/payload-identities-*.jsonl"), new("payload-identities"), "sha256")
     require(len(runs) == manifest["cumulative_visible_run_identities"] == baseline["visible_run_count"] + len(new("runs")), "Run census")

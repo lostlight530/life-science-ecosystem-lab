@@ -22,18 +22,21 @@ def archive_paths(root: Path) -> frozenset[str]:
     paths = set(manifest["files"])
     if not all(_CATALOG.fullmatch(path) or _REPORT.fullmatch(path) for path in paths):
         raise ValueError("Unreviewed artifact archive path")
-    annual = archive / "2026" / "manifest.json"
     annual_paths = set()
-    if annual.is_file():
-        extension = json.loads(annual.read_text(encoding="utf-8"))
-        if extension["schema_version"] != "1.0" or extension["year"] != 2026:
-            raise ValueError("Unreviewed annual archive schema")
-        names = set(extension["files"])
-        pattern = re.compile(r"(?:runs|artifacts|member-sets|payload-identities|report-bodies)-[0-9]{2}\.jsonl|calendar\.json")
-        if not all(pattern.fullmatch(name) for name in names):
-            raise ValueError("Unreviewed annual archive path")
-        annual_paths = {"artifacts/2026/" + name for name in names | {"README.md", "manifest.json", "verify.py"}}
-        annual_paths.add("artifacts/2027/README.md")
+    pattern = re.compile(r"(?:runs|artifacts|member-sets|payload-identities|report-bodies)-[0-9]{2}\.jsonl|calendar\.json")
+    for year in (2026, 2027):
+        prefix = f"artifacts/{year}/"
+        annual = archive / str(year) / "manifest.json"
+        if (annual.parent / "README.md").is_file():
+            annual_paths.add(prefix + "README.md")
+        if annual.is_file():
+            extension = json.loads(annual.read_text(encoding="utf-8"))
+            if extension["schema_version"] != "1.0" or extension["year"] != year:
+                raise ValueError("Unreviewed annual archive schema")
+            names = set(extension["files"])
+            if not all(pattern.fullmatch(name) for name in names):
+                raise ValueError("Unreviewed annual archive path")
+            annual_paths.update(prefix + name for name in names | {"README.md", "manifest.json", "verify.py"})
     return frozenset({"artifacts/README.md", "artifacts/manifest.json", "artifacts/verify.py"} |
                      {"artifacts/" + path for path in paths} | annual_paths)
 

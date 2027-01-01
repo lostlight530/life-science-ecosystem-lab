@@ -1,0 +1,51 @@
+{
+  "basis": "Provider Run and Artifact creation times; Asia/Shanghai defines annual ownership; UTC buckets retain original event-time view. Counts do not certify scientific results.",
+  "Asia/Shanghai": {
+    "days": {
+      "2027-01-01": {
+        "runs": 7,
+        "conclusions": {
+          "success": 7
+        },
+        "scheduled": 0,
+        "artifacts": 19,
+        "recovered_artifacts": 19
+      }
+    },
+    "months": {
+      "2027-01": {
+        "runs": 7,
+        "conclusions": {
+          "success": 7
+        },
+        "scheduled": 0,
+        "artifacts": 19,
+        "recovered_artifacts": 19
+      }
+    }
+  },
+  "UTC": {
+    "days": {
+      "2026-12-31": {
+        "runs": 7,
+        "conclusions": {
+          "success": 7
+        },
+        "scheduled": 0,
+        "artifacts": 19,
+        "recovered_artifacts": 19
+      }
+    },
+    "months": {
+      "2026-12": {
+        "runs": 7,
+        "conclusions": {
+          "success": 7
+        },
+        "scheduled": 0,
+        "artifacts": 19,
+        "recovered_artifacts": 19
+      }
+    }
+  }
+}

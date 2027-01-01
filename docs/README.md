@@ -48,6 +48,13 @@ The 2026-12-02 [main snapshot 65d78185](https://github.com/lostlight530/life-sci
 
 Direct historical entrypoints retained for the existing November 15 navigation contract: [Full History Classification](taxonomy/FULL_HISTORY_CLASSIFICATION_2026-11-15.md) · [Failure Atlas](lessons/2026-11-15-generalizable-research-software-failure-catalog.md).
 
+## Independent and low-frequency file roles
+
+- For live acceptance and the reserved compatibility path, use [Production Operations](PRODUCTION_OPERATIONS.md#accepted-state-locations-and-reserved-compatibility-path). The current accepted state and its receipts are distinct from the read-only Evidence Tool, fixed field tests, and historical Action artifacts.
+- The [archive navigation](../artifacts/README.md) binds the frozen catalogs, reviewed report bodies and dated continuations; the [separate research synthesis](../artifact-research/README.md) describes its own source-pinned population, not a rolling duplicate of the archive.
+- The [Research Workflows](../workflows/README.rst) reference implementations and [Framework challenge fixtures](../framework/docs/CONTRACT_CHALLENGE.md) retain their independent fixed input and source identities. Protein reference changes require an explicit repin and replay, not file synchronization with the living Bio Tool.
+- The [standards-status record](../metadata/standards-status.json) distinguishes local descriptors, proposals and recorded registry observations. Use the frozen CFF and existing public record for their own version; current-source documentation cannot extend external registration scope.
+
 ## Document lifecycle and navigation
 
 - Current guides: correct on demonstrated implementation or contract changes, preserve stable paths. Use the [file and documentation debt boundary](MAINTENANCE.md#file-and-documentation-debt) to distinguish repository defects from genuine research/evidence limitations.
