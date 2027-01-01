@@ -1,0 +1,13 @@
+{"bytes":73951,"original_paths":["docs-audit.json"],"public_body":"REFERENCE_ONLY","sha256":"ead3fd191cd8a39ca5a609691bc172a09668b377434d6b76a92756fbbaaa6efe"}
+{"bytes":6908,"original_paths":[".github/INDEX.md",".github/README.md"],"public_body":"REFERENCE_ONLY","sha256":"66634da91e4ea4b3862681af1cbd3baa98c6155b016adea456b41920b957efc1"}
+{"bytes":7677,"original_paths":["bio_tool/README.md"],"public_body":"REFERENCE_ONLY","sha256":"12a036c9587208907eae803dac5031ee18fb5570d792117d55256422a81119e3"}
+{"bytes":14382,"original_paths":["evidence/README.md"],"public_body":"REFERENCE_ONLY","sha256":"d43da57f44b4ad759a4c82b612c41958ea4109e7562bfa17b51b2391eede2303"}
+{"bytes":73950,"original_paths":["docs-audit.json"],"public_body":"REFERENCE_ONLY","sha256":"a67601381a5d94810f7eab43a5e0e7d91c1785203fc84f142e9d71a6101f66a6"}
+{"bytes":3267,"original_paths":[".github/workflows/life-science-evidence.yml"],"public_body":"REFERENCE_ONLY","sha256":"655c3e2be30ee8e6dd21aa23bd7347d970007c3b20b88600c624460ffec8eccd"}
+{"bytes":14381,"original_paths":["evidence/README.md"],"public_body":"REFERENCE_ONLY","sha256":"44300e3b7059929cbdb51132e6e348ebdd42fc22a6cf83837133827db0942522"}
+{"bytes":6952,"original_paths":["evidence/profiles/docs.json"],"public_body":"REFERENCE_ONLY","sha256":"f63fd158b61989ceae2f6b5b69217ec16580eae9391890c191ed2186971cdf1a"}
+{"bytes":3590,"original_paths":["metadata/bioschemas-workflow.jsonld"],"public_body":"REFERENCE_ONLY","sha256":"af73631c62233c3ee3790cb9f851958398ab8cccf20887d26bb4c72d43fd8bce"}
+{"bytes":17401,"original_paths":["ro-crate-metadata.json"],"public_body":"REFERENCE_ONLY","sha256":"ab613f02c6847cfb21c63cbea8d4f3d88064078e0556ef8a0fba742a5295e85f"}
+{"bytes":4662,"original_paths":["execution-report.json"],"public_body":"EXACT_UTF8","sha256":"47b4b2c14e248ede3646fe45b15573621b7fae3eb17b390f5c637752598fc54e"}
+{"bytes":16637,"original_paths":["file-contract.json"],"public_body":"EXACT_UTF8","sha256":"2325f89f17774b137390dbbb905f1e8dfce8040f23c4c630c9e720ed75b61e46"}
+{"bytes":2339,"original_paths":["report.json"],"public_body":"EXACT_UTF8","sha256":"6692853ba8d5c2204b3bc8252df310dda5d241356bd4a73d8042223793e13769"}

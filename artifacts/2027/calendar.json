@@ -3,24 +3,24 @@
   "Asia/Shanghai": {
     "days": {
       "2027-01-01": {
-        "runs": 7,
+        "runs": 35,
         "conclusions": {
-          "success": 7
+          "success": 35
         },
-        "scheduled": 0,
-        "artifacts": 19,
-        "recovered_artifacts": 19
+        "scheduled": 3,
+        "artifacts": 70,
+        "recovered_artifacts": 70
       }
     },
     "months": {
       "2027-01": {
-        "runs": 7,
+        "runs": 35,
         "conclusions": {
-          "success": 7
+          "success": 35
         },
-        "scheduled": 0,
-        "artifacts": 19,
-        "recovered_artifacts": 19
+        "scheduled": 3,
+        "artifacts": 70,
+        "recovered_artifacts": 70
       }
     }
   },
@@ -34,6 +34,15 @@
         "scheduled": 0,
         "artifacts": 19,
         "recovered_artifacts": 19
+      },
+      "2027-01-01": {
+        "runs": 28,
+        "conclusions": {
+          "success": 28
+        },
+        "scheduled": 3,
+        "artifacts": 51,
+        "recovered_artifacts": 51
       }
     },
     "months": {
@@ -45,6 +54,15 @@
         "scheduled": 0,
         "artifacts": 19,
         "recovered_artifacts": 19
+      },
+      "2027-01": {
+        "runs": 28,
+        "conclusions": {
+          "success": 28
+        },
+        "scheduled": 3,
+        "artifacts": 51,
+        "recovered_artifacts": 51
       }
     }
   }

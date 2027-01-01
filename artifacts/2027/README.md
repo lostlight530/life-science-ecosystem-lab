@@ -21,3 +21,11 @@ The initial [manifest](manifest.json) binds the completed visible 2026 manifest 
 The latest captured Run was created at 2026-12-31T17:04:25Z (01:04:25 Shanghai, January 1). The separate schedule-only provider query at 2027-01-01T05:13:29Z (13:13:29 Shanghai) returned zero visible Run identities after 00:00 Shanghai. The nominal 09:41 Daily, 10:19 Friday Bio and 12:17 Continuity windows had elapsed at this observation; they are recorded as NOT_OBSERVED_AT_CUTOFF, not failed, skipped or never executed. This is a partial-day view, not a complete day or newly accepted production state.
 
 中文：仅归档七个已实际完成的维护 CI Run 与十九份实际恢复的 Artifact；原生定时任务暂未在本次查询出现，不能推断未执行；后续观测按原合同追加，不提前启动任务
+
+## January 1 evening continuation / 元旦晚间增量
+
+The source-pinned provider census through 2027-01-01T13:24:00Z (21:24 Shanghai) contains 35 successful Run identities and 70 Artifacts. The original seven-Run, nineteen-Artifact checkpoint and its zero scheduled observation remain unchanged above and in their original shards. The continuation admits 28 new Run identities and 51 newly recovered ZIPs; all 51 match provider size and SHA-256 and pass recursive ZIP CRC checks. The newest Run was created at 12:55:56 UTC. The archive is partial-day, not a complete January 1 census.
+
+The scheduled self-check [53115841867](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/53115841867), Friday Bio [53121381433](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/53121381433), and continuity [53141491640](https://github.com/lostlight530/life-science-ecosystem-lab/actions/runs/53141491640) completed successfully: 5 Jobs, 44 Steps, five retained Artifacts. Institutional checks report the observed HTTP statuses (including 503 for WorkflowHub and FAIRDOMHub), not service-health judgments; project custom has 11 PASS checks; continuity verifies 17 entities, 11 events and 26 relations, not new accepted state. Weekly native Knowledge is not due until January 4. The 25 other new visible Runs are maintenance CI, not scientific findings.
+
+New byte-derived identities: 15 member sets, 13 payloads and 3 reviewed exact JSON report bodies. The remaining payloads are reference-only. The new records use separate shards; native data, external registration, schedules and release identities are unchanged.
