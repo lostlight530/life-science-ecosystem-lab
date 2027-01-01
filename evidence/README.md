@@ -4,7 +4,7 @@
 
 Independent and reusable tool for GitHub-source provenance, change detection, documentation maintenance and reproducible verification
 
-The tool shares a repository with the [knowledge workflow](../.github/README.md) but **does not rely on the workflow scheduler for its own validation**. Its code is in this directory, its root package is `evidence`, and its console entry point is `ls-evidence`
+The tool shares a repository with the [knowledge workflow](../.github/INDEX.md) but **does not rely on the workflow scheduler for its own validation**. Its code is in this directory, its root package is `evidence`, and its console entry point is `ls-evidence`
 
 ## Logical package and evidence-object map
 

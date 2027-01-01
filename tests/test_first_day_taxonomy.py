@@ -16,6 +16,7 @@ from reviewed_framework_paths import REVIEWED_FRAMEWORK_PATHS
 from reviewed_workflow_paths import research_workflow_role
 from reviewed_artifact_paths import artifact_role, archive_paths
 from accepted_production_history import authorized_native_append_paths
+from reviewed_path_migrations import reviewed_successor_path, reviewed_successor_paths
 
 ROOT = Path(__file__).resolve().parents[1]
 TAX = ROOT / "docs" / "taxonomy"
@@ -63,7 +64,7 @@ class CompleteHistoryClassificationTests(unittest.TestCase):
         for row in rows:
             self.assertNotEqual(row["category"], "UNCLASSIFIED")
             self.assertTrue(re.fullmatch("[0-9a-f]{40}", row["git_blob_sha"]))
-            self.assertTrue((ROOT / row["path"]).is_file(), row["path"])
+            self.assertTrue((ROOT / reviewed_successor_path(row["path"])).is_file(), row["path"])
         self.assertEqual(sum(self.files["category_counts"].values()), 274)
         self.assertEqual(
             sum(r["category"] == "ACCEPTED_PRODUCTION_STATE" for r in rows), 20)
@@ -89,8 +90,9 @@ class CompleteHistoryClassificationTests(unittest.TestCase):
         raw = subprocess.check_output(["git", "ls-files", "-z"], cwd=ROOT)
         tracked = set(raw.decode("utf-8").rstrip("\0").split("\0"))
         frozen = {row["path"] for row in self.files["files"]}
-        self.assertTrue(frozen <= tracked)
-        newer = tracked - frozen
+        live_frozen = reviewed_successor_paths(frozen)
+        self.assertTrue(live_frozen <= tracked)
+        newer = tracked - live_frozen
         # Dedicated additive evidence directories and regressions can grow.
         # A new root outside these categories requires explicit governance.
         categories = {

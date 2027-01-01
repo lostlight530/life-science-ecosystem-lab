@@ -10,6 +10,7 @@ from reviewed_framework_paths import REVIEWED_FRAMEWORK_PATHS
 from reviewed_workflow_paths import reviewed_workflow_paths
 from reviewed_artifact_paths import reviewed_artifact_paths
 from accepted_production_history import authorized_native_append_paths
+from reviewed_path_migrations import reviewed_successor_paths
 
 ROOT = Path(__file__).resolve().parents[1]
 TAX = ROOT / "docs" / "taxonomy"
@@ -129,10 +130,11 @@ class FullCurrentRepositoryDispositionTests(unittest.TestCase):
         self.assertFalse((ROOT / "docs/registration").exists())
         tracked = set(subprocess.check_output(["git", "ls-files"], cwd=ROOT, text=True).splitlines())
         pinned = {x["path"] for x in d["current_files"]["rows"]}
-        self.assertTrue(pinned <= tracked)
+        live_pinned = reviewed_successor_paths(pinned)
+        self.assertTrue(live_pinned <= tracked)
         # This is a dated snapshot: preserve every old Blob and accepted data byte,
         # but do not reject correctly governed research notes added after its cutoff.
-        extra = tracked - pinned
+        extra = tracked - live_pinned
         allowed_extra = {NEW_REPORT, NEW_JSON, NEW_TEST} | REVIEWED_FRAMEWORK_PATHS | reviewed_workflow_paths(tracked) | reviewed_artifact_paths(tracked, ROOT)
         later_research = {
             p for p in extra

@@ -14,6 +14,7 @@ from reviewed_framework_paths import REVIEWED_FRAMEWORK_PATHS
 from reviewed_workflow_paths import research_workflow_role, RESEARCH_WORKFLOW_CI
 from reviewed_artifact_paths import artifact_role
 from accepted_production_history import authorized_native_append_paths
+from reviewed_path_migrations import reviewed_successor_paths
 
 ROOT = Path(__file__).resolve().parents[1]
 TAX = ROOT / "docs" / "taxonomy"
@@ -73,7 +74,8 @@ class LiveTaxonomyAddendumTests(unittest.TestCase):
                           "VALIDATION_AND_REGRESSION": 2})
         tracked = set(subprocess.check_output(
             ["git", "ls-files"], cwd=ROOT, text=True).splitlines())
-        self.assertTrue(old | named <= tracked)
+        live_prior = reviewed_successor_paths(old | named)
+        self.assertTrue(live_prior <= tracked)
         category_prefixes = {
             "docs/provenance/": "HISTORICAL_PROVENANCE",
             "docs/taxonomy/": "HISTORICAL_PROVENANCE",
@@ -85,7 +87,7 @@ class LiveTaxonomyAddendumTests(unittest.TestCase):
                               if x["path"].startswith(prefix)], [x["category"]])
             self.assertEqual(len(x["git_blob_sha"]), 40)
         production_append = authorized_native_append_paths(ROOT)
-        for path in sorted(tracked - old - named):
+        for path in sorted(tracked - live_prior):
             matched = [cat for prefix, cat in category_prefixes.items()
                        if path.startswith(prefix)]
             if path in REVIEWED_FRAMEWORK_PATHS:

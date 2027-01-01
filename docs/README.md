@@ -19,7 +19,7 @@ The last row contains dated observations and design decisions, not automatically
 
 | Component | Implementation guide |
 | --- | --- |
-| Knowledge Workflow | [Native runtime](../.github/README.md) · [Portable CWL](../.github/knowledge/README.md) |
+| Knowledge Workflow | [Native runtime](../.github/INDEX.md) · [Portable CWL](../.github/knowledge/README.md) |
 | Evidence Tool | [Evidence CLI and complete module/configuration map](../evidence/README.md) |
 | Bio Tool | [Bio CLI / CWL](../bio_tool/README.md) |
 | Experimental RSE Framework | [Independent package](../framework/README.md) · [Assurance](../framework/docs/ASSURANCE.md) · [Contract Challenge](../framework/docs/CONTRACT_CHALLENGE.md) |
@@ -67,7 +67,7 @@ Direct historical entrypoints retained for the existing November 15 navigation c
 | [artifact-research/](../artifact-research/README.md) | Independent fixed-population synthesis; new claims require actual source evidence |
 | [lessons/](lessons/README.md), [provenance/](provenance/INDEX.md), [taxonomy/](taxonomy/README.md) | Reusable lessons, dated provenance and historical classification; original observations remain stable |
 
-Children of installed packages and infrastructure are explained by the [native](../.github/README.md), [Evidence](../evidence/README.md), [Bio](../bio_tool/README.md), [Framework](../framework/README.md) and [Research Workflows](../workflows/README.rst) guides. This map avoids unrelated directory files in exact historical inventories, governed state, fixed fixtures and package paths; it changes no publication or write authority.
+Children of installed packages and infrastructure are explained by the [native](../.github/INDEX.md), [Evidence](../evidence/README.md), [Bio](../bio_tool/README.md), [Framework](../framework/README.md) and [Research Workflows](../workflows/README.rst) guides. This map avoids unrelated directory files in exact historical inventories, governed state, fixed fixtures and package paths; it changes no publication or write authority.
 
 ### Why some directories use an existing owner instead of README
 
