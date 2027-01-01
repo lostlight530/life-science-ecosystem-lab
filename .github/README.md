@@ -33,6 +33,19 @@ The required `validate.yml` workflow uses four actor-neutral, read-only domains:
 
 The independent [Research Workflows](../workflows/README.rst) package is separate from the native runtime and WorkflowHub 2347. Its read-only CI is not part of the original aggregate verdict. Protein's reference job is self-contained; the Lipid job installs the three existing distributions and explicitly composes local Bio Tool and Framework domain-contract CLIs. Neither adds a native schedule, required external login, source-profile entry or accepted-data write. Ten Actions definitions exist as of 2026-12-02.
 
+## Directory ownership / 目录职责
+
+| Directory | Maintained role |
+| --- | --- |
+| [ISSUE_TEMPLATE/](ISSUE_TEMPLATE/) | Repository intake templates only; reviewed with contribution rules |
+| [agent-handoff/](agent-handoff/SOP.md) | Optional proposal-only Agent SOP, task template and example/field envelopes, not source admission |
+| [bio/](bio/) and [bio/test/](bio/test/) | Protein portable CWL wrappers and fixed test inputs; [Bio Tool](../bio_tool/README.md) owns underlying CLI |
+| [knowledge/](knowledge/README.md), [knowledge/tools/](knowledge/tools/) and [knowledge/test/](knowledge/test/) | Portable Knowledge workflow, CWL command wrappers and replay input; not the scheduler |
+| [runtime/](runtime/), [life_science_ecosystem_lab/](runtime/life_science_ecosystem_lab/) and [lifecycle/](runtime/life_science_ecosystem_lab/lifecycle/) | Installed native package, graph/integrity/knowledge and state transition/guard implementation; [production operations](../docs/PRODUCTION_OPERATIONS.md) owns acceptance |
+| [scripts/](scripts/) and [workflows/](workflows/) | Build/verification entrypoints and Actions definitions; follow [maintenance](../docs/MAINTENANCE.md) rather than changing schedules on a documentation review |
+
+Package, fixture and machine-schema paths retain their exact layout; their human entry is this owner or the linked asset guide. Only the authorized native guarded lifecycle may persist accepted data.
+
 ## Three different customization boundaries
 
 - The Knowledge Workflow can manually select a reviewed `native` or `protein_structure` source/topic profile. Schedules always use `native`, and the `apply` job is structurally unavailable to every non-native profile

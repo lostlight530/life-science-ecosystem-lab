@@ -26,6 +26,18 @@ This is the repository-root `framework/` peer, not part of `evidence/`, `bio_too
 
 **Scope:** life-sciences software interoperability, not biological inference, laboratory sample verification, scientific certification, clinical advice, or a universal science framework
 
+## Directory map / 目录入口
+
+| Directory | Ownership and maintenance trigger |
+| --- | --- |
+| [docs/](docs/) | [Assurance](docs/ASSURANCE.md) and [contract challenge](docs/CONTRACT_CHALLENGE.md) explain evidence limits |
+| [src/](src/) and [src/ls_framework/](src/ls_framework/) | Installed code; general engineering assessment and separate scientific-domain contracts |
+| [schemas/](schemas/) | Versioned bundle contract; reviewed interface changes only |
+| [fixtures/](fixtures/) and [external-transfer/](fixtures/external-transfer/) | Retained test and attributed sample objects with source/license files; replay without changing input identity |
+| [tests/](tests/) | Component regression including refusal and domain checks |
+
+Package and fixed fixture paths have an established role. Do not add unrelated prose navigation inside them or treat fixture replay as new external evidence.
+
 ## Independent installation
 
 Python 3.11+, with no runtime dependencies, no LLM, no network and no upstream tools

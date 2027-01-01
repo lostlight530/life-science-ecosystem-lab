@@ -55,6 +55,32 @@ Direct historical entrypoints retained for the existing November 15 navigation c
 - The [Research Workflows](../workflows/README.rst) reference implementations and [Framework challenge fixtures](../framework/docs/CONTRACT_CHALLENGE.md) retain their independent fixed input and source identities. Protein reference changes require an explicit repin and replay, not file synchronization with the living Bio Tool.
 - The [standards-status record](../metadata/standards-status.json) distinguishes local descriptors, proposals and recorded registry observations. Use the frozen CFF and existing public record for their own version; current-source documentation cannot extend external registration scope.
 
+## Nearest directory owners / 目录级导航
+
+| Repository directory | Human-readable owner and maintenance trigger |
+| --- | --- |
+| [checks/](../checks/) | [Institutional reference](../checks/institutional/README.md) and [project-owned checks](../checks/project/README.md), separate reviewed contracts |
+| [metadata/](../metadata/) | [Standards](STANDARDS.md) and [status](../metadata/standards-status.json); distinguish local proposals and recorded registry observations |
+| [data/](../data/) | [Accepted-state path map](PRODUCTION_OPERATIONS.md#accepted-state-locations-and-reserved-compatibility-path); current/archived candidates, projections/events, memory, receipts and reserved state; no manual documentation inside accepted machine state |
+| [tests/](../tests/) and [fixtures/](../tests/fixtures/) | [Verification](VERIFYING_RESULTS.md) and [path governance](MAINTENANCE.md#file-and-documentation-debt) own test scope; fixed inputs are not new scientific results |
+| [artifacts/](../artifacts/README.md) | Annual and frozen catalog/report owner, exact manifest entries only |
+| [artifact-research/](../artifact-research/README.md) | Independent fixed-population synthesis; new claims require actual source evidence |
+| [lessons/](lessons/README.md), [provenance/](provenance/INDEX.md), [taxonomy/](taxonomy/README.md) | Reusable lessons, dated provenance and historical classification; original observations remain stable |
+
+Children of installed packages and infrastructure are explained by the [native](../.github/README.md), [Evidence](../evidence/README.md), [Bio](../bio_tool/README.md), [Framework](../framework/README.md) and [Research Workflows](../workflows/README.rst) guides. This map avoids unrelated directory files in exact historical inventories, governed state, fixed fixtures and package paths; it changes no publication or write authority.
+
+### Why some directories use an existing owner instead of README
+
+The [reviewed tracked-path gate](../tests/test_full_repository_disposition_2026_11_07.py) permits only explicitly reviewed roles after its frozen population; the [Markdown inventory audit](../tests/test_repository_experience.py) assigns public documentation to registered owners. The following directory entries are therefore deliberately routed above rather than inventing unclassified README paths:
+
+- checks/, metadata/, evidence/profiles/, evidence/examples/ and tests/: their actual child files are reviewed configuration, descriptors, examples or tests; a new README at those paths is outside the current tracked-path admission and registered Markdown owner set
+- data/: the [native guard](../.github/runtime/life_science_ecosystem_lab/lifecycle/guard.py) admits reviewed subpaths for real accepted state only, not a root documentation file. Navigate its current/archived candidates, knowledge, memories, receipts and reserved state through [Production Operations](PRODUCTION_OPERATIONS.md#accepted-state-locations-and-reserved-compatibility-path)
+- framework/docs/ and framework/src/: existing Assurance/Challenge documents explain the component; the [exact reviewed Framework additions](../tests/reviewed_framework_paths.py) do not grant a general new Markdown path
+- workflows/src/ and workflows/tests/: the [reviewed Research Workflows namespace](../tests/reviewed_workflow_paths.py) distinguishes installed Python sources, tests and the component's allowed RST/schema paths; do not place an unrelated README inside the source namespace
+- artifacts/catalog/, artifacts/reports/ and annual machine bundles: their [archive verifier](../artifacts/verify.py) and [reviewed path inventory](../tests/reviewed_artifact_paths.py) bind exact file membership; use [archive navigation](../artifacts/README.md)
+
+A future change to file-role admission is an independently reviewed policy decision, not a documentation refresh. Do not relax tests, change the frozen classification, or broaden production/package inventories to add directory prose.
+
 ## Document lifecycle and navigation
 
 - Current guides: correct on demonstrated implementation or contract changes, preserve stable paths. Use the [file and documentation debt boundary](MAINTENANCE.md#file-and-documentation-debt) to distinguish repository defects from genuine research/evidence limitations.
