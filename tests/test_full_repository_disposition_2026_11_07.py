@@ -145,7 +145,8 @@ class FullCurrentRepositoryDispositionTests(unittest.TestCase):
             or (p.startswith("tests/") and p.endswith(".py"))
         }
         production_append = authorized_native_append_paths(ROOT)
-        current_docs = {p for p in extra if documentation_role(p, tracked, ROOT)}
+        current_docs = {p for p in extra - allowed_extra - later_research - production_append
+                        if documentation_role(p, tracked, ROOT)}
         self.assertTrue(extra <= allowed_extra | later_research | production_append | current_docs,
                         "Unexpected post-cutoff tracked files: "
                         + str(sorted(extra - allowed_extra - later_research - production_append - current_docs)))

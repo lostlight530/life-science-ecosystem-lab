@@ -163,9 +163,9 @@ class RootToNovember15SourceClassificationTests(unittest.TestCase):
         for path in all_tracked - live_current:
             allowed = path in REVIEWED_FRAMEWORK_PATHS or research_workflow_role(path) is not None or any(path.startswith(p) for p in SAFE_NEW)
             allowed = allowed or artifact_role(path, ROOT) is not None
-            allowed = allowed or documentation_role(path, all_tracked, ROOT) is not None
             allowed = allowed or (path in native_append
                                   and path.startswith("data/"))
+            allowed = allowed or documentation_role(path, all_tracked, ROOT) is not None
             self.assertTrue(allowed, "UNREVIEWED_NEW_ROOT_PATH: " + path)
         self.assertEqual(self.c["cleanup"]["tracked_removed_prior_paths"], [])
         self.assertEqual(self.c["cleanup"]

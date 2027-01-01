@@ -50,6 +50,13 @@ class CurrentDocumentationRoleTests(unittest.TestCase):
         self.write("docs/README.md", "~~~markdown\n[Guide](new-guide.md)\n~~~\n<!-- [Guide](new-guide.md) -->\n")
         self.assertIsNone(self.role("docs/new-guide.md"))
 
+    def test_examples_do_not_own_but_same_directory_fragments_do(self):
+        self.write("docs/README.md", "\x60[Guide](new-guide.md)\x60\n> [Guide](new-guide.md)\n")
+        self.assertIsNone(self.role("docs/new-guide.md"))
+        self.write("docs/README.md", "[Guide](./new-guide.md#section)\n[Architecture](ARCHITECTURE.md#overview)\n")
+        self.assertEqual(self.role("docs/new-guide.md"), "CURRENT_PUBLIC_DOCUMENTATION")
+        self.assertEqual(self.role("docs/overview.svg"), "CURRENT_PUBLIC_DOCUMENTATION_ILLUSTRATION")
+
     def test_other_roles_and_missing_files_remain_outside_this_classification(self):
         for path in ("data/overview.svg", "framework/docs/extra.md",
                      "docs/provenance/new-guide.md", "docs/unknown.py",

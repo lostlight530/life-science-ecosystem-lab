@@ -13,10 +13,12 @@ FENCE = re.compile(r"(?ms)^\x60\x60\x60.*?^\x60\x60\x60\s*$|^~~~.*?^~~~\s*$")
 
 
 def _linked(text: str, filename: str) -> bool:
-    # Direct same-directory destinations only; an external URL, code block,
-    # comment or merely mentioning a filename is not a navigation owner.
+    # Direct same-directory destinations only; examples in code, quotes or
+    # comments are not navigation ownership. A local fragment is permitted.
     text = re.sub(r"(?s)<!--.*?-->", "", FENCE.sub("", text))
-    destination = r"(?:\./)?" + re.escape(filename)
+    text = re.sub(r"(?m)^[ \t]*>.*$", "", text)
+    text = re.sub(r"(?s)(?<!\x60)(\x60+)(?!\x60).*?\1(?!\x60)", "", text)
+    destination = r"(?:\./)?" + re.escape(filename) + r"(?:#[^\s)]+)?"
     return re.search(r"\[[^\]\n]+\]\(" + destination + r"\)", text) is not None
 
 

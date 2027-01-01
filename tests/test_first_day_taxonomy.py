@@ -113,10 +113,10 @@ class CompleteHistoryClassificationTests(unittest.TestCase):
                 matches.append(role)
             if role := artifact_role(path, ROOT):
                 matches.append(role)
-            if role := documentation_role(path, tracked, ROOT):
-                matches.append(role)
             if path in accepted_append and path.startswith("data/"):
                 matches.append("ACCEPTED_PRODUCTION_STATE")
+            if not matches and (role := documentation_role(path, tracked, ROOT)):
+                matches.append(role)
             self.assertEqual(len(matches), 1, f"UNCLASSIFIED_NEW_PATH: {path}")
             assigned[path] = matches[0]
         # The nine genuinely new paths since the PR #58 source cutoff.

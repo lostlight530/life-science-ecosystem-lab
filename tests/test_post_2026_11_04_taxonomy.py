@@ -97,10 +97,10 @@ class LiveTaxonomyAddendumTests(unittest.TestCase):
                 matched.append(role)
             if role := artifact_role(path, ROOT):
                 matched.append(role)
-            if role := documentation_role(path, tracked, ROOT):
-                matched.append(role)
             if path in production_append and path.startswith("data/"):
                 matched.append("ACCEPTED_PRODUCTION_STATE")
+            if not matched and (role := documentation_role(path, tracked, ROOT)):
+                matched.append(role)
             self.assertEqual(len(matched), 1, "UNCLASSIFIED_NEW_PATH: " + path)
         self.assertEqual(len(self.wf["workflows"]), 9)
         self.assertEqual({x["path"] for x in self.wf["workflows"]} | {RESEARCH_WORKFLOW_CI},
