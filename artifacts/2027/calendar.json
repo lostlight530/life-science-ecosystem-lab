@@ -12,24 +12,24 @@
         "recovered_artifacts": 103
       },
       "2027-01-02": {
-        "runs": 14,
+        "runs": 17,
         "conclusions": {
-          "success": 14
+          "success": 17
         },
-        "scheduled": 1,
-        "artifacts": 32,
-        "recovered_artifacts": 32
+        "scheduled": 2,
+        "artifacts": 41,
+        "recovered_artifacts": 41
       }
     },
     "months": {
       "2027-01": {
-        "runs": 63,
+        "runs": 66,
         "conclusions": {
-          "success": 63
+          "success": 66
         },
-        "scheduled": 4,
-        "artifacts": 135,
-        "recovered_artifacts": 135
+        "scheduled": 5,
+        "artifacts": 144,
+        "recovered_artifacts": 144
       }
     }
   },
@@ -54,13 +54,13 @@
         "recovered_artifacts": 106
       },
       "2027-01-02": {
-        "runs": 3,
+        "runs": 6,
         "conclusions": {
-          "success": 3
+          "success": 6
         },
-        "scheduled": 1,
-        "artifacts": 10,
-        "recovered_artifacts": 10
+        "scheduled": 2,
+        "artifacts": 19,
+        "recovered_artifacts": 19
       }
     },
     "months": {
@@ -74,13 +74,13 @@
         "recovered_artifacts": 19
       },
       "2027-01": {
-        "runs": 56,
+        "runs": 59,
         "conclusions": {
-          "success": 56
+          "success": 59
         },
-        "scheduled": 4,
-        "artifacts": 116,
-        "recovered_artifacts": 116
+        "scheduled": 5,
+        "artifacts": 125,
+        "recovered_artifacts": 125
       }
     }
   }
