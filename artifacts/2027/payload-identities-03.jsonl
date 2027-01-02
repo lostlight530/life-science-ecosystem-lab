@@ -1,0 +1,6 @@
+{"bytes":74313,"original_paths":["docs-audit.json"],"public_body":"REFERENCE_ONLY","sha256":"285e25883e7497a7b38d3ac0b54571806e0db1293529e2e90af357a34a4444fd"}
+{"bytes":4666,"original_paths":["execution-report.json"],"public_body":"EXACT_UTF8","sha256":"74f4ca9d8202a31eea2e12eb1a3b7a0f888de1712e5103b5152d0dce1e98c968"}
+{"bytes":16637,"original_paths":["file-contract.json"],"public_body":"EXACT_UTF8","sha256":"3549cfa53730a98ae89cd66e31c958f6976cf77cc5b222970ceb031293b38385"}
+{"bytes":2339,"original_paths":["report.json"],"public_body":"EXACT_UTF8","sha256":"d6708c83df423dfb2d7314dfb65357b2cc63359e2fdb97e4dc634d2cfa1d9eaf"}
+{"bytes":2529,"original_paths":["SECURITY.md"],"public_body":"REFERENCE_ONLY","sha256":"85373aaa5e7dc40138d448f4331406b85691f6af344364836592d5b34b60e45f"}
+{"bytes":74223,"original_paths":["docs-audit.json"],"public_body":"REFERENCE_ONLY","sha256":"77427231a49075504ca391e196d17dbf6d430f2bef13e6bc24030dcdf6606525"}

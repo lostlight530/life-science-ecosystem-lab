@@ -3,30 +3,30 @@
   "year": 2027,
   "state": "PARTIAL_DAY_BASELINE",
   "source_repository": "lostlight530/life-science-ecosystem-lab",
-  "source_main": "e9fc9794e21e8684ace1cca6aea2c30fa8fee0d2",
+  "source_main": "664e1d9fb6d75e2567a14f11cae1d01963d9fbc9",
   "previous_year_manifest_sha256": "5873121c46fce7701357683ce1757e81a0c18b415498ff64f1146802629fa215",
   "provider_creation_year_timezone": "Asia/Shanghai",
   "query_start_utc": "2026-12-31T16:00:00Z",
-  "observation_cutoff_utc": "2027-01-01T13:24:00Z",
-  "latest_run_created_utc": "2027-01-01T12:55:56Z",
-  "visible_run_count": 35,
+  "observation_cutoff_utc": "2027-01-02T09:18:20Z",
+  "latest_run_created_utc": "2027-01-02T08:29:48Z",
+  "visible_run_count": 63,
   "run_conclusions": {
-    "success": 35
+    "success": 63
   },
-  "artifact_count": 70,
+  "artifact_count": 135,
   "recovery_states": {
-    "VERIFIED_EXPANDED": 70
+    "VERIFIED_EXPANDED": 135
   },
-  "member_occurrences": 1177,
-  "member_bytes": 5790643,
-  "nested_archives": 10,
-  "distinct_member_sets": 22,
-  "unique_payloads": 14,
-  "unique_payload_bytes": 319844,
-  "public_exact_report_bodies": 3,
-  "public_exact_report_bytes": 23638,
+  "member_occurrences": 2439,
+  "member_bytes": 11966630,
+  "nested_archives": 21,
+  "distinct_member_sets": 43,
+  "unique_payloads": 20,
+  "unique_payload_bytes": 494551,
+  "public_exact_report_bodies": 6,
+  "public_exact_report_bytes": 47280,
   "scheduled_visibility": "OBSERVED_AT_CUTOFF",
-  "scope_boundary": "All visible Run and Artifact identities returned in the Shanghai January 1 observation window through 21:24; includes maintenance CI and three native read-only scheduled executions, not day closure or new accepted state.",
+  "scope_boundary": "All Run and Artifact identities visible from Shanghai January 1 through the bounded January 2 cutoff; includes native read-only schedules and maintenance CI, not day closure or newly accepted scientific state.",
   "files": {
     "artifacts-01.jsonl": {
       "bytes": 10167,
@@ -38,9 +38,14 @@
       "sha256": "f65b1af17edf9737e53836d80a3ebb3e28ae15732cb035a64b8031fb9db1f5d2",
       "rows": 51
     },
+    "artifacts-03.jsonl": {
+      "bytes": 34856,
+      "sha256": "b5176b6cd5bdb769ec6c091e64eb956c549b461853385f867d0da75fa7c608be",
+      "rows": 65
+    },
     "calendar.json": {
-      "bytes": 1461,
-      "sha256": "f1a8326557ca49cc871eec2b90511eb8930d8c543d16cc088ed480107c02fc66"
+      "bytes": 1855,
+      "sha256": "62ed02b7992d328c588d61a6a8b246bb37011deeda9eb3d53e4cb393a7e773d3"
     },
     "member-sets-01.jsonl": {
       "bytes": 8928,
@@ -52,6 +57,11 @@
       "sha256": "80f45dc254ae127f190a8cd0b7e7e1b75df0e70c6ac0c86bdea6d2a7fced6174",
       "rows": 15
     },
+    "member-sets-03.jsonl": {
+      "bytes": 38789,
+      "sha256": "b83e58f1d9bb2494cc60119e4b95b3b7a6dcd2f99a92345037d2a2905c3b75d8",
+      "rows": 21
+    },
     "payload-identities-01.jsonl": {
       "bytes": 160,
       "sha256": "d24521ffa7ff3a7ae1dea00812967508a72530338f6ce3ee7956c13a51caf8ce",
@@ -62,9 +72,19 @@
       "sha256": "6e74b5137e9d5e8537ee33a54acbfd29c8c2a1d8649be5898c35880ab27b1e92",
       "rows": 13
     },
+    "payload-identities-03.jsonl": {
+      "bytes": 946,
+      "sha256": "ee5195e8914539af91d9d114774c6c9e34ebf3217e1072337c734f6b9c77b0eb",
+      "rows": 6
+    },
     "report-bodies-02.jsonl": {
       "bytes": 26315,
       "sha256": "2f1717ccd21e2dd7bf086ab492e1b878ce1ff6ed895bf7c4ae8c998e3250470d",
+      "rows": 3
+    },
+    "report-bodies-03.jsonl": {
+      "bytes": 26319,
+      "sha256": "91975f9256fa273f79f5b6a03b88fb5ddef656c5267bd1fe0613eebd79ab1c5f",
       "rows": 3
     },
     "runs-01.jsonl": {
@@ -76,20 +96,26 @@
       "bytes": 9192,
       "sha256": "4cf43a7f43f2b602f30e7e7d06a8dacc63785b338b01c91fd5a1f3a78cbe5f11",
       "rows": 28
+    },
+    "runs-03.jsonl": {
+      "bytes": 9087,
+      "sha256": "63d7a4b998b4e6d9242251ba1ad27a5760486e877851c89d1eba727286e6fa71",
+      "rows": 28
     }
   },
   "schedule_visibility_recheck": {
     "query_start_utc": "2026-12-31T16:00:00Z",
-    "observation_cutoff_utc": "2027-01-01T13:24:00Z",
-    "returned_count": 3,
+    "observation_cutoff_utc": "2027-01-02T09:18:20Z",
+    "returned_count": 4,
     "visible_schedule_run_ids": [
       53115841867,
       53121381433,
-      53141491640
+      53141491640,
+      53272435547
     ],
     "status": "OBSERVED_AT_CUTOFF"
   },
-  "nominal_schedule_scope": "Daily 09:41, Friday Bio 10:19, Continuity 12:17 Asia/Shanghai all observed successfully at the later cutoff; weekly Knowledge is not due today.",
+  "nominal_schedule_scope": "January 1: Daily, Friday Bio and Continuity observed. January 2: Daily observed; Continuity nominal 12:17 Shanghai not observed at the bounded cutoff; weekly Knowledge and Friday Bio not due January 2.",
   "initial_partial_day_observation": {
     "source_main": "ff88764ab0f8495cd3ebfb79b90431634e79e19d",
     "observation_cutoff_utc": "2027-01-01T05:13:04.424182+00:00",
@@ -105,5 +131,34 @@
       "status": "NOT_OBSERVED_AT_CUTOFF"
     },
     "scope_boundary": "Seven visible PR/push maintenance CI Runs, no observed native schedule or new accepted state. Prior-year payload identities reused; no future acceptance CI, raw archives, logs or unreviewed payload text."
+  },
+  "previous_continuation_observation": {
+    "source_main": "e9fc9794e21e8684ace1cca6aea2c30fa8fee0d2",
+    "observation_cutoff_utc": "2027-01-01T13:24:00Z",
+    "latest_run_created_utc": "2027-01-01T12:55:56Z",
+    "visible_run_count": 35,
+    "artifact_count": 70,
+    "schedule_visibility_recheck": {
+      "query_start_utc": "2026-12-31T16:00:00Z",
+      "observation_cutoff_utc": "2027-01-01T13:24:00Z",
+      "returned_count": 3,
+      "visible_schedule_run_ids": [
+        53115841867,
+        53121381433,
+        53141491640
+      ],
+      "status": "OBSERVED_AT_CUTOFF"
+    },
+    "nominal_schedule_scope": "Daily 09:41, Friday Bio 10:19, Continuity 12:17 Asia/Shanghai all observed successfully at the later cutoff; weekly Knowledge is not due today.",
+    "scope_boundary": "All visible Run and Artifact identities returned in the Shanghai January 1 observation window through 21:24; includes maintenance CI and three native read-only scheduled executions, not day closure or new accepted state."
+  },
+  "jan2_schedule_observation": {
+    "query_start_utc": "2027-01-01T16:00:00Z",
+    "observation_cutoff_utc": "2027-01-02T09:18:20Z",
+    "visible_schedule_run_ids": [
+      53272435547
+    ],
+    "daily": "OBSERVED_AT_CUTOFF",
+    "continuity": "NOT_OBSERVED_AT_CUTOFF"
   }
 }
