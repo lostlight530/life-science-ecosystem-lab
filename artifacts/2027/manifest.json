@@ -3,30 +3,30 @@
   "year": 2027,
   "state": "PARTIAL_DAY_BASELINE",
   "source_repository": "lostlight530/life-science-ecosystem-lab",
-  "source_main": "664e1d9fb6d75e2567a14f11cae1d01963d9fbc9",
+  "source_main": "5d2bda83c450dc32eff1c467cc507f9af677c001",
   "previous_year_manifest_sha256": "5873121c46fce7701357683ce1757e81a0c18b415498ff64f1146802629fa215",
   "provider_creation_year_timezone": "Asia/Shanghai",
   "query_start_utc": "2026-12-31T16:00:00Z",
-  "observation_cutoff_utc": "2027-01-02T09:18:20Z",
-  "latest_run_created_utc": "2027-01-02T08:29:48Z",
-  "visible_run_count": 63,
+  "observation_cutoff_utc": "2027-01-02T16:04:46Z",
+  "latest_run_created_utc": "2027-01-02T11:35:51Z",
+  "visible_run_count": 66,
   "run_conclusions": {
-    "success": 63
+    "success": 66
   },
-  "artifact_count": 135,
+  "artifact_count": 144,
   "recovery_states": {
-    "VERIFIED_EXPANDED": 135
+    "VERIFIED_EXPANDED": 144
   },
-  "member_occurrences": 2439,
-  "member_bytes": 11966630,
-  "nested_archives": 21,
-  "distinct_member_sets": 43,
-  "unique_payloads": 20,
-  "unique_payload_bytes": 494551,
+  "member_occurrences": 2652,
+  "member_bytes": 12897150,
+  "nested_archives": 23,
+  "distinct_member_sets": 46,
+  "unique_payloads": 21,
+  "unique_payload_bytes": 568955,
   "public_exact_report_bodies": 6,
   "public_exact_report_bytes": 47280,
   "scheduled_visibility": "OBSERVED_AT_CUTOFF",
-  "scope_boundary": "All Run and Artifact identities visible from Shanghai January 1 through the bounded January 2 cutoff; includes native read-only schedules and maintenance CI, not day closure or newly accepted scientific state.",
+  "scope_boundary": "All Run and Artifact identities visible from Shanghai January 1 through the January 3 bounded midnight cutoff; includes native read-only schedules and maintenance CI, not a complete January 3 day or newly accepted scientific state.",
   "files": {
     "artifacts-01.jsonl": {
       "bytes": 10167,
@@ -43,9 +43,14 @@
       "sha256": "b5176b6cd5bdb769ec6c091e64eb956c549b461853385f867d0da75fa7c608be",
       "rows": 65
     },
+    "artifacts-04.jsonl": {
+      "bytes": 4804,
+      "sha256": "7d49449e9e993dacf2c62f6aff661cb8414b8154ffdfe9a3a8a1c0b366146f55",
+      "rows": 9
+    },
     "calendar.json": {
       "bytes": 1855,
-      "sha256": "62ed02b7992d328c588d61a6a8b246bb37011deeda9eb3d53e4cb393a7e773d3"
+      "sha256": "42faafbda4395b47950f238999d8ff6edbb9f869ee9ed6c494f156208a26d118"
     },
     "member-sets-01.jsonl": {
       "bytes": 8928,
@@ -62,6 +67,11 @@
       "sha256": "b83e58f1d9bb2494cc60119e4b95b3b7a6dcd2f99a92345037d2a2905c3b75d8",
       "rows": 21
     },
+    "member-sets-04.jsonl": {
+      "bytes": 4393,
+      "sha256": "736fd9bd03f8b92c73dff60aa87dff1d2cffb52f941732ed63c89d06dcee38f0",
+      "rows": 3
+    },
     "payload-identities-01.jsonl": {
       "bytes": 160,
       "sha256": "d24521ffa7ff3a7ae1dea00812967508a72530338f6ce3ee7956c13a51caf8ce",
@@ -76,6 +86,11 @@
       "bytes": 946,
       "sha256": "ee5195e8914539af91d9d114774c6c9e34ebf3217e1072337c734f6b9c77b0eb",
       "rows": 6
+    },
+    "payload-identities-04.jsonl": {
+      "bytes": 160,
+      "sha256": "a489cb34e9c114c8ba2fffd42e1573841156e55c94732e1555eac81436263ca6",
+      "rows": 1
     },
     "report-bodies-02.jsonl": {
       "bytes": 26315,
@@ -101,21 +116,27 @@
       "bytes": 9087,
       "sha256": "63d7a4b998b4e6d9242251ba1ad27a5760486e877851c89d1eba727286e6fa71",
       "rows": 28
+    },
+    "runs-04.jsonl": {
+      "bytes": 959,
+      "sha256": "2d0dbe27b290e3a3e3e5aa6b87668db6187c6f2195dbdab1d90abc70bb16c3c6",
+      "rows": 3
     }
   },
   "schedule_visibility_recheck": {
     "query_start_utc": "2026-12-31T16:00:00Z",
-    "observation_cutoff_utc": "2027-01-02T09:18:20Z",
-    "returned_count": 4,
+    "observation_cutoff_utc": "2027-01-02T16:04:46Z",
+    "returned_count": 5,
     "visible_schedule_run_ids": [
       53115841867,
       53121381433,
       53141491640,
-      53272435547
+      53272435547,
+      53291767845
     ],
     "status": "OBSERVED_AT_CUTOFF"
   },
-  "nominal_schedule_scope": "January 1: Daily, Friday Bio and Continuity observed. January 2: Daily observed; Continuity nominal 12:17 Shanghai not observed at the bounded cutoff; weekly Knowledge and Friday Bio not due January 2.",
+  "nominal_schedule_scope": "January 1: Daily, Friday Bio and Continuity observed. January 2: Daily and Continuity both observed; weekly Knowledge and Friday Bio not due. January 3 (Shanghai) native windows not yet due at this cutoff.",
   "initial_partial_day_observation": {
     "source_main": "ff88764ab0f8495cd3ebfb79b90431634e79e19d",
     "observation_cutoff_utc": "2027-01-01T05:13:04.424182+00:00",
@@ -160,5 +181,33 @@
     ],
     "daily": "OBSERVED_AT_CUTOFF",
     "continuity": "NOT_OBSERVED_AT_CUTOFF"
+  },
+  "jan2_previous_bounded_checkpoint": {
+    "source_main": "664e1d9fb6d75e2567a14f11cae1d01963d9fbc9",
+    "observation_cutoff_utc": "2027-01-02T09:18:20Z",
+    "latest_run_created_utc": "2027-01-02T08:29:48Z",
+    "visible_run_count": 63,
+    "artifact_count": 135,
+    "schedule_visibility_recheck": {
+      "query_start_utc": "2026-12-31T16:00:00Z",
+      "observation_cutoff_utc": "2027-01-02T09:18:20Z",
+      "returned_count": 4,
+      "visible_schedule_run_ids": [
+        53115841867,
+        53121381433,
+        53141491640,
+        53272435547
+      ],
+      "status": "OBSERVED_AT_CUTOFF"
+    },
+    "nominal_schedule_scope": "January 1: Daily, Friday Bio and Continuity observed. January 2: Daily observed; Continuity nominal 12:17 Shanghai not observed at the bounded cutoff; weekly Knowledge and Friday Bio not due January 2."
+  },
+  "jan3_schedule_observation": {
+    "query_start_utc": "2027-01-02T16:00:00Z",
+    "observation_cutoff_utc": "2027-01-02T16:04:46Z",
+    "visible_schedule_run_ids": [],
+    "daily": "NOT_DUE",
+    "continuity": "NOT_DUE",
+    "previous_jan2_continuity_run_id": 53291767845
   }
 }
